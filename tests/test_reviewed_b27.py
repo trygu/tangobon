@@ -29,7 +29,7 @@ def test_b27_josei_entry_and_n5_card_preserved(tmp_path):
     # + 12 (quoted) + 63 (sentence-quality)
     assert stats["reviewed_sentences"] == 528
     with sqlite3.connect(target) as conn:
-        assert conn.execute("PRAGMA user_version").fetchone()[0] == 1007
+        assert conn.execute("PRAGMA user_version").fetchone()[0] == 1008
         assert conn.execute("PRAGMA foreign_key_check").fetchall() == []
         sid = item["sent_id"]
         assert conn.execute(

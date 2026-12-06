@@ -25,7 +25,7 @@ def test_n1_batch_preserves_occurrences_and_earlier_batches(tmp_path):
                  jlpt_dir=DATA, supplement_path=DATA / "reading_supplement.tsv",
                  reviewed_content_path=batches)
     with sqlite3.connect(target) as conn:
-        assert conn.execute("PRAGMA user_version").fetchone()[0] == 1007
+        assert conn.execute("PRAGMA user_version").fetchone()[0] == 1008
         assert conn.execute("PRAGMA foreign_key_check").fetchall() == []
         # The sentence-quality batch retires superseded links; those rows stay in
         # the corpus but lose their word_sentences membership by design (B40).

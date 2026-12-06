@@ -20,7 +20,7 @@ def fixture():
     conn = sqlite3.connect(':memory:')
     conn.executescript(_SCHEMA)
     for ident, (ref, spelling) in enumerate([('1577100', '何'), ('2080990', '奇')], 1):
-        conn.execute('INSERT INTO word VALUES(?,?,?,NULL,?,NULL)', (ident, ref, spelling, 'fixture'))
+        conn.execute('INSERT INTO word(word_id, ent_seq, surface, reading, gloss, ke_pri) VALUES(?,?,?,NULL,?,NULL)', (ident, ref, spelling, 'fixture'))
     for item in SPEC['tokenizations']:
         conn.execute('INSERT INTO sentence VALUES(?,?,?,?)', (item['sent_id'], item['sent_id'], item['expected_text'], item['expected_translation']))
         conn.executemany('INSERT INTO sentence_token VALUES(?,?,?,?,?,?)',

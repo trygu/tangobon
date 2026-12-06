@@ -4,7 +4,8 @@ Parses the two dated EDRDG snapshots (``JMdict_e_examp.gz`` and
 ``examples.utf.gz``) using only the Python standard library and builds a
 flat word/sentence database with two contract views for the app:
 
-  * ``kanji_words(kanji, surface, reading, gloss, ke_pri, ent_seq)``
+  * ``kanji_words(kanji, surface, reading, gloss, ke_pri, ent_seq,
+    freq_band, common)``
   * ``word_sentences(word_id, surface, sent_id, text, translation)``
   * ``sentence_tokens(sent_id, pos, lemma, form, reading, entry_ref)``
   * ``jlpt_words(word, reading, level, jmdict_id, openjlpt_id)``
@@ -84,7 +85,7 @@ import sqlite3
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-USER_VERSION = 1007
+USER_VERSION = 1008
 
 # CJK ideographs (main block, Extension A, compatibility block). Surfaces
 # outside these ranges are treated as non-kanji.
@@ -99,6 +100,26 @@ FLAG_RE = re.compile(r"\[\d+\]")  # analysis flag (dropped)
 
 _COMMIT_EVERY = 20000
 
+def _parse_ke_pri(ke_pri):
+    """Parse JMdict ke_pri tags into (freq_band, common).
+
+    ``nf##`` is the corpus frequency band (1 = most common); the corpus
+    flags (ichi1/news1/spec1/gai1) mark commonness. Parsed once, here, so
+    every consumer orders by data instead of re-parsing the text blob —
+    the ke_pri-string bug (6 December 2026) demoted every common word
+    when a consumer got the parsing wrong.
+    """
+    if not ke_pri:
+        return None, 0
+    import re as _re
+    band = None
+    m = _re.search(r"\bnf(\d+)\b", ke_pri)
+    if m:
+        band = int(m.group(1))
+    common = 1 if any(t in ke_pri for t in ("ichi1", "news1", "spec1", "gai1")) else 0
+    return band, common
+
+
 _SCHEMA = """
 CREATE TABLE word(
     word_id INTEGER PRIMARY KEY,
@@ -107,8 +128,11 @@ CREATE TABLE word(
     reading TEXT,
     gloss TEXT NOT NULL,
     ke_pri TEXT,  -- space-joined JMdict frequency tags (ichi1 news1 nf01 ...), NULL if none
+    freq_band INTEGER,  -- parsed from ke_pri's nf## (1 = most common); NULL when untagged
+    common INTEGER,     -- 1 when ke_pri carries a commonness flag (ichi1/news1/spec1/gai1), else 0
     UNIQUE(ent_seq, surface)
 );
+CREATE INDEX idx_word_freq ON word(common DESC, freq_band);
 CREATE INDEX idx_word_surface ON word(surface);
 
 CREATE TABLE word_kanji(
@@ -138,7 +162,9 @@ SELECT wk.kanji AS kanji,
        w.reading AS reading,
        w.gloss AS gloss,
        w.ke_pri AS ke_pri,
-       w.ent_seq AS ent_seq
+       w.ent_seq AS ent_seq,
+       w.freq_band AS freq_band,
+       w.common AS common
 FROM word_kanji AS wk
 JOIN word AS w ON w.word_id = wk.word_id;
 
@@ -401,10 +427,12 @@ def _build_words(conn: sqlite3.Connection, jmdict_path: str | Path, stats: dict)
                 entry_kana = kana_only[0] if len(kana_only) == 1 else None
                 if ent_seq and surfaces and primary_gloss:
                     for surface, reading, ke_pri in surfaces:
+                        freq_band, common = _parse_ke_pri(ke_pri)
                         cur = conn.execute(
-                            "INSERT INTO word(ent_seq, surface, reading, gloss, ke_pri)"
-                            " VALUES(?,?,?,?,?)",
-                            (ent_seq, surface, reading or entry_kana, primary_gloss, ke_pri),
+                            "INSERT INTO word(ent_seq, surface, reading, gloss, ke_pri,"
+                            " freq_band, common) VALUES(?,?,?,?,?,?,?)",
+                            (ent_seq, surface, reading or entry_kana, primary_gloss, ke_pri,
+                             freq_band, common),
                         )
                         word_id = cur.lastrowid
                         for ch in set(KANJI_RE.findall(surface)):

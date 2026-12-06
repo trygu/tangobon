@@ -38,7 +38,9 @@ def fixture(tmp_path, defect=None):
     path.write_text(json.dumps(spec, ensure_ascii=False))
     conn = sqlite3.connect(":memory:")
     conn.executescript(_SCHEMA)
-    conn.execute("INSERT INTO word VALUES(1,?,?,?,?,?)", (item["ent_seq"], item["surface"], item["reading"], "fixture sense", None))
+    conn.execute(
+        "INSERT INTO word(word_id, ent_seq, surface, reading, gloss, ke_pri) VALUES(1,?,?,?,?,?)",
+        (item["ent_seq"], item["surface"], item["reading"], "fixture sense", None))
     return conn, path, item
 
 

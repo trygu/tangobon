@@ -71,6 +71,34 @@ def test_ke_pri_frequency_ordering(conn):
     assert untagged > 10000
 
 
+def test_freq_band_parsed_from_ke_pri(conn):
+    # Schema 1008: the ke_pri text blob is parsed once at build time —
+    # freq_band = the nf## number, common = a commonness flag. Consumers
+    # order by data, never re-parse the string (the ke_pri-string bug:
+    # an unparsed ranking silently demoted every common word).
+    row = conn.execute(
+        "SELECT freq_band, common FROM word WHERE surface='毎日'"
+    ).fetchone()
+    assert row is not None
+    assert row[0] == 1, "毎日 is nf01 — the top frequency band"
+    assert row[1] == 1
+    untagged = conn.execute(
+        "SELECT freq_band, common FROM word WHERE ke_pri IS NULL LIMIT 1"
+    ).fetchone()
+    assert untagged == (None, 0)
+
+
+def test_freq_ordering_matches_commonness(conn):
+    # The parsed ordering must put nf01 words ahead of nf40+ for the same kanji.
+    rows = conn.execute(
+        "SELECT surface, freq_band FROM kanji_words"
+        " WHERE kanji='日' AND freq_band IS NOT NULL ORDER BY freq_band LIMIT 3"
+    ).fetchall()
+    bands = [r[1] for r in rows]
+    assert bands == sorted(bands)
+    assert bands[0] == 1
+
+
 def test_word_sentences_contract(conn):
     n = conn.execute(
         "SELECT COUNT(*) FROM word_sentences WHERE surface='学校'"

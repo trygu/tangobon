@@ -1,0 +1,5519 @@
+{
+ "schema_version": 1,
+ "kind": "positional-context-reading-review",
+ "note": "For each unresolved kanji token position, the reviewer selects the correct in-context reading from the candidates (or provides one); approved positions enter context_reading_reviews.json's approved_occurrences with decision resolve.",
+ "sentences": [
+  {
+   "sent_id": "10330878_84579",
+   "text": "父は今朝普段より遅く会社に着いた。",
+   "translation": "My father got to his workplace later than usual this morning.",
+   "focus": "会",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "父",
+     "form": "父",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちち",
+       "ent_seq": "1497610"
+      },
+      {
+       "reading": "てて",
+       "ent_seq": "2872840"
+      },
+      {
+       "reading": "ちゃん",
+       "ent_seq": "2872881"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "今朝",
+     "form": "今朝",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "けさ",
+       "ent_seq": "1579100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "15926_177079",
+   "text": "君は速球が投げられますか。",
+   "translation": "Can you throw a fastball?",
+   "focus": "速",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "投げる",
+     "form": "投げられます",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なげる",
+       "ent_seq": "1447000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "17124_178272",
+   "text": "君の仕事は期待している水準に達していない。",
+   "translation": "Your work comes short of the expected standard.",
+   "focus": "水",
+   "unresolved_positions": [
+    {
+     "pos": 7,
+     "lemma": "達する",
+     "form": "達していない",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "たっする",
+       "ent_seq": "1416230"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "17228_178376",
+   "text": "君の言うことは極端じゃないか。",
+   "translation": "Aren't you pushing it too far?",
+   "focus": "端",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "言う",
+     "form": "言う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "18694_179834",
+   "text": "近頃は景気が良くない。",
+   "translation": "Business is so slow these days.",
+   "focus": "景",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "良い",
+     "form": "良くない",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "よい",
+       "ent_seq": "1605820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "18801_179942",
+   "text": "緊急の場合は、１１９番に電話しなさい。",
+   "translation": "In case of emergency, call 119.",
+   "focus": "急",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "場合",
+     "form": "場合",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ばあい",
+       "ent_seq": "1355810"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "19115_180338",
+   "text": "教育は潜在する能力の開発をめざすものだ。",
+   "translation": "Education aims to develop potential abilities.",
+   "focus": "潜",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "開発",
+     "form": "開発",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かいはつ",
+       "ent_seq": "1202880"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "19753_182620",
+   "text": "吸血鬼伝説はバルカン地方に流布している。",
+   "translation": "Legends of vampires flourish in the Balkans.",
+   "focus": "鬼",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "地方",
+     "form": "地方",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちほう",
+       "ent_seq": "1421450"
+      },
+      {
+       "reading": "じかた",
+       "ent_seq": "2796690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "19854_182726",
+   "text": "丘は川のほうまで下り坂になっています。",
+   "translation": "The hill slopes downward to the river.",
+   "focus": "坂",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "川",
+     "form": "川",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわ",
+       "ent_seq": "1390020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "20976_183852",
+   "text": "看護婦は患者の快適さに配慮しなくてはいけない。",
+   "translation": "The nurses must see to the comfort of their patients.",
+   "focus": "慮",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "快適",
+     "form": "快適さに",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かいてき",
+       "ent_seq": "1200120"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "21203_184075",
+   "text": "株式市場は今日、下落した。",
+   "translation": "The stock market has dropped today.",
+   "focus": "落",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "21886_236874",
+   "text": "外国人の一団が江戸、つまり東京に到着した。",
+   "translation": "A group of foreigners arrived in Edo, i.e. Tokyo.",
+   "focus": "戸",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "東京",
+     "form": "東京",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とうきょう",
+       "ent_seq": "1447690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "22163_185031",
+   "text": "海賊たちは７つの海を航海した。",
+   "translation": "The pirates sailed the seven seas.",
+   "focus": "賊",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "海",
+     "form": "海",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "うみ",
+       "ent_seq": "1201190"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "22191_185060",
+   "text": "海外向け食品の輸出は農業関連産業の柱の一つです。",
+   "translation": "Overseas food exports are one of the mainstays of agribusiness.",
+   "focus": "農",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "輸出",
+     "form": "輸出",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ゆしゅつ",
+       "ent_seq": "1538820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "22835_185703",
+   "text": "我々は他人との関係を構築し、維持していく。",
+   "translation": "We build and maintain relationships with others.",
+   "focus": "築",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "他人",
+     "form": "他人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "たにん",
+       "ent_seq": "1581400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "22840_185709",
+   "text": "我々は組織を強化しなくてはならん。",
+   "translation": "We must beef up our organization.",
+   "focus": "化",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "組織",
+     "form": "組織",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "そしき",
+       "ent_seq": "1397630"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "2325070_2319231",
+   "text": "和菓子にはやっぱり日本茶が合う。",
+   "translation": "Traditional Japanese sweets really do go well with Japanese tea.",
+   "focus": "菓",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "合う",
+     "form": "合う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あう",
+       "ent_seq": "1284430"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "236778_221986",
+   "text": "この工場はＣＤプレーヤーを生産している。",
+   "translation": "This factory produces CD players.",
+   "focus": "産",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "工場",
+     "form": "工場",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こうじょう",
+       "ent_seq": "1578700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "238202_176261",
+   "text": "警察は、群衆を解散させた。",
+   "translation": "The police broke up the crowd.",
+   "focus": "散",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "群衆",
+     "form": "群衆",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぐんしゅう",
+       "ent_seq": "1592510"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "23836_186700",
+   "text": "火事で４世帯が焼死した。",
+   "translation": "Four families were killed in the fire.",
+   "focus": "焼",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "世帯",
+     "form": "世帯",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "せたい",
+       "ent_seq": "1374170"
+      },
+      {
+       "reading": "しょたい",
+       "ent_seq": "2869002"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "239210_175256",
+   "text": "犬は人間の最も親しい友達である。",
+   "translation": "Dogs are man's closest friends.",
+   "focus": "友",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "最も",
+     "form": "最も",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もっとも",
+       "ent_seq": "1293700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "239774_174694",
+   "text": "言葉の学習には繰り返しが必要です。",
+   "translation": "Repetition plays an important role in language study.",
+   "focus": "繰",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "言葉",
+     "form": "言葉",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ことば",
+       "ent_seq": "1264540"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "240924_173546",
+   "text": "洪水で何百という畑が冠水した。",
+   "translation": "Hundreds of fields were submerged in the flood.",
+   "focus": "冠",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "畑",
+     "form": "畑",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "はたけ",
+       "ent_seq": "1476520"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "24189_187052",
+   "text": "家の横はつたで覆われていた。",
+   "translation": "The side of the house was covered with ivy.",
+   "focus": "横",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "覆う",
+     "form": "覆われていた",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おおう",
+       "ent_seq": "1588840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "242259_172216",
+   "text": "今朝、地面は霜で覆われていた。",
+   "translation": "The ground was covered with frost this morning.",
+   "focus": "霜",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今朝",
+     "form": "今朝",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "けさ",
+       "ent_seq": "1579100"
+      }
+     ]
+    },
+    {
+     "pos": 5,
+     "lemma": "覆う",
+     "form": "覆われていた",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おおう",
+       "ent_seq": "1588840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "242301_172173",
+   "text": "今度の休みはどこへ行くの？",
+   "translation": "Where are you going on your vacation?",
+   "focus": "休",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "行く",
+     "form": "行く",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いく",
+       "ent_seq": "1578850"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "242507_171968",
+   "text": "今日の格好はとっても粋ですね。",
+   "translation": "You're looking snappy today.",
+   "focus": "粋",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "格好",
+     "form": "格好",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かっこう",
+       "ent_seq": "1590480"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "242653_171822",
+   "text": "今日は、妹の誕生日です。",
+   "translation": "Today is my sister's birthday.",
+   "focus": "誕",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "242932_171543",
+   "text": "今日は昼食をとる時間がない。",
+   "translation": "I don't have enough time to eat lunch today.",
+   "focus": "昼",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "243116_171359",
+   "text": "今年の売り上げは倍増と見込んでいます。",
+   "translation": "Sales should double this year.",
+   "focus": "倍",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今年",
+     "form": "今年",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ことし",
+       "ent_seq": "1579130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "243324_171153",
+   "text": "今夜の講演は誰ですか。",
+   "translation": "Who is going to speak tonight?",
+   "focus": "講",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "誰",
+     "form": "誰",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "だれ",
+       "ent_seq": "1416830"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "243749_170732",
+   "text": "最近、彼のうわさを耳にしていない。",
+   "translation": "We haven't heard of him lately.",
+   "focus": "近",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "耳にする",
+     "form": "耳にしていない",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "みみにする",
+       "ent_seq": "2059550"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "244324_170160",
+   "text": "昨秋は晴天続きだった。",
+   "translation": "We had a spell of fine weather last autumn.",
+   "focus": "昨",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "晴天",
+     "form": "晴天",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "せいてん",
+       "ent_seq": "1376550"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "244346_170138",
+   "text": "昨日、東京は曇りでしたか。",
+   "translation": "Was it cloudy in Tokyo yesterday?",
+   "focus": "曇",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "昨日",
+     "form": "昨日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きのう",
+       "ent_seq": "1579260"
+      }
+     ]
+    },
+    {
+     "pos": 1,
+     "lemma": "東京",
+     "form": "東京",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とうきょう",
+       "ent_seq": "1447690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "244525_169961",
+   "text": "昨日は大雨だった。",
+   "translation": "We had a heavy rain yesterday.",
+   "focus": "雨",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "昨日",
+     "form": "昨日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きのう",
+       "ent_seq": "1579260"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "247455_167047",
+   "text": "私たちの学校では制服を着る。",
+   "translation": "We wear uniforms at our school.",
+   "focus": "服",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "247462_167040",
+   "text": "私たちの学校には立派な図書館があります。",
+   "translation": "We have a nice school library.",
+   "focus": "図",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "247486_167016",
+   "text": "私たちの学校は創立して５０年だ。",
+   "translation": "Our school is fifty years old.",
+   "focus": "創",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248120_166383",
+   "text": "私たちはその重要性を主張した。",
+   "translation": "We insisted on its importance.",
+   "focus": "張",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248143_166360",
+   "text": "私たちはその店を共同で経営している。",
+   "translation": "We run the store jointly.",
+   "focus": "共",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248145_166358",
+   "text": "私たちはその土地を処分しなければならない。",
+   "translation": "We have to dispose of the land.",
+   "focus": "処",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "lemma": "土地",
+     "form": "土地",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とち",
+       "ent_seq": "1445470"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248162_237364",
+   "text": "私たちはその問題を彼らと協議した。",
+   "translation": "We consulted them about the problem.",
+   "focus": "議",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248230_166274",
+   "text": "私たちはとても活発な討論をした。",
+   "translation": "We had a very vigorous debate.",
+   "focus": "討",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248460_166044",
+   "text": "私たちは遠征試合でほとんど負けてしまった。",
+   "translation": "We lost almost all our away games.",
+   "focus": "征",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "負ける",
+     "form": "負けてしまった",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "まける",
+       "ent_seq": "1497980"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248495_166009",
+   "text": "私たちは会合を延期しなければならなかった。",
+   "translation": "We had to put off the meeting.",
+   "focus": "延",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248664_165840",
+   "text": "私たちは午後９時シカゴ着の予定だった。",
+   "translation": "We were arriving in Chicago at 9:00 p.m.",
+   "focus": "着",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248762_165743",
+   "text": "私たちは散開して森の中を捜索した。",
+   "translation": "We spread out and began to search through the woods.",
+   "focus": "捜",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248777_165728",
+   "text": "私たちは支援を訴えた。",
+   "translation": "We made an appeal for support.",
+   "focus": "援",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248936_165569",
+   "text": "私たちは制服を支給された。",
+   "translation": "We were supplied with uniforms.",
+   "focus": "給",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "248949_165556",
+   "text": "私達が生きていくためには衣食住が必要です。",
+   "translation": "We need food, clothes and a home in order to live.",
+   "focus": "必",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249018_151423",
+   "text": "私達は他人の考えを尊重するべきです。",
+   "translation": "We should respect the ideas of others.",
+   "focus": "考",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "他人",
+     "form": "他人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "たにん",
+       "ent_seq": "1581400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249023_165482",
+   "text": "私たちは多くの困難に遭遇した。",
+   "translation": "We encountered many difficulties.",
+   "focus": "遭",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249028_165477",
+   "text": "私たちは太平洋の上空を飛んでいます。",
+   "translation": "We are flying over the Pacific.",
+   "focus": "太",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249100_151393",
+   "text": "私達は田舎の美しさを保存するべきだ。",
+   "translation": "We should preserve the beauties of the countryside.",
+   "focus": "存",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "田舎",
+     "form": "田舎",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いなか",
+       "ent_seq": "1442750"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249259_165249",
+   "text": "私たちは彼をよき先輩として尊敬している。",
+   "translation": "We respect him as a good senior.",
+   "focus": "輩",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249320_151297",
+   "text": "私達は美しい日没に見とれた。",
+   "translation": "We admired the beautiful sunset.",
+   "focus": "没",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "249332_165174",
+   "text": "私たちは富士山の景観に感嘆した。",
+   "translation": "We admired the view of Mt. Fuji.",
+   "focus": "嘆",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "富士山",
+     "form": "富士山",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ふじさん",
+       "ent_seq": "1496800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "25104_232251",
+   "text": "あなたは何か雑誌を購読していますか。",
+   "translation": "Do you subscribe to any magazines?",
+   "focus": "購",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "何か",
+     "form": "何か",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なにか",
+       "ent_seq": "1188270"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "25262_188123",
+   "text": "何か変わったことが起こったの？",
+   "translation": "Has anything strange happened?",
+   "focus": "変",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "何か",
+     "form": "何か",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なにか",
+       "ent_seq": "1188270"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "25396_188255",
+   "text": "音楽家が死んで遺族は貧困にさらされた。",
+   "translation": "The musician left his family poor.",
+   "focus": "遺",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "音楽家",
+     "form": "音楽家",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おんがくか",
+       "ent_seq": "1649500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "25692_188547",
+   "text": "奥様にどうかよろしくお伝えください。",
+   "translation": "Send my greetings to your wife.",
+   "focus": "奥",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "伝える",
+     "form": "お伝え",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "つたえる",
+       "ent_seq": "1441870"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "25871_188724",
+   "text": "猿はたくさん芸を覚える。",
+   "translation": "Monkeys can learn a lot of tricks.",
+   "focus": "芸",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "猿",
+     "form": "猿",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ましら",
+       "ent_seq": "2743210"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "26155_189008",
+   "text": "英国の首都ロンドンはテムズ川の河畔にある。",
+   "translation": "London, the capital of England, is on the Thames.",
+   "focus": "畔",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "川",
+     "form": "川",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわ",
+       "ent_seq": "1390020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "262574_151979",
+   "text": "私達の関係が発展することを希望しています。",
+   "translation": "I hope to see our relationship expand.",
+   "focus": "展",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "263023_151533",
+   "text": "私達は国民から麻薬を追放しなければならない。",
+   "translation": "We must rid the nation of drugs.",
+   "focus": "薬",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "263107_151449",
+   "text": "私達は昔鬼ごっこのような遊びをよくした。",
+   "translation": "We used to play games like tag.",
+   "focus": "鬼",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "遊び",
+     "form": "遊び",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あそび",
+       "ent_seq": "1542070"
+      },
+      {
+       "reading": "すさび",
+       "ent_seq": "2842308"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "263126_151430",
+   "text": "私達は息を殺して実験の結果を待った。",
+   "translation": "We held our breath and waited for the result of the experiment.",
+   "focus": "果",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "263137_151419",
+   "text": "私達は多少の遅れを考慮に入れなければいけません。",
+   "translation": "We must allow for some delays.",
+   "focus": "遅",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "264330_150227",
+   "text": "次の文章を日本語に直しなさい。",
+   "translation": "Put the following sentences into Japanese.",
+   "focus": "章",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "日本語",
+     "form": "日本語",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんご",
+       "ent_seq": "1464530"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "265002_149555",
+   "text": "失礼ですが御提案を修正させていただきます。",
+   "translation": "I beg to modify your proposal.",
+   "focus": "修",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "失礼",
+     "form": "失礼",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しつれい",
+       "ent_seq": "1320230"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "265013_149544",
+   "text": "湿気の多い気候はその半島の特色です。",
+   "translation": "A humid climate is characteristic of the peninsula.",
+   "focus": "島",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "湿気",
+     "form": "湿気",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しっけ",
+       "ent_seq": "1320410"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "265436_149121",
+   "text": "車が故障したので遅れました。",
+   "translation": "I was late because my car broke down.",
+   "focus": "故",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "車",
+     "form": "車",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しゃ",
+       "ent_seq": "2773260"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "265652_148906",
+   "text": "蛇をみたとき、彼女は悲鳴をあげた。",
+   "translation": "She screamed when she saw a snake.",
+   "focus": "鳴",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "蛇",
+     "form": "蛇",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "へび",
+       "ent_seq": "1323350"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "266296_148263",
+   "text": "周りの人達と比べると彼は本当に幸せそうだった。",
+   "translation": "He looked quite happy in contrast with those around him.",
+   "focus": "比",
+   "unresolved_positions": [
+    {
+     "pos": 8,
+     "lemma": "本当に",
+     "form": "本当に",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ほんとうに",
+       "ent_seq": "1611580"
+      }
+     ]
+    },
+    {
+     "pos": 9,
+     "lemma": "幸せ",
+     "form": "幸せ",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しあわせ",
+       "ent_seq": "1594060"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "266558_148001",
+   "text": "柔よく剛を制す。",
+   "translation": "Soft words win hard hearts.",
+   "focus": "剛",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "制する",
+     "form": "制す",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "せいする",
+       "ent_seq": "1374630"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "267335_147226",
+   "text": "女房の手は店員さんより一回り小さい。",
+   "translation": "My wife's hands are slightly smaller than the shop assistant's.",
+   "focus": "房",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "店員",
+     "form": "店員",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "てんいん",
+       "ent_seq": "1440670"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "268097_146465",
+   "text": "床は緑色に塗られていたが、一方壁は黄色だった。",
+   "translation": "The floor was painted green, while the walls were yellow.",
+   "focus": "一",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "緑色",
+     "form": "緑色に",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "みどりいろ",
+       "ent_seq": "1555320"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "壁",
+     "form": "壁",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かべ",
+       "ent_seq": "1509290"
+      }
+     ]
+    },
+    {
+     "pos": 8,
+     "lemma": "黄色",
+     "form": "黄色",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きいろ",
+       "ent_seq": "1576760"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "268112_146450",
+   "text": "招待された事は大変な名誉です。",
+   "translation": "It is a great honor to be invited.",
+   "focus": "名",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "招待",
+     "form": "招待",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しょうたい",
+       "ent_seq": "1349610"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "268127_146435",
+   "text": "昇進がより一層働く刺激となった。",
+   "translation": "Promotion was an incentive to harder work.",
+   "focus": "刺",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "昇進",
+     "form": "昇進",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しょうしん",
+       "ent_seq": "1349780"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "269555_145008",
+   "text": "真鍮は銅と亜鉛の合金である。",
+   "translation": "Brass is an alloy of copper and zinc.",
+   "focus": "亜",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "銅",
+     "form": "銅",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あかがね",
+       "ent_seq": "1582390"
+      },
+      {
+       "reading": "ドン",
+       "ent_seq": "2849679"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "269993_144570",
+   "text": "人の話に水を差さないでくれ。",
+   "translation": "Don't throw a wet blanket over our conversation.",
+   "focus": "話",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "水をさす",
+     "form": "水を差さないで",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "みずをさす",
+       "ent_seq": "1371290"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "270527_144039",
+   "text": "人生とは、一抹の泡みたいなものだ。",
+   "translation": "Man's but a bubble.",
+   "focus": "抹",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "泡",
+     "form": "泡",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あわ",
+       "ent_seq": "1517510"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "270944_143623",
+   "text": "水面に現れてるのは氷山の先端にすぎない。",
+   "translation": "What you see above the water is just the tip of the iceberg.",
+   "focus": "氷",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "水面",
+     "form": "水面",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "すいめん",
+       "ent_seq": "1372120"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "現れる",
+     "form": "現れてる",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あらわれる",
+       "ent_seq": "1263510"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "27195_190039",
+   "text": "一目で彼女に魅了された。",
+   "translation": "She attracted me at first sight.",
+   "focus": "魅",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "一目",
+     "form": "一目",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ひとめ",
+       "ent_seq": "1166950"
+      },
+      {
+       "reading": "いちもく",
+       "ent_seq": "2810460"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "272070_142500",
+   "text": "静岡で地震があったそうだ。",
+   "translation": "I hear there was an earthquake in Shizuoka.",
+   "focus": "岡",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "地震",
+     "form": "地震",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じしん",
+       "ent_seq": "1421210"
+      },
+      {
+       "reading": "ない",
+       "ent_seq": "2862777"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "272240_142330",
+   "text": "石炭を石油の代わりに使いました。",
+   "translation": "They substituted coal for oil.",
+   "focus": "炭",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "代わり",
+     "form": "代わり",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわり",
+       "ent_seq": "1590770"
+      },
+      {
+       "reading": "がわり",
+       "ent_seq": "2607630"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "272364_142206",
+   "text": "赤ん坊が毛糸の玉をもつれさせた。",
+   "translation": "The baby tangled the ball of yarn.",
+   "focus": "糸",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "赤ん坊",
+     "form": "赤ん坊",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あかんぼう",
+       "ent_seq": "1383310"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "273170_141401",
+   "text": "川が氾濫して広い地域が水浸しになった。",
+   "translation": "The river flooded a large area.",
+   "focus": "氾",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "川",
+     "form": "川",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわ",
+       "ent_seq": "1390020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "273211_141360",
+   "text": "川は町の３キロ下流で分岐する。",
+   "translation": "The river branches three kilometers below the town.",
+   "focus": "岐",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "川",
+     "form": "川",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわ",
+       "ent_seq": "1390020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "273541_141031",
+   "text": "選挙区の見直しの試みは、反対の壁にぶちあたりました。",
+   "translation": "Attempts to redraw voting districts have hit a wall of opposition.",
+   "focus": "直",
+   "unresolved_positions": [
+    {
+     "pos": 8,
+     "lemma": "壁",
+     "form": "壁",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かべ",
+       "ent_seq": "1509290"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "27359_190201",
+   "text": "一般に若者は形式を嫌う。",
+   "translation": "In general, young people dislike formality.",
+   "focus": "形",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "若者",
+     "form": "若者",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わかもの",
+       "ent_seq": "1324350"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "273842_140731",
+   "text": "禅は私たちの心を鍛練するといわれる。",
+   "translation": "They say Zen cultivates our mind.",
+   "focus": "禅",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "274259_140314",
+   "text": "総選挙がありそうだと言う噂が流れていた。",
+   "translation": "A general election was in the air.",
+   "focus": "挙",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "言う",
+     "form": "言う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "275515_137721",
+   "text": "大きな乗用車が止まり、背の高い女性が降りた。",
+   "translation": "A big car drew up and a tall lady got out.",
+   "focus": "乗",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "女性",
+     "form": "女性",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じょせい",
+       "ent_seq": "1345250"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "275555_137681",
+   "text": "大雨で盆栽がめちゃくちゃになった。",
+   "translation": "The heavy rain made a mess of the bonsai.",
+   "focus": "栽",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "大雨",
+     "form": "大雨",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おおあめ",
+       "ent_seq": "1413070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "275820_137416",
+   "text": "大雪の結果、彼女は遅れた。",
+   "translation": "She was late as a result of the heavy snow.",
+   "focus": "果",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "大雪",
+     "form": "大雪",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おおゆき",
+       "ent_seq": "1414350"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "275951_137285",
+   "text": "大部分の日本人が増税に反対した。",
+   "translation": "Most Japanese opposed a tax increase.",
+   "focus": "増",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "日本人",
+     "form": "日本人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんじん",
+       "ent_seq": "1464700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "27611_190450",
+   "text": "一人を除いて全員が彼の計画に賛成した。",
+   "translation": "All except one agreed to his plan.",
+   "focus": "除",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "一人",
+     "form": "一人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ひとり",
+       "ent_seq": "1576150"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "lemma": "全員",
+     "form": "全員",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぜんいん",
+       "ent_seq": "1394840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "276131_137105",
+   "text": "誰かから電話があったら一時に戻るといって下さい。",
+   "translation": "If anyone should phone, say I will be back at one o'clock.",
+   "focus": "時",
+   "unresolved_positions": [
+    {
+     "pos": 7,
+     "lemma": "戻る",
+     "form": "戻る",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もどる",
+       "ent_seq": "1535880"
+      },
+      {
+       "reading": "もとる",
+       "ent_seq": "1642200"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "27634_190473",
+   "text": "一人の教授がささやいた。",
+   "translation": "One of his colleagues whispered.",
+   "focus": "授",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "一人",
+     "form": "一人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ひとり",
+       "ent_seq": "1576150"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "276999_127091",
+   "text": "知らないほうが幸せな場合には、知ることは愚である。",
+   "translation": "Where ignorance is bliss, 'tis folly to be wise.",
+   "focus": "愚",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "幸せ",
+     "form": "幸せな",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しあわせ",
+       "ent_seq": "1594060"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "lemma": "場合",
+     "form": "場合",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ばあい",
+       "ent_seq": "1355810"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "277044_127046",
+   "text": "知識は欠乏しており、知恵はさらに乏しい。",
+   "translation": "Knowledge is scarce; wisdom is scarcer.",
+   "focus": "乏",
+   "unresolved_positions": [
+    {
+     "pos": 8,
+     "lemma": "乏しい",
+     "form": "乏しい",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とぼしい",
+       "ent_seq": "1584130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "277392_126698",
+   "text": "遅れまして、誠に申し訳ありません。",
+   "translation": "I'm awfully sorry that I was late.",
+   "focus": "誠",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "遅れる",
+     "form": "遅れまして",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おくれる",
+       "ent_seq": "1589040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "277764_126228",
+   "text": "朝は４脚、昼は２脚、そして夕は３脚で歩くものは何か。",
+   "translation": "What goes on four legs in the morning, two legs at noon, and three legs in the evening?",
+   "focus": "夕",
+   "unresolved_positions": [
+    {
+     "pos": 14,
+     "lemma": "何か",
+     "form": "何か",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なにか",
+       "ent_seq": "1188270"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "277794_126198",
+   "text": "朝食はバイキング形式だって。",
+   "translation": "Breakfast is a smorgasbord.",
+   "focus": "形",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "朝食",
+     "form": "朝食",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちょうしょく",
+       "ent_seq": "1428390"
+      },
+      {
+       "reading": "あさげ",
+       "ent_seq": "2863028"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "277952_126041",
+   "text": "腸の具合が悪い。",
+   "translation": "I have trouble with my bowels.",
+   "focus": "腸",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "具合",
+     "form": "具合",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぐあい",
+       "ent_seq": "1592500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "278267_125725",
+   "text": "沈黙は承諾を意味する事が多い。",
+   "translation": "Silence often implies consent.",
+   "focus": "諾",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "沈黙",
+     "form": "沈黙",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちんもく",
+       "ent_seq": "1431810"
+      },
+      {
+       "reading": "しじま",
+       "ent_seq": "2849868"
+      },
+      {
+       "reading": "ちんもく",
+       "ent_seq": "5531003"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "278271_125721",
+   "text": "賃金と物価の悪循環を断ち切ることは困難だ。",
+   "translation": "It is difficult to break the vicious circle of wages and prices.",
+   "focus": "循",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "賃金",
+     "form": "賃金",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちんぎん",
+       "ent_seq": "1431990"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "278686_125307",
+   "text": "敵は夜に私達を攻撃した。",
+   "translation": "The enemy attacked us at night.",
+   "focus": "撃",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "夜",
+     "form": "夜",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "や",
+       "ent_seq": "2827999"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "278747_125246",
+   "text": "鉄は最も有用な金属です。",
+   "translation": "Iron is the most useful metal.",
+   "focus": "鉄",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "最も",
+     "form": "最も",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もっとも",
+       "ent_seq": "1293700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "279095_124898",
+   "text": "田舎の生活にすぐ慣れるでしょう。",
+   "translation": "You'll soon get used to living in the country.",
+   "focus": "活",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "田舎",
+     "form": "田舎",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いなか",
+       "ent_seq": "1442750"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "279426_124568",
+   "text": "都会と田舎の生活の中庸を見つけるのは難しい。",
+   "translation": "It is difficult to find a happy medium between city and countryside.",
+   "focus": "庸",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "田舎",
+     "form": "田舎",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いなか",
+       "ent_seq": "1442750"
+      }
+     ]
+    },
+    {
+     "pos": 11,
+     "lemma": "難しい",
+     "form": "難しい",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "むずかしい",
+       "ent_seq": "1460850"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "279783_124211",
+   "text": "東京は今や世界経済の中枢だ。",
+   "translation": "Tokyo is now a center of the world economy.",
+   "focus": "枢",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "東京",
+     "form": "東京",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とうきょう",
+       "ent_seq": "1447690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "279842_124151",
+   "text": "東洋の陶器に興味があります。",
+   "translation": "I have an interest in oriental ceramics.",
+   "focus": "洋",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "陶器",
+     "form": "陶器",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とうき",
+       "ent_seq": "1450610"
+      },
+      {
+       "reading": "すえき",
+       "ent_seq": "1983990"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "280295_123700",
+   "text": "同じ事が国家についても当てはまる。",
+   "translation": "The same is true of the nation.",
+   "focus": "家",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "同じ",
+     "form": "同じ",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おなじ",
+       "ent_seq": "1451750"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "280618_123380",
+   "text": "読書は語彙を増やすのに役に立つ。",
+   "translation": "Reading helps you build up your vocabulary.",
+   "focus": "彙",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "読書",
+     "form": "読書",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "どくしょ",
+       "ent_seq": "1456420"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "280913_123087",
+   "text": "二人の男は刑務所から釈放された。",
+   "translation": "The two men were released from jail.",
+   "focus": "二",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "男",
+     "form": "男",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おとこ",
+       "ent_seq": "1419990"
+      },
+      {
+       "reading": "おのこ",
+       "ent_seq": "2742850"
+      },
+      {
+       "reading": "お",
+       "ent_seq": "2742870"
+      },
+      {
+       "reading": "なん",
+       "ent_seq": "2742890"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281119_122883",
+   "text": "日光で看板の文字があせた。",
+   "translation": "The sun had faded the lettering on the sign.",
+   "focus": "板",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "文字",
+     "form": "文字",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もじ",
+       "ent_seq": "1505390"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281213_122789",
+   "text": "日本では英語教育が盛んである。",
+   "translation": "English education flourishes in Japan.",
+   "focus": "盛",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281223_122779",
+   "text": "日本では給料は大体年功序列による。",
+   "translation": "In Japan wages are usually in proportion to seniority.",
+   "focus": "序",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281244_122758",
+   "text": "日本では昼間でも夜でもタクシーを拾うことができる。",
+   "translation": "In Japan you can always catch a cab, day or night.",
+   "focus": "拾",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "lemma": "昼間",
+     "form": "昼間",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ひるま",
+       "ent_seq": "1581710"
+      }
+     ]
+    },
+    {
+     "pos": 5,
+     "lemma": "夜",
+     "form": "夜",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "や",
+       "ent_seq": "2827999"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281369_122633",
+   "text": "日本の牛は広範囲に霜降りがある。",
+   "translation": "In Japan beef has a high degree of marbled fat.",
+   "focus": "霜",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "牛",
+     "form": "牛",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぎゅう",
+       "ent_seq": "2085820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281454_122549",
+   "text": "日本の貿易黒字は史上最高を記録しました。",
+   "translation": "Japan's trade surplus soared to a record high.",
+   "focus": "史",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281525_122478",
+   "text": "日本は原綿の供給を海外に仰ぐ。",
+   "translation": "Japan depends on overseas countries for the supply of raw cotton.",
+   "focus": "仰",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281594_122409",
+   "text": "日本は南北に長い国です。",
+   "translation": "Japan is a very long country from north to south.",
+   "focus": "南",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281718_122285",
+   "text": "日本人の精神はその独特の風土に根ざしている。",
+   "translation": "It is the particular environment that has shaped the Japanese mentality.",
+   "focus": "神",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本人",
+     "form": "日本人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんじん",
+       "ent_seq": "1464700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "281746_122257",
+   "text": "日本人は感情に対してあまりにも過敏だ。",
+   "translation": "The Japanese are too sensitive about feelings.",
+   "focus": "敏",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "日本人",
+     "form": "日本人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんじん",
+       "ent_seq": "1464700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "282338_121667",
+   "text": "波が激しく防波堤にぶつかった。",
+   "translation": "The waves dashed against the seawall.",
+   "focus": "堤",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "波",
+     "form": "波",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なみ",
+       "ent_seq": "1470970"
+      },
+      {
+       "reading": "ぽ",
+       "ent_seq": "2826950"
+      },
+      {
+       "reading": "は",
+       "ent_seq": "2844141"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "28383_191222",
+   "text": "以下の空欄部分にご記入頂くだけで結構です。",
+   "translation": "All you have to do is fill in the blanks below.",
+   "focus": "欄",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "以下",
+     "form": "以下",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いか",
+       "ent_seq": "1155060"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "283888_107858",
+   "text": "彼は決して紳士的ではない。",
+   "translation": "He is anything but a gentleman.",
+   "focus": "紳",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "決して",
+     "form": "決して",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "けっして",
+       "ent_seq": "1254130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "285608_118056",
+   "text": "彼の演説は私達にとても感銘を与えた。",
+   "translation": "His speech impressed us very much.",
+   "focus": "銘",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "私たち",
+     "form": "私達",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "286028_117636",
+   "text": "彼の言うことには理論の飛躍がありすぎる。",
+   "translation": "There is a leap of logic in what he says.",
+   "focus": "躍",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "言う",
+     "form": "言う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "286141_117523",
+   "text": "彼の言葉には偽りが無い。",
+   "translation": "He is sincere in what he says.",
+   "focus": "偽",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "言葉",
+     "form": "言葉",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ことば",
+       "ent_seq": "1264540"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "286438_117227",
+   "text": "彼の仕事は標準以下だ。",
+   "translation": "His work is below average.",
+   "focus": "標",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "以下",
+     "form": "以下",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いか",
+       "ent_seq": "1155060"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "286542_117124",
+   "text": "彼の自叙伝が今日発売され、午前中に完売した。",
+   "translation": "His autobiography was released today and was sold out by noon.",
+   "focus": "叙",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "287033_116635",
+   "text": "彼の祖父は高級軍人だった。",
+   "translation": "His grandfather was a soldier of high degree.",
+   "focus": "級",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "祖父",
+     "form": "祖父",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "そふ",
+       "ent_seq": "1396840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "28718_191556",
+   "text": "愛の力は世界を動かす。",
+   "translation": "Love makes the world go round.",
+   "focus": "世",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "愛",
+     "form": "愛",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あい",
+       "ent_seq": "1150410"
+      },
+      {
+       "reading": "まな",
+       "ent_seq": "2751070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "288306_115363",
+   "text": "彼は、両親の負担になった。",
+   "translation": "He was a burden to his parents.",
+   "focus": "担",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "両親",
+     "form": "両親",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "りょうしん",
+       "ent_seq": "1602710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "289923_113750",
+   "text": "彼はこの数年間ずっと身体の具合が良くない。",
+   "translation": "He has not been in good health for some years.",
+   "focus": "具",
+   "unresolved_positions": [
+    {
+     "pos": 9,
+     "lemma": "良い",
+     "form": "良くない",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "よい",
+       "ent_seq": "1605820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "293027_110659",
+   "text": "彼はメキシコ駐在日本公使に任命された。",
+   "translation": "He was appointed Japanese minister to Mexico.",
+   "focus": "駐",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "294689_109000",
+   "text": "彼は海水から塩を結晶させて取り出した。",
+   "translation": "He crystallized salt from seawater.",
+   "focus": "晶",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "塩",
+     "form": "塩",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しお",
+       "ent_seq": "1576630"
+      },
+      {
+       "reading": "えん",
+       "ent_seq": "2847901"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "296036_107650",
+   "text": "彼は鍵をかけて宝石を金庫にしまいこんだ。",
+   "translation": "He locked up his jewels in the safe.",
+   "focus": "宝",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "金庫",
+     "form": "金庫",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きんこ",
+       "ent_seq": "1242850"
+      },
+      {
+       "reading": "かねぐら",
+       "ent_seq": "1578130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "297390_106295",
+   "text": "彼は私たちの会話を妨害した。",
+   "translation": "He broke in on our conversation.",
+   "focus": "妨",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "私たち",
+     "form": "私たち",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたしたち",
+       "ent_seq": "1311300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "298449_105240",
+   "text": "彼は自らを日本のエジソンと称した。",
+   "translation": "He called himself an Edison of Japan.",
+   "focus": "自",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "301084_102610",
+   "text": "彼は他人の私事を侵害する。",
+   "translation": "He invades the privacy of others.",
+   "focus": "侵",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "他人",
+     "form": "他人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "たにん",
+       "ent_seq": "1581400"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "lemma": "私事",
+     "form": "私事",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "わたくしごと",
+       "ent_seq": "1579530"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "303531_100166",
+   "text": "彼は平和を促進するために尽力した。",
+   "translation": "He worked hard to promote peace.",
+   "focus": "促",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "平和",
+     "form": "平和",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "へいわ",
+       "ent_seq": "1508070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "303552_100145",
+   "text": "彼は壁を全て緑色に塗った。",
+   "translation": "He painted all the walls green.",
+   "focus": "緑",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "壁",
+     "form": "壁",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かべ",
+       "ent_seq": "1509290"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "30360_193195",
+   "text": "もっと良い暮らしができますように。",
+   "translation": "May God show us a better life!",
+   "focus": "暮",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "良い",
+     "form": "良い",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "よい",
+       "ent_seq": "1605820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "306293_97408",
+   "text": "彼らは皆、根は善良な男たちなのだ。",
+   "translation": "They are all good men at heart.",
+   "focus": "根",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "皆",
+     "form": "皆",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "みんな",
+       "ent_seq": "1202150"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "男",
+     "form": "男",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おとこ",
+       "ent_seq": "1419990"
+      },
+      {
+       "reading": "おのこ",
+       "ent_seq": "2742850"
+      },
+      {
+       "reading": "お",
+       "ent_seq": "2742870"
+      },
+      {
+       "reading": "なん",
+       "ent_seq": "2742890"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "306843_96861",
+   "text": "彼らは銃で武装した。",
+   "translation": "They armed themselves with guns.",
+   "focus": "装",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "銃",
+     "form": "銃",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じゅう",
+       "ent_seq": "1337000"
+      },
+      {
+       "reading": "つつ",
+       "ent_seq": "2864475"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "308933_94773",
+   "text": "彼女に目をかけられれば、あなたは安泰でいられますよ。",
+   "translation": "Try to stay on her good side and you'll be on easy street.",
+   "focus": "泰",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "目をかける",
+     "form": "目をかけられれば",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "めをかける",
+       "ent_seq": "2750430"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "318135_85578",
+   "text": "琵琶湖は日本で一番大きな湖です。",
+   "translation": "Lake Biwa is the largest lake in Japan.",
+   "focus": "湖",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "318490_85223",
+   "text": "品物は昨日出荷されました。",
+   "translation": "The goods were sent out yesterday.",
+   "focus": "荷",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "昨日",
+     "form": "昨日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きのう",
+       "ent_seq": "1579260"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "319109_84605",
+   "text": "父は強盗と取っ組み合いをした。",
+   "translation": "My father struggled with the robber.",
+   "focus": "盗",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "父",
+     "form": "父",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちち",
+       "ent_seq": "1497610"
+      },
+      {
+       "reading": "てて",
+       "ent_seq": "2872840"
+      },
+      {
+       "reading": "ちゃん",
+       "ent_seq": "2872881"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "319972_83744",
+   "text": "物質は温度によって形を変える。",
+   "translation": "Matter changes its form according to temperature.",
+   "focus": "温",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "物質",
+     "form": "物質",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぶっしつ",
+       "ent_seq": "1502560"
+      },
+      {
+       "reading": "ものしち",
+       "ent_seq": "2865888"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "320333_83383",
+   "text": "変な魚が針にかかっている。",
+   "translation": "A strange fish is on the hook.",
+   "focus": "針",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "魚",
+     "form": "魚",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "さかな",
+       "ent_seq": "1578010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "322783_80932",
+   "text": "無罪の男が誤って逮捕された。",
+   "translation": "An innocent man was arrested by mistake.",
+   "focus": "誤",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "男",
+     "form": "男",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おとこ",
+       "ent_seq": "1419990"
+      },
+      {
+       "reading": "おのこ",
+       "ent_seq": "2742850"
+      },
+      {
+       "reading": "お",
+       "ent_seq": "2742870"
+      },
+      {
+       "reading": "なん",
+       "ent_seq": "2742890"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "323224_80493",
+   "text": "明日の夜から雨だから置き傘をしていこう。",
+   "translation": "It's supposed to rain tomorrow night, so let's leave our umbrellas until then.",
+   "focus": "傘",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "明日",
+     "form": "明日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あした",
+       "ent_seq": "1584660"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "lemma": "夜",
+     "form": "夜",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "や",
+       "ent_seq": "2827999"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "326509_77210",
+   "text": "和服姿の男性は東京ではもうあまり見かけない。",
+   "translation": "Men in kimonos are no longer a common sight in Tokyo.",
+   "focus": "姿",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "東京",
+     "form": "東京",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とうきょう",
+       "ent_seq": "1447690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "327048_76672",
+   "text": "ショービジネスというのは本当に華やかだ。",
+   "translation": "Show business is really glamorous.",
+   "focus": "華",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "本当に",
+     "form": "本当に",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ほんとうに",
+       "ent_seq": "1611580"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "327510_76208",
+   "text": "警察が医療事故の立件に消極的だ。",
+   "translation": "The police are reluctant to pursue criminal charges in medical cases.",
+   "focus": "極",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "事故",
+     "form": "事故",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じこ",
+       "ent_seq": "1313850"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "327573_76145",
+   "text": "今日のトピックは「北朝鮮による日本人拉致問題」です。",
+   "translation": "Today's topic is \"the problem of Japanese people abducted by North Korea\".",
+   "focus": "北",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "今日",
+     "form": "今日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょう",
+       "ent_seq": "1579110"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "日本人",
+     "form": "日本人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんじん",
+       "ent_seq": "1464700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "327977_75741",
+   "text": "姫君は皇帝に寛恕を請いました。",
+   "translation": "The princess begged forgiveness from the emperor.",
+   "focus": "姫",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "請う",
+     "form": "請いました",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こう",
+       "ent_seq": "1592920"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "328824_74895",
+   "text": "土曜日、去年から通い始めた陶芸教室。",
+   "translation": "Saturday is the pottery class I've been attending since last year.",
+   "focus": "陶",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "去年",
+     "form": "去年",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きょねん",
+       "ent_seq": "1231690"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "33858_196679",
+   "text": "ヘレブラント博士はそのすぐれた大学の准教授である。",
+   "translation": "Dr. Hellebrandt is an associate professor in that excellent university.",
+   "focus": "准",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "博士",
+     "form": "博士",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "はかせ",
+       "ent_seq": "1474620"
+      },
+      {
+       "reading": "はくし",
+       "ent_seq": "2834601"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "34186_197006",
+   "text": "戦争の直前、日本がフランスと同盟を結びました。",
+   "translation": "Japan entered into an alliance with France just before the war.",
+   "focus": "盟",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "36827_199625",
+   "text": "トロール漁船は沿岸の魚をとりつくしました。",
+   "translation": "Fishing trawlers have fished out all the local waters.",
+   "focus": "沿",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "魚",
+     "form": "魚",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "さかな",
+       "ent_seq": "1578010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "37153_199952",
+   "text": "トムは現代美術を見る目がある。",
+   "translation": "Tom has an eye for modern art.",
+   "focus": "美",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "現代",
+     "form": "現代",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "げんだい",
+       "ent_seq": "1263810"
+      },
+      {
+       "reading": "ヒュンダイ",
+       "ent_seq": "5255173"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "374651_191878",
+   "text": "わたしはあなたの言うことが理解できる。",
+   "translation": "I can understand what you are saying.",
+   "focus": "解",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "言う",
+     "form": "言う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "393791_393790",
+   "text": "ジャスティン班長、亜空間レーダーに反応出ました！",
+   "translation": "Squad Leader Justin, a blip's appeared on the hyperspace radar!",
+   "focus": "班",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "反応",
+     "form": "反応",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "はんのう",
+       "ent_seq": "1480210"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "39840_202606",
+   "text": "ついに父は妥協した。",
+   "translation": "Finally, my father compromised.",
+   "focus": "妥",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "父",
+     "form": "父",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちち",
+       "ent_seq": "1497610"
+      },
+      {
+       "reading": "てて",
+       "ent_seq": "2872840"
+      },
+      {
+       "reading": "ちゃん",
+       "ent_seq": "2872881"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "41650_204407",
+   "text": "そんなことは君が文句を言う理由にはならないよ。",
+   "translation": "That doesn't give you grounds for complaining.",
+   "focus": "句",
+   "unresolved_positions": [
+    {
+     "pos": 7,
+     "lemma": "言う",
+     "form": "言う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    },
+    {
+     "pos": 8,
+     "lemma": "理由",
+     "form": "理由",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "りゆう",
+       "ent_seq": "1550140"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "42427_205184",
+   "text": "それは昨日の産経新聞に掲載された。",
+   "translation": "It came out in yesterday's Sankei.",
+   "focus": "掲",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "昨日",
+     "form": "昨日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きのう",
+       "ent_seq": "1579260"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "42582_205340",
+   "text": "それは遺憾ながら本当だ。",
+   "translation": "That, while regrettable, is true.",
+   "focus": "憾",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "本当",
+     "form": "本当",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ほんとう",
+       "ent_seq": "1523060"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "43512_206266",
+   "text": "その洋服は彼女の赤い髪に合う。",
+   "translation": "That dress matches her red hair.",
+   "focus": "髪",
+   "unresolved_positions": [
+    {
+     "pos": 7,
+     "lemma": "合う",
+     "form": "合う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あう",
+       "ent_seq": "1284430"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "43515_206269",
+   "text": "その幼児は放射線にさらされていた。",
+   "translation": "The infant has been exposed to radioactive rays.",
+   "focus": "射",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "幼児",
+     "form": "幼児",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ようじ",
+       "ent_seq": "1545160"
+      },
+      {
+       "reading": "おさなご",
+       "ent_seq": "1545150"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44084_206835",
+   "text": "その別荘は清潔で整然としていた。",
+   "translation": "The cottage was clean and tidy.",
+   "focus": "潔",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "整然",
+     "form": "整然と",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "せいぜん",
+       "ent_seq": "1376200"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44116_206867",
+   "text": "その文書は本物でも偽造されたものでもない。",
+   "translation": "The document is neither genuine nor forged.",
+   "focus": "偽",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "文書",
+     "form": "文書",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぶんしょ",
+       "ent_seq": "1583840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "441338_124138",
+   "text": "盗人にも仁義。",
+   "translation": "There is honor even among thieves.",
+   "focus": "仁",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "盗人",
+     "form": "盗人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぬすびと",
+       "ent_seq": "1448390"
+      },
+      {
+       "reading": "ぬすっと",
+       "ent_seq": "2863047"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44153_206904",
+   "text": "その物語の舞台は明治末期の日本である。",
+   "translation": "The setting of the story is Japan in the late Meiji period.",
+   "focus": "舞",
+   "unresolved_positions": [
+    {
+     "pos": 8,
+     "lemma": "日本",
+     "form": "日本",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほん",
+       "ent_seq": "1582710"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44208_206959",
+   "text": "その部屋は居心地の良い感じがした。",
+   "translation": "The room had a nice cozy feel.",
+   "focus": "感",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "良い",
+     "form": "良い",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "よい",
+       "ent_seq": "1605820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44230_206980",
+   "text": "その部屋に彼の声が反響した。",
+   "translation": "The room echoes with his voice.",
+   "focus": "響",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "声",
+     "form": "声",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こえ",
+       "ent_seq": "1380440"
+      },
+      {
+       "reading": "しょう",
+       "ent_seq": "2843115"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44335_207085",
+   "text": "その美しさを言葉では描写できない。",
+   "translation": "Words cannot describe the beauty.",
+   "focus": "写",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "言葉",
+     "form": "言葉",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ことば",
+       "ent_seq": "1264540"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44392_207141",
+   "text": "その悲しい光景を思い描くと彼女の目には涙があふれた。",
+   "translation": "Her eyes were filled with tears when she pictured the sad scene to herself.",
+   "focus": "描",
+   "unresolved_positions": [
+    {
+     "pos": 9,
+     "lemma": "涙",
+     "form": "涙",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なみだ",
+       "ent_seq": "1555930"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "44570_207319",
+   "text": "その日本語に対応する英語はない。",
+   "translation": "That Japanese word has no equivalent in English.",
+   "focus": "対",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "日本語",
+     "form": "日本語",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんご",
+       "ent_seq": "1464530"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45119_207863",
+   "text": "その地方は大規模に開発されるだろう。",
+   "translation": "It seems the rural area will be developed on a large scale.",
+   "focus": "方",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "開発",
+     "form": "開発",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かいはつ",
+       "ent_seq": "1202880"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "452255_145782",
+   "text": "食物は胃の中で消化される。",
+   "translation": "Food is digested in the stomach.",
+   "focus": "胃",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "食物",
+     "form": "食物",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しょくもつ",
+       "ent_seq": "1358620"
+      },
+      {
+       "reading": "くいもの",
+       "ent_seq": "1640430"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45324_208067",
+   "text": "その男は腰に拳銃をさげていた。",
+   "translation": "The man wore a gun on his hip.",
+   "focus": "拳",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "男",
+     "form": "男",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おとこ",
+       "ent_seq": "1419990"
+      },
+      {
+       "reading": "おのこ",
+       "ent_seq": "2742850"
+      },
+      {
+       "reading": "お",
+       "ent_seq": "2742870"
+      },
+      {
+       "reading": "なん",
+       "ent_seq": "2742890"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45486_208229",
+   "text": "その大臣は不正取引によって窮地に立ちました。",
+   "translation": "The minister was in a fix over illegal dealings.",
+   "focus": "窮",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "大臣",
+     "form": "大臣",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "だいじん",
+       "ent_seq": "1414160"
+      },
+      {
+       "reading": "おとど",
+       "ent_seq": "2610880"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45494_208237",
+   "text": "その大惨事で生き残った乗客はほとんどいなかった。",
+   "translation": "Few passengers survived the catastrophe.",
+   "focus": "惨",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "乗客",
+     "form": "乗客",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じょうきゃく",
+       "ent_seq": "1580490"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45634_208376",
+   "text": "その僧は子供たちの遊びに参加した。",
+   "translation": "The priest participated in the children's game.",
+   "focus": "僧",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "遊び",
+     "form": "遊び",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あそび",
+       "ent_seq": "1542070"
+      },
+      {
+       "reading": "すさび",
+       "ent_seq": "2842308"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45635_208377",
+   "text": "その訴訟の判事は公平ではなかった。",
+   "translation": "The judge in the case was not fair.",
+   "focus": "訟",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "公平",
+     "form": "公平",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こうへい",
+       "ent_seq": "1274640"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45671_141094",
+   "text": "船は波に翻弄されていた。",
+   "translation": "The ship was at the mercy of the waves.",
+   "focus": "弄",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "波",
+     "form": "波",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なみ",
+       "ent_seq": "1470970"
+      },
+      {
+       "reading": "ぽ",
+       "ent_seq": "2826950"
+      },
+      {
+       "reading": "は",
+       "ent_seq": "2844141"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45691_208435",
+   "text": "その船は海を漂流した。",
+   "translation": "The boat drifted about on the sea.",
+   "focus": "漂",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "海",
+     "form": "海",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "うみ",
+       "ent_seq": "1201190"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45727_208468",
+   "text": "その戦争は日本人の核兵器に対する見方に影響を与えた。",
+   "translation": "The war affected the way the Japanese view nuclear weapons.",
+   "focus": "兵",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "日本人",
+     "form": "日本人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にほんじん",
+       "ent_seq": "1464700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "45772_208513",
+   "text": "その川には鉄橋がすでに建設中だ。",
+   "translation": "A railway bridge is already being built over the river.",
+   "focus": "橋",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "川",
+     "form": "川",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かわ",
+       "ent_seq": "1390020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46137_213263",
+   "text": "そのキリスト教徒は自分の信念を断固として貫く。",
+   "translation": "The devout Christian persists in his belief.",
+   "focus": "貫",
+   "unresolved_positions": [
+    {
+     "pos": 7,
+     "lemma": "断固",
+     "form": "断固として",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "だんこ",
+       "ent_seq": "1419600"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46206_208946",
+   "text": "その場合には警察を呼びなさい。",
+   "translation": "In that case, call the police.",
+   "focus": "察",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "場合",
+     "form": "場合",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ばあい",
+       "ent_seq": "1355810"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46436_209175",
+   "text": "その少女は大きくなってすらりとした女性になった。",
+   "translation": "The girl has grown into a slender woman.",
+   "focus": "性",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "少女",
+     "form": "少女",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しょうじょ",
+       "ent_seq": "1580290"
+      },
+      {
+       "reading": "おとめ",
+       "ent_seq": "2855480"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46601_209340",
+   "text": "その女性は一人一人を注意深く診断している。",
+   "translation": "She'll diagnose each person carefully.",
+   "focus": "診",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "女性",
+     "form": "女性",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じょせい",
+       "ent_seq": "1345250"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46610_209349",
+   "text": "その女性の顔には悲しみの跡があった。",
+   "translation": "The woman's face was marked with grief.",
+   "focus": "跡",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "女性",
+     "form": "女性",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じょせい",
+       "ent_seq": "1345250"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "46697_209436",
+   "text": "その週間は差別とは関係がなかった。",
+   "translation": "That week had nothing to do with discrimination.",
+   "focus": "差",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "関係が無い",
+     "form": "関係がなかった",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かんけいがない",
+       "ent_seq": "2076030"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "48113_210842",
+   "text": "その顧客の苦情は微妙な問題に関わるものだった。",
+   "translation": "The customer's complaint was about a sensitive issue.",
+   "focus": "苦",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "顧客",
+     "form": "顧客",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こきゃく",
+       "ent_seq": "1578540"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "48511_211237",
+   "text": "その計画は世論の圧力で中止になった。",
+   "translation": "The plan was given up under the pressure of public opinion.",
+   "focus": "圧",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "世論",
+     "form": "世論",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "よろん",
+       "ent_seq": "1606150"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "48713_211437",
+   "text": "その魚と肉を冷凍してください。",
+   "translation": "Please freeze the fish and meat.",
+   "focus": "凍",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "魚",
+     "form": "魚",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "さかな",
+       "ent_seq": "1578010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "48717_211441",
+   "text": "その巨人は誰にも愛されなかった。",
+   "translation": "The giant was not loved by anybody.",
+   "focus": "巨",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "愛する",
+     "form": "愛されなかった",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あいする",
+       "ent_seq": "1150450"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "49236_211958",
+   "text": "その火山は今年２度噴火した。",
+   "translation": "The volcano has erupted twice this year.",
+   "focus": "噴",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "今年",
+     "form": "今年",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ことし",
+       "ent_seq": "1579130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "49461_212183",
+   "text": "その王は４０年間にわたって人民の上に君臨した。",
+   "translation": "The king reigned over his people for forty years.",
+   "focus": "君",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "王",
+     "form": "王",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おう",
+       "ent_seq": "1629200"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "49471_212192",
+   "text": "その煙突は真っ黒い煙を噴出している。",
+   "translation": "The chimney is belching black smoke.",
+   "focus": "噴",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "煙",
+     "form": "煙",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "けむり",
+       "ent_seq": "1177180"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "49876_212593",
+   "text": "そのホテルは彼の叔父によって経営されている。",
+   "translation": "The hotel is run by his uncle.",
+   "focus": "営",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "叔父",
+     "form": "叔父",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おじ",
+       "ent_seq": "1607070"
+      },
+      {
+       "reading": "おとおじ",
+       "ent_seq": "2648960"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "50413_213128",
+   "text": "そのことは人間全般に言える。",
+   "translation": "That can be said of mankind at large.",
+   "focus": "般",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "言う",
+     "form": "言える",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いう",
+       "ent_seq": "1587040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "50955_213667",
+   "text": "そこに行くかもしれないが、それは事情次第だ。",
+   "translation": "I may go there, but that depends.",
+   "focus": "情",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "行く",
+     "form": "行く",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いく",
+       "ent_seq": "1578850"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "53741_216437",
+   "text": "ジェーンは成長して素敵な女性になった。",
+   "translation": "Jane grew up to be a fine lady.",
+   "focus": "成",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "女性",
+     "form": "女性",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じょせい",
+       "ent_seq": "1345250"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "537811_187703",
+   "text": "何の冒険もしないなら、何も得られない。",
+   "translation": "Nothing ventured, nothing gained.",
+   "focus": "冒",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "何",
+     "form": "何",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なん",
+       "ent_seq": "2846738"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "lemma": "何も",
+     "form": "何も",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "なにも",
+       "ent_seq": "1188490"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "53896_216591",
+   "text": "シートを自分に合うように調整してください。",
+   "translation": "Please adjust the seat to fit you.",
+   "focus": "整",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "合う",
+     "form": "合う",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あう",
+       "ent_seq": "1284430"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "54059_216753",
+   "text": "サハラ砂漠は世界で最も大きい砂漠です。",
+   "translation": "The Sahara is the largest desert in the world.",
+   "focus": "漠",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "最も",
+     "form": "最も",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もっとも",
+       "ent_seq": "1293700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "55026_217716",
+   "text": "これらは市販されている最も上等のかばんだ。",
+   "translation": "These are the best bags on the market.",
+   "focus": "販",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "最も",
+     "form": "最も",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "もっとも",
+       "ent_seq": "1293700"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "57384_220065",
+   "text": "この部の責任者は誰か。",
+   "translation": "Who's in charge of this section?",
+   "focus": "責",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "部",
+     "form": "部",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぶ",
+       "ent_seq": "1499290"
+      },
+      {
+       "reading": "べ",
+       "ent_seq": "2623490"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "57397_220079",
+   "text": "この布は水をよく吸収する。",
+   "translation": "This cloth absorbs water well.",
+   "focus": "吸",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "布",
+     "form": "布",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ぬの",
+       "ent_seq": "1496840"
+      },
+      {
+       "reading": "の",
+       "ent_seq": "2671670"
+      },
+      {
+       "reading": "ふ",
+       "ent_seq": "2862651"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "58187_220865",
+   "text": "この切手には誰の肖像が印刷してありますか。",
+   "translation": "Whose image is on this stamp?",
+   "focus": "肖",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "誰",
+     "form": "誰",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "だれ",
+       "ent_seq": "1416830"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "58414_221092",
+   "text": "この場をお借りして一言挨拶を申し上げます。",
+   "translation": "Please allow me to say a few words on this occasion.",
+   "focus": "拶",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "借りる",
+     "form": "借りして",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かりる",
+       "ent_seq": "1323560"
+      }
+     ]
+    },
+    {
+     "pos": 5,
+     "lemma": "一言",
+     "form": "一言",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ひとこと",
+       "ent_seq": "1575990"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "59271_221945",
+   "text": "この国には石油が乏しい。",
+   "translation": "Oil is scarce in this country.",
+   "focus": "油",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "乏しい",
+     "form": "乏しい",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とぼしい",
+       "ent_seq": "1584130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "59695_222368",
+   "text": "この魚は安くてしかも栄養がある。",
+   "translation": "This fish is inexpensive but nourishing.",
+   "focus": "栄",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "魚",
+     "form": "魚",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "さかな",
+       "ent_seq": "1578010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "59848_222518",
+   "text": "この机は場所を占領しすぎる。",
+   "translation": "This desk takes up too much room.",
+   "focus": "占",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "机",
+     "form": "机",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "つくえ",
+       "ent_seq": "1220210"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "60186_222855",
+   "text": "この夏休みはどこかへ行くのですか。",
+   "translation": "Are you going away this summer?",
+   "focus": "夏",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "行く",
+     "form": "行く",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いく",
+       "ent_seq": "1578850"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "62094_224760",
+   "text": "ここから海の音が聞こえる。",
+   "translation": "We can hear the ocean from here.",
+   "focus": "音",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "海",
+     "form": "海",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "うみ",
+       "ent_seq": "1201190"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "64821_227469",
+   "text": "オリーブの枝は平和を象徴している。",
+   "translation": "An olive branch symbolizes peace.",
+   "focus": "徴",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "平和",
+     "form": "平和",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "へいわ",
+       "ent_seq": "1508070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "64869_227516",
+   "text": "おまえも決して戦う拳を忘れるな。",
+   "translation": "Never lose your fighting fists.",
+   "focus": "拳",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "決して",
+     "form": "決して",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "けっして",
+       "ent_seq": "1254130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "65689_228333",
+   "text": "ウィリーは誤って父親の猟銃を発砲し、壁に穴を開けた。",
+   "translation": "Willie accidentally let off his father's shotgun and made a hole in the wall.",
+   "focus": "砲",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "父親",
+     "form": "父親",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ちちおや",
+       "ent_seq": "1497680"
+      }
+     ]
+    },
+    {
+     "pos": 8,
+     "lemma": "壁",
+     "form": "壁",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "かべ",
+       "ent_seq": "1509290"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "67270_229907",
+   "text": "ある意味では、丁寧語は気さくな雰囲気を壊す。",
+   "translation": "Polite language, in a sense, spoils a casual atmosphere.",
+   "focus": "寧",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "雰囲気",
+     "form": "雰囲気",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ふんいき",
+       "ent_seq": "1505070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "67419_230055",
+   "text": "あらやだ、このお煎餅もう湿気ってる。",
+   "translation": "Yecch. This rice cracker is soggy.",
+   "focus": "煎",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "湿気る",
+     "form": "湿気ってる",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しける",
+       "ent_seq": "2850367"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68153_230787",
+   "text": "あの人たちは同じ世代です。",
+   "translation": "Those men are of a generation.",
+   "focus": "世",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "同じ",
+     "form": "同じ",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "おなじ",
+       "ent_seq": "1451750"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68162_230795",
+   "text": "あの人たちの小屋は谷間にある。",
+   "translation": "Their hut is situated in the valley.",
+   "focus": "谷",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "小屋",
+     "form": "小屋",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "こや",
+       "ent_seq": "1347830"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68232_230865",
+   "text": "あの商人は絹織物を商う。",
+   "translation": "The merchant deals in silk goods.",
+   "focus": "絹",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "商人",
+     "form": "商人",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しょうにん",
+       "ent_seq": "1580270"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68309_230943",
+   "text": "あの事故を見て自然の力を痛感した。",
+   "translation": "That accident brought home to me the power of nature.",
+   "focus": "痛",
+   "unresolved_positions": [
+    {
+     "pos": 1,
+     "lemma": "事故",
+     "form": "事故",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "じこ",
+       "ent_seq": "1313850"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "lemma": "自然",
+     "form": "自然",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しぜん",
+       "ent_seq": "1318090"
+      },
+      {
+       "reading": "じねん",
+       "ent_seq": "2837784"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68538_231170",
+   "text": "あの家は女房が亭主をしりに敷いている。",
+   "translation": "She wears the trousers in that house.",
+   "focus": "亭",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "女房",
+     "form": "女房",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "にょうぼう",
+       "ent_seq": "1345420"
+      }
+     ]
+    },
+    {
+     "pos": 7,
+     "lemma": "尻に敷く",
+     "form": "しりに敷いている",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "しりにしく",
+       "ent_seq": "2108280"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68712_231345",
+   "text": "あのかわいい赤ちゃんは彼らの愛の結晶です。",
+   "translation": "That cute baby is the fruit of their love.",
+   "focus": "晶",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "愛",
+     "form": "愛",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あい",
+       "ent_seq": "1150410"
+      },
+      {
+       "reading": "まな",
+       "ent_seq": "2751070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "68933_231565",
+   "text": "本当に裁縫が上手ですね。",
+   "translation": "You're a magician with a needle and thread.",
+   "focus": "縫",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "本当に",
+     "form": "本当に",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ほんとうに",
+       "ent_seq": "1611580"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "69381_232013",
+   "text": "あなたは昨日野球をしましたか。",
+   "translation": "Did you play baseball yesterday?",
+   "focus": "球",
+   "unresolved_positions": [
+    {
+     "pos": 2,
+     "lemma": "昨日",
+     "form": "昨日",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "きのう",
+       "ent_seq": "1579260"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "70520_233150",
+   "text": "あなたの人種、年齢、宗教は問いません。",
+   "translation": "I don't care about your race, age, or religion.",
+   "focus": "種",
+   "unresolved_positions": [
+    {
+     "pos": 6,
+     "lemma": "問う",
+     "form": "問いません",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とう",
+       "ent_seq": "1536000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "72228_234851",
+   "text": "ＥＣ諸国は新たな安全保障条約を検討中です。",
+   "translation": "The EC countries are working out a new security pact.",
+   "focus": "条",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "安全",
+     "form": "安全",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "あんぜん",
+       "ent_seq": "1153930"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "72407_235030",
+   "text": "６時半までには、夕食の用意ができているだろう。",
+   "translation": "Dinner will be ready by six-thirty.",
+   "focus": "半",
+   "unresolved_positions": [
+    {
+     "pos": 3,
+     "lemma": "夕食",
+     "form": "夕食",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "ゆうしょく",
+       "ent_seq": "1542730"
+      },
+      {
+       "reading": "ゆうげ",
+       "ent_seq": "1739970"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "72760_235382",
+   "text": "３００年間、彼らは周囲の土地を耕作してきた。",
+   "translation": "For three hundred years they have farmed the surrounding land.",
+   "focus": "耕",
+   "unresolved_positions": [
+    {
+     "pos": 5,
+     "lemma": "土地",
+     "form": "土地",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "とち",
+       "ent_seq": "1445470"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "72914_235535",
+   "text": "２つの派閥が手をむすんだ。",
+   "translation": "The two factions gang up with each other.",
+   "focus": "派",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "手を結ぶ",
+     "form": "手をむすんだ",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "てをむすぶ",
+       "ent_seq": "1896110"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "73057_235677",
+   "text": "１年のこの時期は天候がよく変わる。",
+   "translation": "The weather changes very often at this time of year.",
+   "focus": "期",
+   "unresolved_positions": [
+    {
+     "pos": 0,
+     "lemma": "一年",
+     "form": "１年",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "いちねん",
+       "ent_seq": "1576280"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sent_id": "7876114_7876112",
+   "text": "その法律は即日施行された。",
+   "translation": "The law came into effect on the day it was proclaimed.",
+   "focus": "即",
+   "unresolved_positions": [
+    {
+     "pos": 4,
+     "lemma": "施行",
+     "form": "施行",
+     "in_text": true,
+     "candidates": [
+      {
+       "reading": "せぎょう",
+       "ent_seq": "2852867"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

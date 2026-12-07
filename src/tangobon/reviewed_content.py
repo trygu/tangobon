@@ -14,7 +14,8 @@ def apply_reviewed_content(conn, path, stats):
     spec = json.loads(Path(path).read_text(encoding="utf-8"))
     if spec["schema_version"] != 1 or not re.fullmatch(r"[0-9a-f]{64}", spec["review_sha256"]):
         raise ValueError("Invalid reviewed-content provenance/version")
-    ids = [x["review_id"] for x in spec["patches"] + spec["sentences"] + spec.get("tokenizations", [])]
+    ids = [x["review_id"] for x in spec["patches"] + spec["sentences"] + spec.get("tokenizations", [])
+           + spec.get("occurrences", [])]
     if len(ids) != len(set(ids)):
         raise ValueError("Duplicate review identity")
     review_bytes = (Path(path).parent / spec["source_review"]).read_bytes()
@@ -23,7 +24,7 @@ def apply_reviewed_content(conn, path, stats):
     approved = {item["id"]: item for item in json.loads(review_bytes)["items"]}
     if set(ids) != set(approved) or any(item["status"] != "answered" for item in approved.values()):
         raise ValueError("Editorial overlay must account for every answered review")
-    for item in spec["patches"] + spec["sentences"]:
+    for item in spec["patches"] + spec["sentences"] + spec.get("occurrences", []):
         answer = approved[item["review_id"]]
         ja = answer.get("replacement_ja") or answer.get("corrected_ja") or answer["original_ja"]
         en = answer.get("replacement_en") or answer.get("corrected_en") or answer["original_en"]
@@ -151,11 +152,45 @@ def apply_reviewed_content(conn, path, stats):
             conn.executemany("INSERT INTO occurrence_reading_part VALUES(?,?,?,?,?,?,?,?,?)", [
                 (*identity, i, part["form"], part["reading"], part["kind"]) for i, part in enumerate(parts)
             ])
+        # Occurrence evidence for sentences the build's own import already
+        # carries (the wrong-pipeline lesson: these are never sentence copies —
+        # the row stamps the exact lexical occurrence as editorially verified).
+        for item in spec.get("occurrences", []):
+            sid, text = item["sent_id"], item["text"]
+            kana(item["reading"])
+            kana(item["target_reading"])
+            if text.count(item["target_form"]) != 1:
+                raise ValueError(f"Ambiguous/missing occurrence: {sid}")
+            if conn.execute("SELECT text,translation FROM sentence WHERE sent_id=?",
+                            (sid,)).fetchone() != (text, item["translation"]):
+                raise ValueError(f"Stale occurrence sentence: {sid}")
+            bound = conn.execute("SELECT reading FROM word WHERE ent_seq=? AND surface=?",
+                                 (item["ent_seq"], item["surface"])).fetchone()
+            if bound is None or bound[0] not in (None, item["reading"]):
+                raise ValueError(f"Unbound occurrence: {sid}")
+            if not conn.execute("SELECT 1 FROM kanji_words WHERE kanji=? AND ent_seq=? AND surface=?",
+                                (item["focus_kanji"], item["ent_seq"], item["surface"])).fetchone():
+                raise ValueError(f"Occurrence serves no approved kanji: {sid}")
+            tokens = conn.execute("SELECT count(*) FROM sentence_token WHERE sent_id=? AND lemma=? AND form=?",
+                                  (sid, item["surface"], item["target_form"])).fetchone()[0]
+            if tokens != 1:
+                raise ValueError(f"Occurrence token not isolated: {sid}")
+            # Independent reviews may approve the same occurrence identity
+            # (duplicate corpus sentences verdicted separately). The row is
+            # evidence keyed by identity, not a review artifact — one row.
+            identity = (sid, item["ent_seq"], item["surface"], item["target_form"], item["target_reading"])
+            if conn.execute("SELECT 1 FROM verified_occurrence WHERE sent_id=? AND entry_ref=? AND lemma=? AND form=? AND reading=?",
+                            identity).fetchone():
+                continue
+            conn.execute("INSERT INTO verified_occurrence VALUES(?,?,?,?,?,?,?)",
+                         (sid, item["ent_seq"], item["surface"], item["reading"], item["target_form"],
+                          item["target_reading"], spec["review_sha256"]))
         conn.execute("RELEASE reviewed_content")
     except Exception:
         conn.execute("ROLLBACK TO reviewed_content")
         conn.execute("RELEASE reviewed_content")
         raise
+    stats["reviewed_occurrences"] = stats.get("reviewed_occurrences", 0) + len(spec.get("occurrences", []))
     stats["reviewed_sentences"] = stats.get("reviewed_sentences", 0) + len(spec["sentences"])
     stats["reviewed_occurrence_repairs"] = stats.get("reviewed_occurrence_repairs", 0) + len(spec["patches"])
     stats["sentences_with_tokens"] = stats.get("sentences_with_tokens", 0) + len(spec["sentences"])

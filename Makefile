@@ -19,6 +19,7 @@ build:
 		--input-reviewed-content data/reviewed_joyo_content.json \
 		--input-reviewed-content data/quoted_content.json \
 		--input-reviewed-content data/reviewed_sentence_quality.json \
+		--input-reviewed-content data/reviewed_breadth_content.json \
 		--db output/tangobon.sqlite
 
 stats:

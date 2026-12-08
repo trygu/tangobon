@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "reviewer": "Aiko (kanjifuda-linguist) — the Tatoeba batch 3 reading review",
+ "rubric_version": "editorial-protocol-2026-12-07",
+ "reviewed_at": "2026-12-08",
+ "verdict_file": "docs/kanjifuda/reports/development/tatoeba-batch3-verdicts-2026-12-08.json",
+ "items": [
+  {
+   "id": "TD0001",
+   "original_ja": "筆者の言わんとしていることは理解できますか？",
+   "original_en": "Can you understand what the writer's trying to say?",
+   "occurrence_reading": "ひっしゃ",
+   "target_surface": "筆者",
+   "status": "answered"
+  },
+  {
+   "id": "TD0002",
+   "original_ja": "言わない方がいいよ。",
+   "original_en": "I shouldn't say it.",
+   "occurrence_reading": "ほう",
+   "target_surface": "方",
+   "status": "answered"
+  },
+  {
+   "id": "TD0003",
+   "original_ja": "電車の時間までにはまだ余裕があるよ。",
+   "original_en": "You have plenty of time to catch the train.",
+   "occurrence_reading": "でんしゃ",
+   "target_surface": "電車",
+   "status": "answered"
+  },
+  {
+   "id": "TD0007",
+   "original_ja": "私ね、音感がないの。",
+   "original_en": "I'm tone-deaf.",
+   "occurrence_reading": "おんかん",
+   "target_surface": "音感",
+   "status": "answered"
+  },
+  {
+   "id": "TD0012",
+   "original_ja": "彼の髪の毛、濡れてるわ。",
+   "original_en": "His hair is wet.",
+   "occurrence_reading": "かみ",
+   "target_surface": "髪",
+   "status": "answered"
+  },
+  {
+   "id": "TD0014",
+   "original_ja": "乗馬がしたい。",
+   "original_en": "I want to ride a horse.",
+   "occurrence_reading": "じょうば",
+   "target_surface": "乗馬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0016",
+   "original_ja": "私の髪、すぐくるんくるんになっちゃうの。",
+   "original_en": "My hair curls easily.",
+   "occurrence_reading": "かみ",
+   "target_surface": "髪",
+   "status": "answered"
+  },
+  {
+   "id": "TD0017",
+   "original_ja": "昨日、いなかったからめっちゃ寂しかったよ。",
+   "original_en": "I missed you a lot yesterday!",
+   "occurrence_reading": "さび",
+   "target_surface": "寂",
+   "status": "answered"
+  },
+  {
+   "id": "TD0018",
+   "original_ja": "運転免許の期限が来週で切れちゃうんだ。",
+   "original_en": "My driver's license will expire next week.",
+   "occurrence_reading": "きげん",
+   "target_surface": "期限",
+   "status": "answered"
+  },
+  {
+   "id": "TD0019",
+   "original_ja": "重すぎるよ。持ち上げられないじゃん。",
+   "original_en": "It's too heavy. I can't lift it.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TD0020",
+   "original_ja": "私が持ち上げるには重すぎるよ。",
+   "original_en": "It's too heavy for me to lift.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TD0023",
+   "original_ja": "名詞を修飾するものは、典型的に形容詞または形容詞語句です。",
+   "original_en": "Things that modify nouns are prototypically adjectives or equivalent to adjectives.",
+   "occurrence_reading": "てんけいてき",
+   "target_surface": "典型的",
+   "status": "answered"
+  },
+  {
+   "id": "TD0028",
+   "original_ja": "脚が一本折れてるんだ。",
+   "original_en": "It has a broken leg.",
+   "occurrence_reading": "あし",
+   "target_surface": "脚",
+   "status": "answered"
+  },
+  {
+   "id": "TD0029",
+   "original_ja": "これ、僕の鉛筆だよ。",
+   "original_en": "These are my pencils.",
+   "occurrence_reading": "えんぴつ",
+   "target_surface": "鉛筆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0030",
+   "original_ja": "蝶々って、昆虫なの？",
+   "original_en": "Are butterflies insects?",
+   "occurrence_reading": "ちょう",
+   "target_surface": "蝶",
+   "status": "answered"
+  },
+  {
+   "id": "TD0033",
+   "original_ja": "この規則に例外はありません。",
+   "original_en": "There are no exceptions to this rule.",
+   "occurrence_reading": "れいがい",
+   "target_surface": "例外",
+   "status": "answered"
+  },
+  {
+   "id": "TD0035",
+   "original_ja": "それは、至難の業だな。",
+   "original_en": "It is like looking for a needle in a haystack.",
+   "occurrence_reading": "しなん",
+   "target_surface": "至難",
+   "status": "answered"
+  },
+  {
+   "id": "TD0037",
+   "original_ja": "彼は努力を惜しまない立派な人だ。",
+   "original_en": "He is a fine man who spares no effort.",
+   "occurrence_reading": "りっぱ",
+   "target_surface": "立派",
+   "status": "answered"
+  },
+  {
+   "id": "TD0038",
+   "original_ja": "旧校舎が全焼しました。",
+   "original_en": "The old school building burned down.",
+   "occurrence_reading": "しゃ",
+   "target_surface": "舎",
+   "status": "answered"
+  },
+  {
+   "id": "TD0040",
+   "original_ja": "文法は多少違うかもしれないけど、ちゃんと自己表現できてると思う。",
+   "original_en": "My grammar isn't the best, but I can express myself well enough.",
+   "occurrence_reading": "じこひょうげん",
+   "target_surface": "自己表現",
+   "status": "answered"
+  },
+  {
+   "id": "TD0043",
+   "original_ja": "あとちょっとの辛抱でうまくいったのに。",
+   "original_en": "If you'd been a little more patient, you would've succeeded.",
+   "occurrence_reading": "しんぼう",
+   "target_surface": "辛抱",
+   "status": "answered"
+  },
+  {
+   "id": "TD0046",
+   "original_ja": "閉まる扉にご注意ください。",
+   "original_en": "Please be careful of the closing doors.",
+   "occurrence_reading": "とびら",
+   "target_surface": "扉",
+   "status": "answered"
+  },
+  {
+   "id": "TD0050",
+   "original_ja": "誰もが二の足を踏むような厳しい仕事だが、果敢に取り組んでいた。",
+   "original_en": "It was a tough job that would make anyone think twice, but he met it with resolve.",
+   "occurrence_reading": "かかん",
+   "target_surface": "果敢",
+   "status": "answered"
+  },
+  {
+   "id": "TD0055",
+   "original_ja": "仕事が生き甲斐です。",
+   "original_en": "My work is my passion.",
+   "occurrence_reading": "かい",
+   "target_surface": "甲斐",
+   "status": "answered"
+  },
+  {
+   "id": "TD0056",
+   "original_ja": "ちょっと露骨すぎでしょ。",
+   "original_en": "You're just a little too frank.",
+   "occurrence_reading": "ろこつ",
+   "target_surface": "露骨",
+   "status": "answered"
+  },
+  {
+   "id": "TD0057",
+   "original_ja": "警察は殺人犯の痕跡を見つけたのでしょうか？",
+   "original_en": "Did the police find any trace of the murderer?",
+   "occurrence_reading": "こんせき",
+   "target_surface": "痕跡",
+   "status": "answered"
+  },
+  {
+   "id": "TD0058",
+   "original_ja": "あの老婆は誰ですか？",
+   "original_en": "Who is that old woman?",
+   "occurrence_reading": "ろうば",
+   "target_surface": "老婆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0059",
+   "original_ja": "もう年の瀬ですね。",
+   "original_en": "The year is coming to an end.",
+   "occurrence_reading": "せ",
+   "target_surface": "瀬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0062",
+   "original_ja": "結構、几帳面だと思う。",
+   "original_en": "I think it is surprisingly precise.",
+   "occurrence_reading": "きちょうめん",
+   "target_surface": "几帳面",
+   "status": "answered"
+  },
+  {
+   "id": "TD0064",
+   "original_ja": "あの女、すごい傲慢だな。",
+   "original_en": "That woman is very arrogant.",
+   "occurrence_reading": "ごうまん",
+   "target_surface": "傲慢",
+   "status": "answered"
+  },
+  {
+   "id": "TD0067",
+   "original_ja": "あれはただの威嚇射撃だったんです。",
+   "original_en": "That was just a warning shot.",
+   "occurrence_reading": "いかくしゃげき",
+   "target_surface": "威嚇射撃",
+   "status": "answered"
+  },
+  {
+   "id": "TD0071",
+   "original_ja": "先生って、あまり儲からないよ。",
+   "original_en": "Teachers don't make much money.",
+   "occurrence_reading": "もうけ",
+   "target_surface": "儲",
+   "status": "answered"
+  },
+  {
+   "id": "TD0072",
+   "original_ja": "旦那様はどこ？",
+   "original_en": "Where's your husband?",
+   "occurrence_reading": "だんなさま",
+   "target_surface": "旦那様",
+   "status": "answered"
+  },
+  {
+   "id": "TD0073",
+   "original_ja": "政治家たちは「口は禍のもと」という言葉を知らないのだろうか。",
+   "original_en": "Politicians seem to not know the phrase \"Words are the cause of disaster.\"",
+   "occurrence_reading": "わざわい",
+   "target_surface": "禍",
+   "status": "answered"
+  },
+  {
+   "id": "TD0075",
+   "original_ja": "彼はひっきりなしに他人を批評する。",
+   "original_en": "He constantly criticizes other people.",
+   "occurrence_reading": "ひひょう",
+   "target_surface": "批評",
+   "status": "answered"
+  },
+  {
+   "id": "TD0077",
+   "original_ja": "年の瀬ですね。",
+   "original_en": "It's the end of the year.",
+   "occurrence_reading": "せ",
+   "target_surface": "瀬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0079",
+   "original_ja": "今宵はとても切ない。",
+   "original_en": "I feel very sad tonight.",
+   "occurrence_reading": "よい",
+   "target_surface": "宵",
+   "status": "answered"
+  },
+  {
+   "id": "TD0080",
+   "original_ja": "それが自己啓発の秘訣です。",
+   "original_en": "It's the secret for improving oneself.",
+   "occurrence_reading": "じこけいはつ",
+   "target_surface": "自己啓発",
+   "status": "answered"
+  },
+  {
+   "id": "TD0082",
+   "original_ja": "これはちょっと曖昧だね。",
+   "original_en": "This is a little vague.",
+   "occurrence_reading": "あいまい",
+   "target_surface": "曖昧",
+   "status": "answered"
+  },
+  {
+   "id": "TD0083",
+   "original_ja": "火星に生命の痕跡はありません。",
+   "original_en": "There is no sign of life on Mars.",
+   "occurrence_reading": "こんせき",
+   "target_surface": "痕跡",
+   "status": "answered"
+  },
+  {
+   "id": "TD0084",
+   "original_ja": "相撲を観戦したことある？",
+   "original_en": "Have you ever watched sumo wrestling?",
+   "occurrence_reading": "すもう",
+   "target_surface": "相撲",
+   "status": "answered"
+  },
+  {
+   "id": "TD0085",
+   "original_ja": "瞳孔は陽が差すところでは収縮します。",
+   "original_en": "The pupils of the eyes contract in sunlight.",
+   "occurrence_reading": "どうこう",
+   "target_surface": "瞳孔",
+   "status": "answered"
+  },
+  {
+   "id": "TD0086",
+   "original_ja": "かなり野蛮ね。",
+   "original_en": "That's pretty barbaric.",
+   "occurrence_reading": "やばん",
+   "target_surface": "野蛮",
+   "status": "answered"
+  },
+  {
+   "id": "TD0089",
+   "original_ja": "贈呈品としていただきました。",
+   "original_en": "I got it as a gift.",
+   "occurrence_reading": "ぞうていひん",
+   "target_surface": "贈呈品",
+   "status": "answered"
+  },
+  {
+   "id": "TD0091",
+   "original_ja": "今日的にも示唆に富む内容ではないでしょうか。",
+   "original_en": "I think this content is still thought-provoking in recent days.",
+   "occurrence_reading": "しさ",
+   "target_surface": "示唆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0092",
+   "original_ja": "飛行機が墜落した。",
+   "original_en": "The plane crashed.",
+   "occurrence_reading": "ついらく",
+   "target_surface": "墜落",
+   "status": "answered"
+  },
+  {
+   "id": "TD0093",
+   "original_ja": "飛行機が墜落しました。",
+   "original_en": "The plane crashed.",
+   "occurrence_reading": "ついらく",
+   "target_surface": "墜落",
+   "status": "answered"
+  },
+  {
+   "id": "TD0095",
+   "original_ja": "漢語はもともと外来語です。",
+   "original_en": "Kanji compounds are originally loanwords.",
+   "occurrence_reading": "かんご",
+   "target_surface": "漢語",
+   "status": "answered"
+  },
+  {
+   "id": "TD0096",
+   "original_ja": "彼は私に迅速な回答を執拗に求めた。",
+   "original_en": "He pressed me for a prompt reply.",
+   "occurrence_reading": "じんそく",
+   "target_surface": "迅速",
+   "status": "answered"
+  }
+ ]
+}

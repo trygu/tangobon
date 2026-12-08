@@ -1,0 +1,1645 @@
+{
+ "schema_version": 1,
+ "reviewer": "Aiko (kanjifuda-linguist) — the Tatoeba batches 1-3 reading reviews",
+ "rubric_version": "editorial-protocol-2026-12-07",
+ "reviewed_at": "2026-12-08",
+ "verdict_files": [
+  "tatoeba-batch1-verdicts-v2-2026-12-08.json",
+  "tatoeba-batch2-verdicts-2026-12-08.json",
+  "tatoeba-batch3-verdicts-2026-12-08.json"
+ ],
+ "items": [
+  {
+   "id": "TB0001",
+   "original_ja": "その色いいね。",
+   "original_en": "That is a good colour.",
+   "occurrence_reading": "いろ",
+   "target_surface": "色",
+   "status": "answered"
+  },
+  {
+   "id": "TB0004",
+   "original_ja": "筆者の言わんとしていることは理解できますか？",
+   "original_en": "Can you understand what the writer's trying to say?",
+   "occurrence_reading": "ひっしゃ",
+   "target_surface": "筆者",
+   "status": "answered"
+  },
+  {
+   "id": "TB0005",
+   "original_ja": "もう何日もずっと気温が氷点下なんだよ。",
+   "original_en": "The temperature has been below zero for many days now.",
+   "occurrence_reading": "ひょうてんか",
+   "target_surface": "氷点下",
+   "status": "answered"
+  },
+  {
+   "id": "TB0007",
+   "original_ja": "燃焼には酸素が必要です。",
+   "original_en": "Oxygen is needed for combustion.",
+   "occurrence_reading": "ねんしょう",
+   "target_surface": "燃焼",
+   "status": "answered"
+  },
+  {
+   "id": "TB0008",
+   "original_ja": "言わない方がいいよ。",
+   "original_en": "I shouldn't say it.",
+   "occurrence_reading": "ほう",
+   "target_surface": "方",
+   "status": "answered"
+  },
+  {
+   "id": "TB0009",
+   "original_ja": "二度と言うな。",
+   "original_en": "Don't say it again.",
+   "occurrence_reading": "にど",
+   "target_surface": "二度",
+   "status": "answered"
+  },
+  {
+   "id": "TB0010",
+   "original_ja": "二度と言わないで！",
+   "original_en": "Don't say it again!",
+   "occurrence_reading": "にど",
+   "target_surface": "二度",
+   "status": "answered"
+  },
+  {
+   "id": "TB0011",
+   "original_ja": "それが問題なのよ。",
+   "original_en": "That's the problem.",
+   "occurrence_reading": "もんだい",
+   "target_surface": "問題",
+   "status": "answered"
+  },
+  {
+   "id": "TB0012",
+   "original_ja": "母の世話をしないといけないの。",
+   "original_en": "I have to take care of my mother.",
+   "occurrence_reading": "せわ",
+   "target_surface": "世話",
+   "status": "answered"
+  },
+  {
+   "id": "TB0016",
+   "original_ja": "問題なのは私たちに十分な時間がないことだ。",
+   "original_en": "The problem is that we don't have enough time.",
+   "occurrence_reading": "もんだい",
+   "target_surface": "問題",
+   "status": "answered"
+  },
+  {
+   "id": "TB0018",
+   "original_ja": "この建物は現代的に見える。",
+   "original_en": "This building looks very modern.",
+   "occurrence_reading": "たてもの",
+   "target_surface": "建物",
+   "status": "answered"
+  },
+  {
+   "id": "TB0019",
+   "original_ja": "この建物、すごく近未来的だよ。",
+   "original_en": "This building looks very futuristic.",
+   "occurrence_reading": "たてもの",
+   "target_surface": "建物",
+   "status": "answered"
+  },
+  {
+   "id": "TB0020",
+   "original_ja": "氷柱の落下により、一人の男性が死亡しました。",
+   "original_en": "A man was killed by a falling icicle.",
+   "occurrence_reading": "らっか",
+   "target_surface": "落下",
+   "status": "answered"
+  },
+  {
+   "id": "TB0023",
+   "original_ja": "早く良くなりますように。",
+   "original_en": "I hope that you get better soon.",
+   "occurrence_reading": "はや",
+   "target_surface": "早",
+   "status": "answered"
+  },
+  {
+   "id": "TB0024",
+   "original_ja": "全員がその計画に賛成した。",
+   "original_en": "All of us approved of the plan.",
+   "occurrence_reading": "さんせい",
+   "target_surface": "賛成",
+   "status": "answered"
+  },
+  {
+   "id": "TB0026",
+   "original_ja": "弊社の公用語は日本語です。",
+   "original_en": "In our company, the official language is Japanese.",
+   "occurrence_reading": "へいしゃ",
+   "target_surface": "弊社",
+   "status": "answered"
+  },
+  {
+   "id": "TB0033",
+   "original_ja": "皆にそんな意地悪するのはやめろ。",
+   "original_en": "Stop being so mean to everyone.",
+   "occurrence_reading": "いじ",
+   "target_surface": "意地",
+   "status": "answered"
+  },
+  {
+   "id": "TB0035",
+   "original_ja": "彼女さ、去年あいつと結婚したんだ。",
+   "original_en": "She married him last year.",
+   "occurrence_reading": "きょねん",
+   "target_surface": "去年",
+   "status": "answered"
+  },
+  {
+   "id": "TB0036",
+   "original_ja": "その机は大理石でできてます。",
+   "original_en": "The desk is made of marble.",
+   "occurrence_reading": "つくえ",
+   "target_surface": "机",
+   "status": "answered"
+  },
+  {
+   "id": "TB0038",
+   "original_ja": "月に３時間以上使用すると、追加料金がかかります。",
+   "original_en": "If you use it more than three hours a month, there are extra charges.",
+   "occurrence_reading": "つき",
+   "target_surface": "月",
+   "status": "answered"
+  },
+  {
+   "id": "TB0043",
+   "original_ja": "あの子たち、みんな天真爛漫ね。",
+   "original_en": "They are all innocent children.",
+   "occurrence_reading": "らんまん",
+   "target_surface": "爛漫",
+   "status": "answered"
+  },
+  {
+   "id": "TB0046",
+   "original_ja": "税金は文明社会の代償である。",
+   "original_en": "Taxes are the price we pay for a civilized society.",
+   "occurrence_reading": "ぜいきん",
+   "target_surface": "税金",
+   "status": "answered"
+  },
+  {
+   "id": "TB0049",
+   "original_ja": "最悪の事態は覚悟しています。",
+   "original_en": "We're prepared for the worst.",
+   "occurrence_reading": "かくご",
+   "target_surface": "覚悟",
+   "status": "answered"
+  },
+  {
+   "id": "TB0050",
+   "original_ja": "泥棒は罪を認めました。",
+   "original_en": "The thief admitted his guilt.",
+   "occurrence_reading": "どろぼう",
+   "target_surface": "泥棒",
+   "status": "answered"
+  },
+  {
+   "id": "TB0051",
+   "original_ja": "本学を志望する理由は何ですか。",
+   "original_en": "What is the reason you want to enter this college?",
+   "occurrence_reading": "しぼう",
+   "target_surface": "志望",
+   "status": "answered"
+  },
+  {
+   "id": "TB0052",
+   "original_ja": "彼ね、ご機嫌斜めなのよ。",
+   "original_en": "He is in a bad mood.",
+   "occurrence_reading": "きげん",
+   "target_surface": "機嫌",
+   "status": "answered"
+  },
+  {
+   "id": "TB0054",
+   "original_ja": "噛むとこの歯が痛いの。",
+   "original_en": "When I bite down, this tooth hurts.",
+   "occurrence_reading": "は",
+   "target_surface": "歯",
+   "status": "answered"
+  },
+  {
+   "id": "TB0060",
+   "original_ja": "彼の髪の毛、濡れてるわ。",
+   "original_en": "His hair is wet.",
+   "occurrence_reading": "かみ",
+   "target_surface": "髪",
+   "status": "answered"
+  },
+  {
+   "id": "TB0065",
+   "original_ja": "彼女は元気な赤ちゃんを産みました。",
+   "original_en": "She gave birth to a healthy baby.",
+   "occurrence_reading": "げんき",
+   "target_surface": "元気",
+   "status": "answered"
+  },
+  {
+   "id": "TB0070",
+   "original_ja": "君の時計は机の上だよ。",
+   "original_en": "Your watch is on the desk.",
+   "occurrence_reading": "つくえ",
+   "target_surface": "机",
+   "status": "answered"
+  },
+  {
+   "id": "TB0071",
+   "original_ja": "噂をすれば何とやらだな。",
+   "original_en": "Speak of the devil and he is sure to appear.",
+   "occurrence_reading": "うわさ",
+   "target_surface": "噂",
+   "status": "answered"
+  },
+  {
+   "id": "TB0072",
+   "original_ja": "牛乳は比較的低温で保存する必要がある。",
+   "original_en": "Milk has to be kept at a relatively low temperature.",
+   "occurrence_reading": "ていおん",
+   "target_surface": "低温",
+   "status": "answered"
+  },
+  {
+   "id": "TB0077",
+   "original_ja": "それは錯覚です。",
+   "original_en": "It's an illusion.",
+   "occurrence_reading": "さっかく",
+   "target_surface": "錯覚",
+   "status": "answered"
+  },
+  {
+   "id": "TB0078",
+   "original_ja": "目の錯覚かしら？",
+   "original_en": "Is it an illusion?",
+   "occurrence_reading": "さっかく",
+   "target_surface": "錯覚",
+   "status": "answered"
+  },
+  {
+   "id": "TB0079",
+   "original_ja": "それは正確な情報ですか？",
+   "original_en": "Is that correct information?",
+   "occurrence_reading": "じょうほう",
+   "target_surface": "情報",
+   "status": "answered"
+  },
+  {
+   "id": "TB0080",
+   "original_ja": "厨房に猫がいるわよ。",
+   "original_en": "There is a cat in the kitchen.",
+   "occurrence_reading": "ふさ",
+   "target_surface": "房",
+   "status": "answered"
+  },
+  {
+   "id": "TB0082",
+   "original_ja": "吾輩は子猫である。",
+   "original_en": "I'm a kitty cat.",
+   "occurrence_reading": "わがはい",
+   "target_surface": "吾輩",
+   "status": "answered"
+  },
+  {
+   "id": "TB0083",
+   "original_ja": "弊社の支社は全国にあります。",
+   "original_en": "Our branches extend all over the country.",
+   "occurrence_reading": "へいしゃ",
+   "target_surface": "弊社",
+   "status": "answered"
+  },
+  {
+   "id": "TB0084",
+   "original_ja": "胃の調子が悪いんだ。",
+   "original_en": "I have an upset stomach.",
+   "occurrence_reading": "い",
+   "target_surface": "胃",
+   "status": "answered"
+  },
+  {
+   "id": "TB0085",
+   "original_ja": "あなたの意見に賛成してないのって、私だけ？",
+   "original_en": "Am I the only one that doesn't agree with you?",
+   "occurrence_reading": "さんせい",
+   "target_surface": "賛成",
+   "status": "answered"
+  },
+  {
+   "id": "TB0086",
+   "original_ja": "会議は明日開催されます。",
+   "original_en": "The meeting will take place tomorrow.",
+   "occurrence_reading": "かいさい",
+   "target_surface": "開催",
+   "status": "answered"
+  },
+  {
+   "id": "TB0087",
+   "original_ja": "いくらかお金を貸してもらえないかな？",
+   "original_en": "Can you lend me some money?",
+   "occurrence_reading": "かし",
+   "target_surface": "貸",
+   "status": "answered"
+  },
+  {
+   "id": "TB0088",
+   "original_ja": "失敬な！",
+   "original_en": "How rude!",
+   "occurrence_reading": "けい",
+   "target_surface": "敬",
+   "status": "answered"
+  },
+  {
+   "id": "TB0089",
+   "original_ja": "泥棒は逃げ出した。",
+   "original_en": "The thief ran away.",
+   "occurrence_reading": "どろぼう",
+   "target_surface": "泥棒",
+   "status": "answered"
+  },
+  {
+   "id": "TB0091",
+   "original_ja": "あの噂って、本当じゃないんでしょ？",
+   "original_en": "That rumour is not true, is it?",
+   "occurrence_reading": "うわさ",
+   "target_surface": "噂",
+   "status": "answered"
+  },
+  {
+   "id": "TB0093",
+   "original_ja": "彼女ね、遅刻の常習犯なのよ。",
+   "original_en": "She is habitually late.",
+   "occurrence_reading": "じょうしゅうはん",
+   "target_surface": "常習犯",
+   "status": "answered"
+  },
+  {
+   "id": "TB0094",
+   "original_ja": "石油は昔から、重要なものだとされていた。",
+   "original_en": "Petroleum has been important since ancient times.",
+   "occurrence_reading": "せきゆ",
+   "target_surface": "石油",
+   "status": "answered"
+  },
+  {
+   "id": "TB0096",
+   "original_ja": "警察は来るんですか？",
+   "original_en": "Will the police come?",
+   "occurrence_reading": "けいさつ",
+   "target_surface": "警察",
+   "status": "answered"
+  },
+  {
+   "id": "TB0098",
+   "original_ja": "名詞を修飾するものは、典型的に形容詞または形容詞語句です。",
+   "original_en": "Things that modify nouns are prototypically adjectives or equivalent to adjectives.",
+   "occurrence_reading": "てんけいてき",
+   "target_surface": "典型的",
+   "status": "answered"
+  },
+  {
+   "id": "TB0100",
+   "original_ja": "父は寡黙な人です。",
+   "original_en": "My father is a man of few words.",
+   "occurrence_reading": "かもく",
+   "target_surface": "寡黙",
+   "status": "answered"
+  },
+  {
+   "id": "TB0102",
+   "original_ja": "ついに彼は絶望の井に到着した。",
+   "original_en": "At last, he arrived at the Well of Despair.",
+   "occurrence_reading": "い",
+   "target_surface": "井",
+   "status": "answered"
+  },
+  {
+   "id": "TB0104",
+   "original_ja": "最悪の事態を覚悟するんだよ。",
+   "original_en": "You must prepare for the worst.",
+   "occurrence_reading": "かくご",
+   "target_surface": "覚悟",
+   "status": "answered"
+  },
+  {
+   "id": "TB0105",
+   "original_ja": "兄を紹介します。",
+   "original_en": "I'll introduce you to my brother.",
+   "occurrence_reading": "しょうかい",
+   "target_surface": "紹介",
+   "status": "answered"
+  },
+  {
+   "id": "TB0106",
+   "original_ja": "あの２人、とてもお似合いね。",
+   "original_en": "Those two make such a cute couple.",
+   "occurrence_reading": "に",
+   "target_surface": "似",
+   "status": "answered"
+  },
+  {
+   "id": "TB0107",
+   "original_ja": "あなた達ふたり、とてもお似合いね。",
+   "original_en": "You two make such a cute couple.",
+   "occurrence_reading": "に",
+   "target_surface": "似",
+   "status": "answered"
+  },
+  {
+   "id": "TB0109",
+   "original_ja": "僕たち泥風呂に入ったんだ。",
+   "original_en": "We took a mud bath.",
+   "occurrence_reading": "どろ",
+   "target_surface": "泥",
+   "status": "answered"
+  },
+  {
+   "id": "TB0110",
+   "original_ja": "部屋ん中に蚊がめっちゃいたんだ。",
+   "original_en": "There were many mosquitoes in the room.",
+   "occurrence_reading": "か",
+   "target_surface": "蚊",
+   "status": "answered"
+  },
+  {
+   "id": "TB0111",
+   "original_ja": "部屋の中にはたくさんの蚊がいました。",
+   "original_en": "There were many mosquitoes in the room.",
+   "occurrence_reading": "か",
+   "target_surface": "蚊",
+   "status": "answered"
+  },
+  {
+   "id": "TB0114",
+   "original_ja": "彼女は帰宅途中に金銭を強奪された。",
+   "original_en": "She was robbed of her money on her way home.",
+   "occurrence_reading": "ごうだつ",
+   "target_surface": "強奪",
+   "status": "answered"
+  },
+  {
+   "id": "TB0116",
+   "original_ja": "思わず涙がこぼれた。",
+   "original_en": "I couldn't help but cry.",
+   "occurrence_reading": "なみだ",
+   "target_surface": "涙",
+   "status": "answered"
+  },
+  {
+   "id": "TB0117",
+   "original_ja": "足を骨折して、松葉杖ついてるんだ。",
+   "original_en": "I broke my leg and am walking on crutches.",
+   "occurrence_reading": "こっせつ",
+   "target_surface": "骨折",
+   "status": "answered"
+  },
+  {
+   "id": "TB0118",
+   "original_ja": "服を着替えました。",
+   "original_en": "I changed clothes.",
+   "occurrence_reading": "きがえ",
+   "target_surface": "着替",
+   "status": "answered"
+  },
+  {
+   "id": "TB0122",
+   "original_ja": "この仕事、私には荷が重いよ。",
+   "original_en": "This job is too much for me.",
+   "occurrence_reading": "に",
+   "target_surface": "荷",
+   "status": "answered"
+  },
+  {
+   "id": "TB0123",
+   "original_ja": "村人はみんな、彼を尊敬してるよ。",
+   "original_en": "Everybody in the village looks up to him.",
+   "occurrence_reading": "けい",
+   "target_surface": "敬",
+   "status": "answered"
+  },
+  {
+   "id": "TB0124",
+   "original_ja": "このひどい騒音には耐えられない。",
+   "original_en": "I can't put up with that loud noise.",
+   "occurrence_reading": "たい",
+   "target_surface": "耐",
+   "status": "answered"
+  },
+  {
+   "id": "TB0126",
+   "original_ja": "具合が悪い時は、睡眠をたっぷり取るのが一番の薬だよ。",
+   "original_en": "At times of poor health, getting plenty of sleep is the best medicine.",
+   "occurrence_reading": "すいみん",
+   "target_surface": "睡眠",
+   "status": "answered"
+  },
+  {
+   "id": "TB0129",
+   "original_ja": "指輪はどこにも見当たらなかった。",
+   "original_en": "The ring couldn't be found anywhere.",
+   "occurrence_reading": "わ",
+   "target_surface": "輪",
+   "status": "answered"
+  },
+  {
+   "id": "TB0130",
+   "original_ja": "指輪はどこにもなかった。",
+   "original_en": "The ring was nowhere to be found.",
+   "occurrence_reading": "わ",
+   "target_surface": "輪",
+   "status": "answered"
+  },
+  {
+   "id": "TB0131",
+   "original_ja": "事前に電話して、席を予約しておけばよかったね。",
+   "original_en": "We should've phoned ahead and reserved a table.",
+   "occurrence_reading": "せき",
+   "target_surface": "席",
+   "status": "answered"
+  },
+  {
+   "id": "TB0132",
+   "original_ja": "とてもいい香りがした。",
+   "original_en": "It smelled really good.",
+   "occurrence_reading": "かおり",
+   "target_surface": "香",
+   "status": "answered"
+  },
+  {
+   "id": "TB0134",
+   "original_ja": "桜は日本の象徴とされています。",
+   "original_en": "Cherry blossoms are considered a symbol of Japan.",
+   "occurrence_reading": "さくら",
+   "target_surface": "桜",
+   "status": "answered"
+  },
+  {
+   "id": "TB0136",
+   "original_ja": "ご負担をおかけして申し訳ありません。",
+   "original_en": "I'm sorry for being a burden on you.",
+   "occurrence_reading": "ふたん",
+   "target_surface": "負担",
+   "status": "answered"
+  },
+  {
+   "id": "TB0137",
+   "original_ja": "遺憾ながら、その報道は正しいです。",
+   "original_en": "Unfortunately, the report is correct.",
+   "occurrence_reading": "いかん",
+   "target_surface": "遺憾",
+   "status": "answered"
+  },
+  {
+   "id": "TB0138",
+   "original_ja": "薙刀は日本の伝統的な武道の一つだ。",
+   "original_en": "Naginata is one of Japan's traditional martial arts.",
+   "occurrence_reading": "なぎなた",
+   "target_surface": "薙刀",
+   "status": "answered"
+  },
+  {
+   "id": "TB0140",
+   "original_ja": "この部屋、快適だよ。",
+   "original_en": "This room is comfortable.",
+   "occurrence_reading": "かいてき",
+   "target_surface": "快適",
+   "status": "answered"
+  },
+  {
+   "id": "TB0143",
+   "original_ja": "山裾にはたくさんの花があります。",
+   "original_en": "There are many flowers at the base of the mountain.",
+   "occurrence_reading": "すそ",
+   "target_surface": "裾",
+   "status": "answered"
+  },
+  {
+   "id": "TB0144",
+   "original_ja": "その街は山裾にあります。",
+   "original_en": "The city is located at the foot of the mountain.",
+   "occurrence_reading": "すそ",
+   "target_surface": "裾",
+   "status": "answered"
+  },
+  {
+   "id": "TB0145",
+   "original_ja": "落胆のため息をついた。",
+   "original_en": "I let out a disappointed sigh.",
+   "occurrence_reading": "らくたん",
+   "target_surface": "落胆",
+   "status": "answered"
+  },
+  {
+   "id": "TB0146",
+   "original_ja": "ご理解いただき誠にありがとうございます。",
+   "original_en": "Thank you all so much for understanding.",
+   "occurrence_reading": "まこと",
+   "target_surface": "誠",
+   "status": "answered"
+  },
+  {
+   "id": "TB0147",
+   "original_ja": "真夏に運動すると、滝のように汗が流れます。",
+   "original_en": "If you exercise during the height of summer, you'll be dripping sweat like a waterfall.",
+   "occurrence_reading": "たき",
+   "target_surface": "滝",
+   "status": "answered"
+  },
+  {
+   "id": "TB0150",
+   "original_ja": "勤務時間内は禁煙です。",
+   "original_en": "You can't smoke during work hours.",
+   "occurrence_reading": "きんむじかん",
+   "target_surface": "勤務時間",
+   "status": "answered"
+  },
+  {
+   "id": "TB0151",
+   "original_ja": "お姫さま、おはようございます。",
+   "original_en": "Good morning, princess.",
+   "occurrence_reading": "ひめ",
+   "target_surface": "姫",
+   "status": "answered"
+  },
+  {
+   "id": "TB0152",
+   "original_ja": "壁に落書きがしてある。",
+   "original_en": "There's graffiti on the walls.",
+   "occurrence_reading": "かべ",
+   "target_surface": "壁",
+   "status": "answered"
+  },
+  {
+   "id": "TB0154",
+   "original_ja": "子供を育てるには良い環境です。",
+   "original_en": "It's a good place to raise children.",
+   "occurrence_reading": "かんきょう",
+   "target_surface": "環境",
+   "status": "answered"
+  },
+  {
+   "id": "TB0156",
+   "original_ja": "彼女は娘の着替えを手伝いました。",
+   "original_en": "She helped her daughter get dressed.",
+   "occurrence_reading": "きがえ",
+   "target_surface": "着替",
+   "status": "answered"
+  },
+  {
+   "id": "TB0159",
+   "original_ja": "意識が戻ると、私は病院にいた。",
+   "original_en": "When I came to, I was in the hospital.",
+   "occurrence_reading": "しき",
+   "target_surface": "識",
+   "status": "answered"
+  },
+  {
+   "id": "TB0160",
+   "original_ja": "蝶々って、昆虫なの？",
+   "original_en": "Are butterflies insects?",
+   "occurrence_reading": "ちょう",
+   "target_surface": "蝶",
+   "status": "answered"
+  },
+  {
+   "id": "TB0162",
+   "original_ja": "ここから最寄りの警察署までは、どのぐらいの距離なのでしょうか？",
+   "original_en": "How far is it from here to the nearest police station?",
+   "occurrence_reading": "けいさつしょ",
+   "target_surface": "警察署",
+   "status": "answered"
+  },
+  {
+   "id": "TB0163",
+   "original_ja": "申し訳ありませんが、この企画には反対です。",
+   "original_en": "I'm sorry, but I am against this project.",
+   "occurrence_reading": "はんたい",
+   "target_surface": "反対",
+   "status": "answered"
+  },
+  {
+   "id": "TB0164",
+   "original_ja": "火山はいつ噴火してもおかしくない。",
+   "original_en": "The volcano may erupt at any moment.",
+   "occurrence_reading": "ふんか",
+   "target_surface": "噴火",
+   "status": "answered"
+  },
+  {
+   "id": "TB0167",
+   "original_ja": "奈良と言う小さな町で生まれました。",
+   "original_en": "I was born in a small town called Nara.",
+   "occurrence_reading": "なら",
+   "target_surface": "奈良",
+   "status": "answered"
+  },
+  {
+   "id": "TB0168",
+   "original_ja": "解決するには困難な問題です。",
+   "original_en": "The problem is too difficult to solve.",
+   "occurrence_reading": "こんなん",
+   "target_surface": "困難",
+   "status": "answered"
+  },
+  {
+   "id": "TB0170",
+   "original_ja": "あなたは咳がありますか。",
+   "original_en": "Do you have a cough?",
+   "occurrence_reading": "せき",
+   "target_surface": "咳",
+   "status": "answered"
+  },
+  {
+   "id": "TB0171",
+   "original_ja": "桃色って、かわいい色ね。",
+   "original_en": "Pink is a pretty color.",
+   "occurrence_reading": "ももいろ",
+   "target_surface": "桃色",
+   "status": "answered"
+  },
+  {
+   "id": "TB0172",
+   "original_ja": "店では砂糖を販売しています。",
+   "original_en": "They sell sugar at the store.",
+   "occurrence_reading": "はんばい",
+   "target_surface": "販売",
+   "status": "answered"
+  },
+  {
+   "id": "TB0173",
+   "original_ja": "多くの小さな女の子が、お姫様になりたいと夢見ている。",
+   "original_en": "Many young girls dream of becoming princesses.",
+   "occurrence_reading": "ひめさま",
+   "target_surface": "姫様",
+   "status": "answered"
+  },
+  {
+   "id": "TB0178",
+   "original_ja": "彼女はあなたほど流暢に英語を話せない。",
+   "original_en": "She doesn't speak English as fluently as you.",
+   "occurrence_reading": "りゅうちょう",
+   "target_surface": "流暢",
+   "status": "answered"
+  },
+  {
+   "id": "TC0058",
+   "original_ja": "二酸化炭素は炭酸ガスとも言います。",
+   "original_en": "Carbon dioxide is also called carbonic gas.",
+   "occurrence_reading": "たんそ",
+   "target_surface": "炭素",
+   "status": "answered"
+  },
+  {
+   "id": "TC0071",
+   "original_ja": "手紙は僕宛だよ。",
+   "original_en": "The letter is for me.",
+   "occurrence_reading": "あて",
+   "target_surface": "宛",
+   "status": "answered"
+  },
+  {
+   "id": "TC0073",
+   "original_ja": "幸運か厄災か？",
+   "original_en": "Good luck or disaster?",
+   "occurrence_reading": "やくさい",
+   "target_surface": "厄災",
+   "status": "answered"
+  },
+  {
+   "id": "TC0076",
+   "original_ja": "見て、円盤だよ！",
+   "original_en": "Look! A flying saucer!",
+   "occurrence_reading": "ばん",
+   "target_surface": "盤",
+   "status": "answered"
+  },
+  {
+   "id": "TC0077",
+   "original_ja": "健康は宝です。",
+   "original_en": "Health is an asset.",
+   "occurrence_reading": "たから",
+   "target_surface": "宝",
+   "status": "answered"
+  },
+  {
+   "id": "TC0078",
+   "original_ja": "今日、僕の学校に銃乱射予告があったんだよ。",
+   "original_en": "There was a school shooter threat at my school today.",
+   "occurrence_reading": "しゃ",
+   "target_surface": "射",
+   "status": "answered"
+  },
+  {
+   "id": "TC0079",
+   "original_ja": "気分が冴えないな。",
+   "original_en": "I'm not feeling very well.",
+   "occurrence_reading": "さえ",
+   "target_surface": "冴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0081",
+   "original_ja": "その真珠は本物？それとも偽物？",
+   "original_en": "Are the pearls real or fake?",
+   "occurrence_reading": "しんじゅ",
+   "target_surface": "真珠",
+   "status": "answered"
+  },
+  {
+   "id": "TC0082",
+   "original_ja": "まだ気分が冴えないの？",
+   "original_en": "Are you still not feeling well?",
+   "occurrence_reading": "さえ",
+   "target_surface": "冴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0083",
+   "original_ja": "草は刈らないといけないよ。",
+   "original_en": "The grass needs cutting.",
+   "occurrence_reading": "かり",
+   "target_surface": "刈",
+   "status": "answered"
+  },
+  {
+   "id": "TC0084",
+   "original_ja": "こんな貴重な本、どうやって手に入れたんですか？",
+   "original_en": "How did you come by these rare books?",
+   "occurrence_reading": "きちょう",
+   "target_surface": "貴重",
+   "status": "answered"
+  },
+  {
+   "id": "TC0086",
+   "original_ja": "泰然自若であれ。",
+   "original_en": "Whatever happens, keep calm.",
+   "occurrence_reading": "たいぜんじじゃく",
+   "target_surface": "泰然自若",
+   "status": "answered"
+  },
+  {
+   "id": "TC0088",
+   "original_ja": "彼は努力を惜しまない立派な人だ。",
+   "original_en": "He is a fine man who spares no effort.",
+   "occurrence_reading": "りっぱ",
+   "target_surface": "立派",
+   "status": "answered"
+  },
+  {
+   "id": "TC0089",
+   "original_ja": "展望台から遠くの街が霞んで見える。",
+   "original_en": "From the observation platform, you can just barely make out the town in the distance.",
+   "occurrence_reading": "かすみ",
+   "target_surface": "霞",
+   "status": "answered"
+  },
+  {
+   "id": "TC0091",
+   "original_ja": "犬に餌をあげないでください。",
+   "original_en": "Don't feed the dog.",
+   "occurrence_reading": "えさ",
+   "target_surface": "餌",
+   "status": "answered"
+  },
+  {
+   "id": "TC0092",
+   "original_ja": "僕は、偽善者なんかじゃない。",
+   "original_en": "I'm not a hypocrite.",
+   "occurrence_reading": "ぎぜんしゃ",
+   "target_surface": "偽善者",
+   "status": "answered"
+  },
+  {
+   "id": "TC0093",
+   "original_ja": "大袈裟だな。",
+   "original_en": "You're overreacting.",
+   "occurrence_reading": "けさ",
+   "target_surface": "袈裟",
+   "status": "answered"
+  },
+  {
+   "id": "TC0094",
+   "original_ja": "大袈裟じゃない？",
+   "original_en": "Don't you think you're overreacting?",
+   "occurrence_reading": "けさ",
+   "target_surface": "袈裟",
+   "status": "answered"
+  },
+  {
+   "id": "TC0096",
+   "original_ja": "赤と白の旗が風に揺れていた。",
+   "original_en": "The red and white flag fluttered in the wind.",
+   "occurrence_reading": "ゆり",
+   "target_surface": "揺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0098",
+   "original_ja": "文法は多少違うかもしれないけど、ちゃんと自己表現できてると思う。",
+   "original_en": "My grammar isn't the best, but I can express myself well enough.",
+   "occurrence_reading": "じこひょうげん",
+   "target_surface": "自己表現",
+   "status": "answered"
+  },
+  {
+   "id": "TC0099",
+   "original_ja": "基本から始めなさい。",
+   "original_en": "Start with the basics.",
+   "occurrence_reading": "きほん",
+   "target_surface": "基本",
+   "status": "answered"
+  },
+  {
+   "id": "TC0100",
+   "original_ja": "まずは基本から。",
+   "original_en": "Start with the basics.",
+   "occurrence_reading": "きほん",
+   "target_surface": "基本",
+   "status": "answered"
+  },
+  {
+   "id": "TC0101",
+   "original_ja": "軍隊に入りたいんです。",
+   "original_en": "I want to join the army.",
+   "occurrence_reading": "たい",
+   "target_surface": "隊",
+   "status": "answered"
+  },
+  {
+   "id": "TC0106",
+   "original_ja": "二酸化炭素は人に害を及ぼすこともあります。",
+   "original_en": "Carbon dioxide sometimes harms people.",
+   "occurrence_reading": "たんそ",
+   "target_surface": "炭素",
+   "status": "answered"
+  },
+  {
+   "id": "TC0107",
+   "original_ja": "恩に着るよ。",
+   "original_en": "I owe you one.",
+   "occurrence_reading": "おん",
+   "target_surface": "恩",
+   "status": "answered"
+  },
+  {
+   "id": "TC0108",
+   "original_ja": "曇ってきたぞ。もうすぐ雨が降るかもしれないな。",
+   "original_en": "It's getting cloudy. It may rain soon.",
+   "occurrence_reading": "くもり",
+   "target_surface": "曇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0109",
+   "original_ja": "私たちの努力の甲斐なく、結局失敗に終わった。",
+   "original_en": "Despite our efforts, we failed after all.",
+   "occurrence_reading": "かい",
+   "target_surface": "甲斐",
+   "status": "answered"
+  },
+  {
+   "id": "TC0110",
+   "original_ja": "小説に没頭してたよ。",
+   "original_en": "I was absorbed in reading a novel.",
+   "occurrence_reading": "ぼっとう",
+   "target_surface": "没頭",
+   "status": "answered"
+  },
+  {
+   "id": "TC0112",
+   "original_ja": "腫瘍は良性でした。",
+   "original_en": "The tumor was benign.",
+   "occurrence_reading": "しゅよう",
+   "target_surface": "腫瘍",
+   "status": "answered"
+  },
+  {
+   "id": "TC0113",
+   "original_ja": "腫瘍は悪性です。",
+   "original_en": "The tumor is malignant.",
+   "occurrence_reading": "しゅよう",
+   "target_surface": "腫瘍",
+   "status": "answered"
+  },
+  {
+   "id": "TC0116",
+   "original_ja": "彼氏に二股かけられてるような気がする。",
+   "original_en": "I think my boyfriend is two-timing me.",
+   "occurrence_reading": "また",
+   "target_surface": "股",
+   "status": "answered"
+  },
+  {
+   "id": "TC0118",
+   "original_ja": "あの雑誌を購読することにしたんだ。",
+   "original_en": "I decided to subscribe to the magazine.",
+   "occurrence_reading": "こうどく",
+   "target_surface": "購読",
+   "status": "answered"
+  },
+  {
+   "id": "TC0119",
+   "original_ja": "今、その問題を討議中ですよ。",
+   "original_en": "The problem is being discussed now.",
+   "occurrence_reading": "とうぎ",
+   "target_surface": "討議",
+   "status": "answered"
+  },
+  {
+   "id": "TC0120",
+   "original_ja": "この栗毛馬、速いなぁ。",
+   "original_en": "The chestnut horse is fast.",
+   "occurrence_reading": "くりげ",
+   "target_surface": "栗毛",
+   "status": "answered"
+  },
+  {
+   "id": "TC0121",
+   "original_ja": "この謎を解明した人はいるの？",
+   "original_en": "Has anybody solved this mystery?",
+   "occurrence_reading": "なぞ",
+   "target_surface": "謎",
+   "status": "answered"
+  },
+  {
+   "id": "TC0122",
+   "original_ja": "きのうはずっと曇っていました。",
+   "original_en": "It was cloudy all day yesterday.",
+   "occurrence_reading": "くもり",
+   "target_surface": "曇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0123",
+   "original_ja": "ここのラーメン屋は食券制です。",
+   "original_en": "This ramen restaurant uses a ticket system.",
+   "occurrence_reading": "しょっけん",
+   "target_surface": "食券",
+   "status": "answered"
+  },
+  {
+   "id": "TC0126",
+   "original_ja": "見て！飛行機が離陸するよ。",
+   "original_en": "Look! There's a plane taking off.",
+   "occurrence_reading": "りりく",
+   "target_surface": "離陸",
+   "status": "answered"
+  },
+  {
+   "id": "TC0127",
+   "original_ja": "それらは、世界中の温帯、熱帯の海洋で見られます。",
+   "original_en": "They can be found around the world in temperate and tropical oceans.",
+   "occurrence_reading": "かいよう",
+   "target_surface": "海洋",
+   "status": "answered"
+  },
+  {
+   "id": "TC0130",
+   "original_ja": "詐欺みたいなもんだよな。",
+   "original_en": "It sounds like a scam.",
+   "occurrence_reading": "さぎ",
+   "target_surface": "詐欺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0131",
+   "original_ja": "愛媛県の県庁所在地は松山市です。",
+   "original_en": "Ehime Prefecture's capital is Matsuyama City.",
+   "occurrence_reading": "えひめけん",
+   "target_surface": "愛媛県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0132",
+   "original_ja": "岐阜県の県庁所在地は岐阜市です。",
+   "original_en": "Gifu Prefecture's capital is Gifu City.",
+   "occurrence_reading": "ぎふけん",
+   "target_surface": "岐阜県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0133",
+   "original_ja": "宮城県の県庁所在地は仙台市です。",
+   "original_en": "Miyagi Prefecture's capital is Sendai City.",
+   "occurrence_reading": "せんだい",
+   "target_surface": "仙台",
+   "status": "answered"
+  },
+  {
+   "id": "TC0134",
+   "original_ja": "沖縄県の県庁所在地は那覇市です。",
+   "original_en": "Okinawa Prefecture's capital is Naha City.",
+   "occurrence_reading": "なは",
+   "target_surface": "那覇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0136",
+   "original_ja": "滋賀県の県庁所在地は大津市です。",
+   "original_en": "Shiga Prefecture's capital is Otsu City.",
+   "occurrence_reading": "しがけん",
+   "target_surface": "滋賀県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0137",
+   "original_ja": "島根県の県庁所在地は松江市です。",
+   "original_en": "Shimane Prefecture's capital is Matsue City.",
+   "occurrence_reading": "え",
+   "target_surface": "江",
+   "status": "answered"
+  },
+  {
+   "id": "TC0140",
+   "original_ja": "誰もが二の足を踏むような厳しい仕事だが、果敢に取り組んでいた。",
+   "original_en": "It was a tough job that would make anyone think twice, but he met it with resolve.",
+   "occurrence_reading": "かかん",
+   "target_surface": "果敢",
+   "status": "answered"
+  },
+  {
+   "id": "TC0142",
+   "original_ja": "ただの愚痴なんで真剣に受けとめる必要はないですよ。",
+   "original_en": "They're just grumbles. There's no need to take it seriously.",
+   "occurrence_reading": "ぐち",
+   "target_surface": "愚痴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0143",
+   "original_ja": "なんか詐欺っぽいね。",
+   "original_en": "It sounds like a scam.",
+   "occurrence_reading": "さぎ",
+   "target_surface": "詐欺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0145",
+   "original_ja": "どうにか隙を見つけて逃げなければまずい。",
+   "original_en": "If we don't somehow find an opening and escape, it will be bad.",
+   "occurrence_reading": "すき",
+   "target_surface": "隙",
+   "status": "answered"
+  },
+  {
+   "id": "TC0146",
+   "original_ja": "死者を愚弄するな。",
+   "original_en": "Don't mock the dead.",
+   "occurrence_reading": "ぐろう",
+   "target_surface": "愚弄",
+   "status": "answered"
+  },
+  {
+   "id": "TC0147",
+   "original_ja": "生意気な小僧がよ。",
+   "original_en": "Cheeky little boy!",
+   "occurrence_reading": "こぞう",
+   "target_surface": "小僧",
+   "status": "answered"
+  },
+  {
+   "id": "TC0148",
+   "original_ja": "彼は渡英しようと心に決めている。",
+   "original_en": "He is determined to go to England.",
+   "occurrence_reading": "とえい",
+   "target_surface": "渡英",
+   "status": "answered"
+  },
+  {
+   "id": "TC0149",
+   "original_ja": "海は凪だった。",
+   "original_en": "The sea was calm.",
+   "occurrence_reading": "なぎ",
+   "target_surface": "凪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0150",
+   "original_ja": "海は凪いでいた。",
+   "original_en": "The sea was calm.",
+   "occurrence_reading": "なぎ",
+   "target_surface": "凪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0151",
+   "original_ja": "この子は私の姪です。",
+   "original_en": "This is my niece.",
+   "occurrence_reading": "めい",
+   "target_surface": "姪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0152",
+   "original_ja": "安全柵はあるか？",
+   "original_en": "Are there safety fences?",
+   "occurrence_reading": "さく",
+   "target_surface": "柵",
+   "status": "answered"
+  },
+  {
+   "id": "TC0153",
+   "original_ja": "海賊は降伏するしかなかった。",
+   "original_en": "The pirates had no choice but to surrender.",
+   "occurrence_reading": "こうふく",
+   "target_surface": "降伏",
+   "status": "answered"
+  },
+  {
+   "id": "TD0001",
+   "original_ja": "筆者の言わんとしていることは理解できますか？",
+   "original_en": "Can you understand what the writer's trying to say?",
+   "occurrence_reading": "ひっしゃ",
+   "target_surface": "筆者",
+   "status": "answered"
+  },
+  {
+   "id": "TD0002",
+   "original_ja": "言わない方がいいよ。",
+   "original_en": "I shouldn't say it.",
+   "occurrence_reading": "ほう",
+   "target_surface": "方",
+   "status": "answered"
+  },
+  {
+   "id": "TD0003",
+   "original_ja": "電車の時間までにはまだ余裕があるよ。",
+   "original_en": "You have plenty of time to catch the train.",
+   "occurrence_reading": "でんしゃ",
+   "target_surface": "電車",
+   "status": "answered"
+  },
+  {
+   "id": "TD0007",
+   "original_ja": "私ね、音感がないの。",
+   "original_en": "I'm tone-deaf.",
+   "occurrence_reading": "おんかん",
+   "target_surface": "音感",
+   "status": "answered"
+  },
+  {
+   "id": "TD0012",
+   "original_ja": "彼の髪の毛、濡れてるわ。",
+   "original_en": "His hair is wet.",
+   "occurrence_reading": "かみ",
+   "target_surface": "髪",
+   "status": "answered"
+  },
+  {
+   "id": "TD0014",
+   "original_ja": "乗馬がしたい。",
+   "original_en": "I want to ride a horse.",
+   "occurrence_reading": "じょうば",
+   "target_surface": "乗馬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0016",
+   "original_ja": "私の髪、すぐくるんくるんになっちゃうの。",
+   "original_en": "My hair curls easily.",
+   "occurrence_reading": "かみ",
+   "target_surface": "髪",
+   "status": "answered"
+  },
+  {
+   "id": "TD0017",
+   "original_ja": "昨日、いなかったからめっちゃ寂しかったよ。",
+   "original_en": "I missed you a lot yesterday!",
+   "occurrence_reading": "さび",
+   "target_surface": "寂",
+   "status": "answered"
+  },
+  {
+   "id": "TD0018",
+   "original_ja": "運転免許の期限が来週で切れちゃうんだ。",
+   "original_en": "My driver's license will expire next week.",
+   "occurrence_reading": "きげん",
+   "target_surface": "期限",
+   "status": "answered"
+  },
+  {
+   "id": "TD0019",
+   "original_ja": "重すぎるよ。持ち上げられないじゃん。",
+   "original_en": "It's too heavy. I can't lift it.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TD0020",
+   "original_ja": "私が持ち上げるには重すぎるよ。",
+   "original_en": "It's too heavy for me to lift.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TD0023",
+   "original_ja": "名詞を修飾するものは、典型的に形容詞または形容詞語句です。",
+   "original_en": "Things that modify nouns are prototypically adjectives or equivalent to adjectives.",
+   "occurrence_reading": "てんけいてき",
+   "target_surface": "典型的",
+   "status": "answered"
+  },
+  {
+   "id": "TD0028",
+   "original_ja": "脚が一本折れてるんだ。",
+   "original_en": "It has a broken leg.",
+   "occurrence_reading": "あし",
+   "target_surface": "脚",
+   "status": "answered"
+  },
+  {
+   "id": "TD0029",
+   "original_ja": "これ、僕の鉛筆だよ。",
+   "original_en": "These are my pencils.",
+   "occurrence_reading": "えんぴつ",
+   "target_surface": "鉛筆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0030",
+   "original_ja": "蝶々って、昆虫なの？",
+   "original_en": "Are butterflies insects?",
+   "occurrence_reading": "ちょう",
+   "target_surface": "蝶",
+   "status": "answered"
+  },
+  {
+   "id": "TD0033",
+   "original_ja": "この規則に例外はありません。",
+   "original_en": "There are no exceptions to this rule.",
+   "occurrence_reading": "れいがい",
+   "target_surface": "例外",
+   "status": "answered"
+  },
+  {
+   "id": "TD0035",
+   "original_ja": "それは、至難の業だな。",
+   "original_en": "It is like looking for a needle in a haystack.",
+   "occurrence_reading": "しなん",
+   "target_surface": "至難",
+   "status": "answered"
+  },
+  {
+   "id": "TD0037",
+   "original_ja": "彼は努力を惜しまない立派な人だ。",
+   "original_en": "He is a fine man who spares no effort.",
+   "occurrence_reading": "りっぱ",
+   "target_surface": "立派",
+   "status": "answered"
+  },
+  {
+   "id": "TD0038",
+   "original_ja": "旧校舎が全焼しました。",
+   "original_en": "The old school building burned down.",
+   "occurrence_reading": "しゃ",
+   "target_surface": "舎",
+   "status": "answered"
+  },
+  {
+   "id": "TD0040",
+   "original_ja": "文法は多少違うかもしれないけど、ちゃんと自己表現できてると思う。",
+   "original_en": "My grammar isn't the best, but I can express myself well enough.",
+   "occurrence_reading": "じこひょうげん",
+   "target_surface": "自己表現",
+   "status": "answered"
+  },
+  {
+   "id": "TD0043",
+   "original_ja": "あとちょっとの辛抱でうまくいったのに。",
+   "original_en": "If you'd been a little more patient, you would've succeeded.",
+   "occurrence_reading": "しんぼう",
+   "target_surface": "辛抱",
+   "status": "answered"
+  },
+  {
+   "id": "TD0046",
+   "original_ja": "閉まる扉にご注意ください。",
+   "original_en": "Please be careful of the closing doors.",
+   "occurrence_reading": "とびら",
+   "target_surface": "扉",
+   "status": "answered"
+  },
+  {
+   "id": "TD0050",
+   "original_ja": "誰もが二の足を踏むような厳しい仕事だが、果敢に取り組んでいた。",
+   "original_en": "It was a tough job that would make anyone think twice, but he met it with resolve.",
+   "occurrence_reading": "かかん",
+   "target_surface": "果敢",
+   "status": "answered"
+  },
+  {
+   "id": "TD0055",
+   "original_ja": "仕事が生き甲斐です。",
+   "original_en": "My work is my passion.",
+   "occurrence_reading": "かい",
+   "target_surface": "甲斐",
+   "status": "answered"
+  },
+  {
+   "id": "TD0056",
+   "original_ja": "ちょっと露骨すぎでしょ。",
+   "original_en": "You're just a little too frank.",
+   "occurrence_reading": "ろこつ",
+   "target_surface": "露骨",
+   "status": "answered"
+  },
+  {
+   "id": "TD0057",
+   "original_ja": "警察は殺人犯の痕跡を見つけたのでしょうか？",
+   "original_en": "Did the police find any trace of the murderer?",
+   "occurrence_reading": "こんせき",
+   "target_surface": "痕跡",
+   "status": "answered"
+  },
+  {
+   "id": "TD0058",
+   "original_ja": "あの老婆は誰ですか？",
+   "original_en": "Who is that old woman?",
+   "occurrence_reading": "ろうば",
+   "target_surface": "老婆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0059",
+   "original_ja": "もう年の瀬ですね。",
+   "original_en": "The year is coming to an end.",
+   "occurrence_reading": "せ",
+   "target_surface": "瀬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0062",
+   "original_ja": "結構、几帳面だと思う。",
+   "original_en": "I think it is surprisingly precise.",
+   "occurrence_reading": "きちょうめん",
+   "target_surface": "几帳面",
+   "status": "answered"
+  },
+  {
+   "id": "TD0064",
+   "original_ja": "あの女、すごい傲慢だな。",
+   "original_en": "That woman is very arrogant.",
+   "occurrence_reading": "ごうまん",
+   "target_surface": "傲慢",
+   "status": "answered"
+  },
+  {
+   "id": "TD0067",
+   "original_ja": "あれはただの威嚇射撃だったんです。",
+   "original_en": "That was just a warning shot.",
+   "occurrence_reading": "いかくしゃげき",
+   "target_surface": "威嚇射撃",
+   "status": "answered"
+  },
+  {
+   "id": "TD0071",
+   "original_ja": "先生って、あまり儲からないよ。",
+   "original_en": "Teachers don't make much money.",
+   "occurrence_reading": "もうけ",
+   "target_surface": "儲",
+   "status": "answered"
+  },
+  {
+   "id": "TD0072",
+   "original_ja": "旦那様はどこ？",
+   "original_en": "Where's your husband?",
+   "occurrence_reading": "だんなさま",
+   "target_surface": "旦那様",
+   "status": "answered"
+  },
+  {
+   "id": "TD0073",
+   "original_ja": "政治家たちは「口は禍のもと」という言葉を知らないのだろうか。",
+   "original_en": "Politicians seem to not know the phrase \"Words are the cause of disaster.\"",
+   "occurrence_reading": "わざわい",
+   "target_surface": "禍",
+   "status": "answered"
+  },
+  {
+   "id": "TD0075",
+   "original_ja": "彼はひっきりなしに他人を批評する。",
+   "original_en": "He constantly criticizes other people.",
+   "occurrence_reading": "ひひょう",
+   "target_surface": "批評",
+   "status": "answered"
+  },
+  {
+   "id": "TD0077",
+   "original_ja": "年の瀬ですね。",
+   "original_en": "It's the end of the year.",
+   "occurrence_reading": "せ",
+   "target_surface": "瀬",
+   "status": "answered"
+  },
+  {
+   "id": "TD0079",
+   "original_ja": "今宵はとても切ない。",
+   "original_en": "I feel very sad tonight.",
+   "occurrence_reading": "よい",
+   "target_surface": "宵",
+   "status": "answered"
+  },
+  {
+   "id": "TD0080",
+   "original_ja": "それが自己啓発の秘訣です。",
+   "original_en": "It's the secret for improving oneself.",
+   "occurrence_reading": "じこけいはつ",
+   "target_surface": "自己啓発",
+   "status": "answered"
+  },
+  {
+   "id": "TD0082",
+   "original_ja": "これはちょっと曖昧だね。",
+   "original_en": "This is a little vague.",
+   "occurrence_reading": "あいまい",
+   "target_surface": "曖昧",
+   "status": "answered"
+  },
+  {
+   "id": "TD0083",
+   "original_ja": "火星に生命の痕跡はありません。",
+   "original_en": "There is no sign of life on Mars.",
+   "occurrence_reading": "こんせき",
+   "target_surface": "痕跡",
+   "status": "answered"
+  },
+  {
+   "id": "TD0084",
+   "original_ja": "相撲を観戦したことある？",
+   "original_en": "Have you ever watched sumo wrestling?",
+   "occurrence_reading": "すもう",
+   "target_surface": "相撲",
+   "status": "answered"
+  },
+  {
+   "id": "TD0085",
+   "original_ja": "瞳孔は陽が差すところでは収縮します。",
+   "original_en": "The pupils of the eyes contract in sunlight.",
+   "occurrence_reading": "どうこう",
+   "target_surface": "瞳孔",
+   "status": "answered"
+  },
+  {
+   "id": "TD0086",
+   "original_ja": "かなり野蛮ね。",
+   "original_en": "That's pretty barbaric.",
+   "occurrence_reading": "やばん",
+   "target_surface": "野蛮",
+   "status": "answered"
+  },
+  {
+   "id": "TD0089",
+   "original_ja": "贈呈品としていただきました。",
+   "original_en": "I got it as a gift.",
+   "occurrence_reading": "ぞうていひん",
+   "target_surface": "贈呈品",
+   "status": "answered"
+  },
+  {
+   "id": "TD0091",
+   "original_ja": "今日的にも示唆に富む内容ではないでしょうか。",
+   "original_en": "I think this content is still thought-provoking in recent days.",
+   "occurrence_reading": "しさ",
+   "target_surface": "示唆",
+   "status": "answered"
+  },
+  {
+   "id": "TD0092",
+   "original_ja": "飛行機が墜落した。",
+   "original_en": "The plane crashed.",
+   "occurrence_reading": "ついらく",
+   "target_surface": "墜落",
+   "status": "answered"
+  },
+  {
+   "id": "TD0093",
+   "original_ja": "飛行機が墜落しました。",
+   "original_en": "The plane crashed.",
+   "occurrence_reading": "ついらく",
+   "target_surface": "墜落",
+   "status": "answered"
+  },
+  {
+   "id": "TD0095",
+   "original_ja": "漢語はもともと外来語です。",
+   "original_en": "Kanji compounds are originally loanwords.",
+   "occurrence_reading": "かんご",
+   "target_surface": "漢語",
+   "status": "answered"
+  },
+  {
+   "id": "TD0096",
+   "original_ja": "彼は私に迅速な回答を執拗に求めた。",
+   "original_en": "He pressed me for a prompt reply.",
+   "occurrence_reading": "じんそく",
+   "target_surface": "迅速",
+   "status": "answered"
+  }
+ ]
+}

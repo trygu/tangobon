@@ -1,0 +1,4 @@
+Tatoeba export, fetched 2026-12-08:
+sentences.tar.bz2 8bb88093c75e7c110e283fe12f6184b17d4968a2ddbc5f29f01bc2fa5ca3f0ef (same weekly snapshot as the E085 probe of 2026-12-06 — ids align)
+sentences_detailed.tar.bz2 5ad5ef5979280d0f2f9da8688ee08fbf0efcb522066e10d7ab0cb0eb7438bc2e
+links.tar.bz2 255e8287edfe15b2157588798bdbfaeae43e49dce9cca7ea7c1db712acf49be0

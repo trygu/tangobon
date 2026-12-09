@@ -6,7 +6,7 @@
  "verdict_files": [
   "tatoeba-batch1-verdicts-v2-2026-12-08.json",
   "tatoeba-batch2-verdicts-2026-12-08.json",
-  "tatoeba-batch3-verdicts-2026-12-08.json"
+  "tatoeba-batch4-verdicts-2026-12-08.json"
  ],
  "items": [
   {
@@ -1639,6 +1639,734 @@
    "original_en": "He pressed me for a prompt reply.",
    "occurrence_reading": "じんそく",
    "target_surface": "迅速",
+   "status": "answered"
+  },
+  {
+   "id": "TE0001",
+   "original_ja": "一緒にできないなんて、残念だわ。",
+   "original_en": "It's a pity that you can't join us.",
+   "occurrence_reading": "いっしょ",
+   "target_surface": "一緒",
+   "status": "answered"
+  },
+  {
+   "id": "TE0002",
+   "original_ja": "あら、一段と可愛くなったわね。",
+   "original_en": "Look at you! You've become so much more adorable.",
+   "occurrence_reading": "いちだん",
+   "target_surface": "一段",
+   "status": "answered"
+  },
+  {
+   "id": "TE0003",
+   "original_ja": "私は国語の教師です。",
+   "original_en": "I'm a Japanese teacher.",
+   "occurrence_reading": "こくご",
+   "target_surface": "国語",
+   "status": "answered"
+  },
+  {
+   "id": "TE0005",
+   "original_ja": "それは大げさだよ。",
+   "original_en": "That's stretching the point.",
+   "occurrence_reading": "おお",
+   "target_surface": "大",
+   "status": "answered"
+  },
+  {
+   "id": "TE0006",
+   "original_ja": "自分の声が大っ嫌い。",
+   "original_en": "I hate my voice.",
+   "occurrence_reading": "おお",
+   "target_surface": "大",
+   "status": "answered"
+  },
+  {
+   "id": "TE0007",
+   "original_ja": "二度と言うな。",
+   "original_en": "Don't say it again.",
+   "occurrence_reading": "にど",
+   "target_surface": "二度",
+   "status": "answered"
+  },
+  {
+   "id": "TE0008",
+   "original_ja": "二度と言わないで！",
+   "original_en": "Don't say it again!",
+   "occurrence_reading": "にど",
+   "target_surface": "二度",
+   "status": "answered"
+  },
+  {
+   "id": "TE0012",
+   "original_ja": "５時ちょうどに出たから、６時までには家につくはずだよ。",
+   "original_en": "They left right at five, so they should be home by six.",
+   "occurrence_reading": "で",
+   "target_surface": "出",
+   "status": "answered"
+  },
+  {
+   "id": "TE0013",
+   "original_ja": "まだその時は、眠りについてなかったよ。",
+   "original_en": "At that time, I was still not asleep.",
+   "occurrence_reading": "とき",
+   "target_surface": "時",
+   "status": "answered"
+  },
+  {
+   "id": "TE0014",
+   "original_ja": "その政策には多くの不満がある。",
+   "original_en": "There have been a lot of complaints about that policy.",
+   "occurrence_reading": "せいさく",
+   "target_surface": "政策",
+   "status": "answered"
+  },
+  {
+   "id": "TE0015",
+   "original_ja": "みなさん、お食事をお楽しみください！",
+   "original_en": "Enjoy your meal, everyone!",
+   "occurrence_reading": "しょくじ",
+   "target_surface": "食事",
+   "status": "answered"
+  },
+  {
+   "id": "TE0016",
+   "original_ja": "自重しなさい。",
+   "original_en": "Watch yourself.",
+   "occurrence_reading": "じじゅう",
+   "target_surface": "自重",
+   "status": "answered"
+  },
+  {
+   "id": "TE0017",
+   "original_ja": "あっ、やっぱり、自覚がないんだ。",
+   "original_en": "Huh. I guess they really don't have any self-awareness.",
+   "occurrence_reading": "じかく",
+   "target_surface": "自覚",
+   "status": "answered"
+  },
+  {
+   "id": "TE0019",
+   "original_ja": "この建物は現代的に見える。",
+   "original_en": "This building looks very modern.",
+   "occurrence_reading": "み",
+   "target_surface": "見",
+   "status": "answered"
+  },
+  {
+   "id": "TE0022",
+   "original_ja": "会議は明日開催されます。",
+   "original_en": "The meeting will take place tomorrow.",
+   "occurrence_reading": "ぎ",
+   "target_surface": "議",
+   "status": "answered"
+  },
+  {
+   "id": "TE0023",
+   "original_ja": "後輩いじめは止めましょう。",
+   "original_en": "Let's stop picking on juniors.",
+   "occurrence_reading": "こうはい",
+   "target_surface": "後輩",
+   "status": "answered"
+  },
+  {
+   "id": "TE0025",
+   "original_ja": "避難民は赤十字の避難所に避難していた。",
+   "original_en": "The refugees took shelter in a Red Cross refugee camp.",
+   "occurrence_reading": "ひなんみん",
+   "target_surface": "避難民",
+   "status": "answered"
+  },
+  {
+   "id": "TE0029",
+   "original_ja": "絶対楽しいでしょ！",
+   "original_en": "I'm sure that it'll be fun!",
+   "occurrence_reading": "ぜったい",
+   "target_surface": "絶対",
+   "status": "answered"
+  },
+  {
+   "id": "TE0031",
+   "original_ja": "その地域で今、何が起きてるの？",
+   "original_en": "What's going on in that area right now?",
+   "occurrence_reading": "ちいき",
+   "target_surface": "地域",
+   "status": "answered"
+  },
+  {
+   "id": "TE0033",
+   "original_ja": "市役所はどこですか？",
+   "original_en": "Where is the city hall?",
+   "occurrence_reading": "しやくしょ",
+   "target_surface": "市役所",
+   "status": "answered"
+  },
+  {
+   "id": "TE0034",
+   "original_ja": "兄は失業中なんです。",
+   "original_en": "My brother is out of work.",
+   "occurrence_reading": "ぎょう",
+   "target_surface": "業",
+   "status": "answered"
+  },
+  {
+   "id": "TE0035",
+   "original_ja": "おねしょしたことはみんなに内緒にしてくれ！",
+   "original_en": "Don't tell anyone that I wet the bed.",
+   "occurrence_reading": "ないしょ",
+   "target_surface": "内緒",
+   "status": "answered"
+  },
+  {
+   "id": "TE0036",
+   "original_ja": "また口内炎ができちゃった。",
+   "original_en": "I got a mouth ulcer again.",
+   "occurrence_reading": "こうないえん",
+   "target_surface": "口内炎",
+   "status": "answered"
+  },
+  {
+   "id": "TE0039",
+   "original_ja": "言わない方がいいよ。",
+   "original_en": "I shouldn't say it.",
+   "occurrence_reading": "ほう",
+   "target_surface": "方",
+   "status": "answered"
+  },
+  {
+   "id": "TE0040",
+   "original_ja": "四月から大学が始まります。",
+   "original_en": "I'll start college in April.",
+   "occurrence_reading": "しがつ",
+   "target_surface": "四月",
+   "status": "answered"
+  },
+  {
+   "id": "TE0041",
+   "original_ja": "今は何もすることがないんだ。",
+   "original_en": "I don't have anything to do right now.",
+   "occurrence_reading": "いま",
+   "target_surface": "今",
+   "status": "answered"
+  },
+  {
+   "id": "TE0043",
+   "original_ja": "ここが役場です。",
+   "original_en": "This is the Town Hall.",
+   "occurrence_reading": "やくば",
+   "target_surface": "役場",
+   "status": "answered"
+  },
+  {
+   "id": "TE0044",
+   "original_ja": "これが町役場です。",
+   "original_en": "This is the Town Hall.",
+   "occurrence_reading": "まちやくば",
+   "target_surface": "町役場",
+   "status": "answered"
+  },
+  {
+   "id": "TE0045",
+   "original_ja": "もう九時です。",
+   "original_en": "It's already nine o'clock.",
+   "occurrence_reading": "くじ",
+   "target_surface": "九時",
+   "status": "answered"
+  },
+  {
+   "id": "TE0046",
+   "original_ja": "九月の朝だった。",
+   "original_en": "It was a September morning.",
+   "occurrence_reading": "くがつ",
+   "target_surface": "九月",
+   "status": "answered"
+  },
+  {
+   "id": "TE0048",
+   "original_ja": "立証されなければならない事はまだ一杯ある。",
+   "original_en": "There's still a lot to demonstrate.",
+   "occurrence_reading": "りっしょう",
+   "target_surface": "立証",
+   "status": "answered"
+  },
+  {
+   "id": "TE0051",
+   "original_ja": "自分の能力を過大評価してないか確認したいんだ。",
+   "original_en": "I want to make sure I'm not overestimating my abilities.",
+   "occurrence_reading": "のうりょく",
+   "target_surface": "能力",
+   "status": "answered"
+  },
+  {
+   "id": "TE0052",
+   "original_ja": "お腹にぐっと力を入れて、歌うようにしてみましょう。",
+   "original_en": "Let's tighten our stomachs and try to sing.",
+   "occurrence_reading": "ちから",
+   "target_surface": "力",
+   "status": "answered"
+  },
+  {
+   "id": "TE0054",
+   "original_ja": "数学は苦手です。",
+   "original_en": "I am not good at mathematics.",
+   "occurrence_reading": "すうがく",
+   "target_surface": "数学",
+   "status": "answered"
+  },
+  {
+   "id": "TE0055",
+   "original_ja": "それが問題なのよ。",
+   "original_en": "That's the problem.",
+   "occurrence_reading": "もんだい",
+   "target_surface": "問題",
+   "status": "answered"
+  },
+  {
+   "id": "TE0057",
+   "original_ja": "この問題を解決しようよ。",
+   "original_en": "Let's clear up this problem.",
+   "occurrence_reading": "かいけつ",
+   "target_surface": "解決",
+   "status": "answered"
+  },
+  {
+   "id": "TE0058",
+   "original_ja": "僕は大声で叫びたい衝動にかられた。",
+   "original_en": "I felt an impulse to cry out loud.",
+   "occurrence_reading": "しょうどう",
+   "target_surface": "衝動",
+   "status": "answered"
+  },
+  {
+   "id": "TE0059",
+   "original_ja": "彼は東京暮らしが気に入っています。",
+   "original_en": "He likes to live in Tokyo.",
+   "occurrence_reading": "とうきょう",
+   "target_surface": "東京",
+   "status": "answered"
+  },
+  {
+   "id": "TE0061",
+   "original_ja": "全員がその計画に賛成した。",
+   "original_en": "All of us approved of the plan.",
+   "occurrence_reading": "ぜんいん",
+   "target_surface": "全員",
+   "status": "answered"
+  },
+  {
+   "id": "TE0062",
+   "original_ja": "感情を表に出さないようにしなさい。",
+   "original_en": "Don't let your feelings show.",
+   "occurrence_reading": "おもて",
+   "target_surface": "表",
+   "status": "answered"
+  },
+  {
+   "id": "TE0063",
+   "original_ja": "経費を削減する必要があります。",
+   "original_en": "We must cut down our expenses.",
+   "occurrence_reading": "けいひ",
+   "target_surface": "経費",
+   "status": "answered"
+  },
+  {
+   "id": "TE0064",
+   "original_ja": "予想だにしない経験をしました。",
+   "original_en": "I had an experience I never thought I'd have.",
+   "occurrence_reading": "けいけん",
+   "target_surface": "経験",
+   "status": "answered"
+  },
+  {
+   "id": "TE0065",
+   "original_ja": "意外だな。",
+   "original_en": "That is surprising.",
+   "occurrence_reading": "いがい",
+   "target_surface": "意外",
+   "status": "answered"
+  },
+  {
+   "id": "TE0066",
+   "original_ja": "彼氏の名前なんて言うの？",
+   "original_en": "What's your boyfriend's name?",
+   "occurrence_reading": "し",
+   "target_surface": "氏",
+   "status": "answered"
+  },
+  {
+   "id": "TE0067",
+   "original_ja": "この表現、どういう意味なんだろう。",
+   "original_en": "I wonder what this phrase means.",
+   "occurrence_reading": "ひょうげん",
+   "target_surface": "表現",
+   "status": "answered"
+  },
+  {
+   "id": "TE0068",
+   "original_ja": "その表現、いい線いってる！",
+   "original_en": "The expression is right on track.",
+   "occurrence_reading": "ひょうげん",
+   "target_surface": "表現",
+   "status": "answered"
+  },
+  {
+   "id": "TE0069",
+   "original_ja": "鶏肉は調理前に必ず解凍してください。",
+   "original_en": "Make sure to thaw the chicken out before cooking.",
+   "occurrence_reading": "ちょうり",
+   "target_surface": "調理",
+   "status": "answered"
+  },
+  {
+   "id": "TE0072",
+   "original_ja": "体調が悪いの？",
+   "original_en": "Are you sick?",
+   "occurrence_reading": "たいちょう",
+   "target_surface": "体調",
+   "status": "answered"
+  },
+  {
+   "id": "TE0073",
+   "original_ja": "状況はどんどん悪化してます。",
+   "original_en": "The situation is growing progressively worse.",
+   "occurrence_reading": "あっか",
+   "target_surface": "悪化",
+   "status": "answered"
+  },
+  {
+   "id": "TE0076",
+   "original_ja": "六時までに戻ります。",
+   "original_en": "I'll be back by six o'clock.",
+   "occurrence_reading": "ろくじ",
+   "target_surface": "六時",
+   "status": "answered"
+  },
+  {
+   "id": "TE0077",
+   "original_ja": "課題は終わった？",
+   "original_en": "Have you completed your homework?",
+   "occurrence_reading": "だい",
+   "target_surface": "題",
+   "status": "answered"
+  },
+  {
+   "id": "TE0078",
+   "original_ja": "課題はまだ終わっていない。",
+   "original_en": "I still haven't finished my assignment.",
+   "occurrence_reading": "だい",
+   "target_surface": "題",
+   "status": "answered"
+  },
+  {
+   "id": "TE0079",
+   "original_ja": "不注意が事故につながることが多いのです。",
+   "original_en": "Carelessness often results in accidents.",
+   "occurrence_reading": "ちゅうい",
+   "target_surface": "注意",
+   "status": "answered"
+  },
+  {
+   "id": "TE0080",
+   "original_ja": "あなたの意見に賛成してないのって、私だけ？",
+   "original_en": "Am I the only one that doesn't agree with you?",
+   "occurrence_reading": "いけん",
+   "target_surface": "意見",
+   "status": "answered"
+  },
+  {
+   "id": "TE0081",
+   "original_ja": "どうしてそれが違法なの？",
+   "original_en": "Why is that illegal?",
+   "occurrence_reading": "いほう",
+   "target_surface": "違法",
+   "status": "answered"
+  },
+  {
+   "id": "TE0082",
+   "original_ja": "不可能だ。",
+   "original_en": "Impossible.",
+   "occurrence_reading": "ふかのう",
+   "target_surface": "不可能",
+   "status": "answered"
+  },
+  {
+   "id": "TE0084",
+   "original_ja": "無性に泣きたくなる時ってない？",
+   "original_en": "Aren't there times when you overwhelmingly want to weep?",
+   "occurrence_reading": "むせい",
+   "target_surface": "無性",
+   "status": "answered"
+  },
+  {
+   "id": "TE0086",
+   "original_ja": "部分的には賛成だよ。",
+   "original_en": "I partly agree with you.",
+   "occurrence_reading": "てき",
+   "target_surface": "的",
+   "status": "answered"
+  },
+  {
+   "id": "TE0087",
+   "original_ja": "要領はわかってるよ。",
+   "original_en": "I know the ropes.",
+   "occurrence_reading": "ようりょう",
+   "target_surface": "要領",
+   "status": "answered"
+  },
+  {
+   "id": "TE0088",
+   "original_ja": "とても重要なことだと思います。",
+   "original_en": "I consider it very important.",
+   "occurrence_reading": "じゅうよう",
+   "target_surface": "重要",
+   "status": "answered"
+  },
+  {
+   "id": "TE0090",
+   "original_ja": "自制できませんでした。",
+   "original_en": "I couldn't restrain myself.",
+   "occurrence_reading": "じせい",
+   "target_surface": "自制",
+   "status": "answered"
+  },
+  {
+   "id": "TE0091",
+   "original_ja": "自制できなくなっていた。",
+   "original_en": "I became unable to maintain my self-control.",
+   "occurrence_reading": "じせい",
+   "target_surface": "自制",
+   "status": "answered"
+  },
+  {
+   "id": "TE0096",
+   "original_ja": "みんな無邪気な子どもです。",
+   "original_en": "They are all innocent children.",
+   "occurrence_reading": "むじゃき",
+   "target_surface": "無邪気",
+   "status": "answered"
+  },
+  {
+   "id": "TE0099",
+   "original_ja": "あれは北斗七星だよ。",
+   "original_en": "That's the Big Dipper.",
+   "occurrence_reading": "ほくとしちせい",
+   "target_surface": "北斗七星",
+   "status": "answered"
+  },
+  {
+   "id": "TE0100",
+   "original_ja": "七時に家を出ます。",
+   "original_en": "I leave home at seven o'clock.",
+   "occurrence_reading": "しちじ",
+   "target_surface": "七時",
+   "status": "answered"
+  },
+  {
+   "id": "TE0101",
+   "original_ja": "期限までに仕事は仕上がりますか？",
+   "original_en": "Can you get the work finished in time?",
+   "occurrence_reading": "きげん",
+   "target_surface": "期限",
+   "status": "answered"
+  },
+  {
+   "id": "TE0102",
+   "original_ja": "公園に人がたむろしてたよ。",
+   "original_en": "There were a crowd of people in the park.",
+   "occurrence_reading": "こうえん",
+   "target_surface": "公園",
+   "status": "answered"
+  },
+  {
+   "id": "TE0103",
+   "original_ja": "僕らは妥協するよ。",
+   "original_en": "We compromised.",
+   "occurrence_reading": "だきょう",
+   "target_surface": "妥協",
+   "status": "answered"
+  },
+  {
+   "id": "TE0104",
+   "original_ja": "統計が必ずしも全てを語るわけではありません。",
+   "original_en": "Statistics don't always tell the whole story.",
+   "occurrence_reading": "とうけい",
+   "target_surface": "統計",
+   "status": "answered"
+  },
+  {
+   "id": "TE0107",
+   "original_ja": "ご参加いただきありがとうございます。",
+   "original_en": "Thank you for joining us.",
+   "occurrence_reading": "さんか",
+   "target_surface": "参加",
+   "status": "answered"
+  },
+  {
+   "id": "TE0108",
+   "original_ja": "不思議な夜でした。",
+   "original_en": "It was a strange night.",
+   "occurrence_reading": "しぎ",
+   "target_surface": "思議",
+   "status": "answered"
+  },
+  {
+   "id": "TE0109",
+   "original_ja": "話し相手が欲しいだけなんだ。",
+   "original_en": "I just want someone to talk with.",
+   "occurrence_reading": "はなし",
+   "target_surface": "話",
+   "status": "answered"
+  },
+  {
+   "id": "TE0110",
+   "original_ja": "母の世話をしないといけないの。",
+   "original_en": "I have to take care of my mother.",
+   "occurrence_reading": "せわ",
+   "target_surface": "世話",
+   "status": "answered"
+  },
+  {
+   "id": "TE0111",
+   "original_ja": "どっちが安いの？",
+   "original_en": "Which one is cheaper?",
+   "occurrence_reading": "やす",
+   "target_surface": "安",
+   "status": "answered"
+  },
+  {
+   "id": "TE0112",
+   "original_ja": "お安くしてもらえないかしら？",
+   "original_en": "Can you give me a discount?",
+   "occurrence_reading": "やす",
+   "target_surface": "安",
+   "status": "answered"
+  },
+  {
+   "id": "TE0113",
+   "original_ja": "銀行口座を開設したいんですけど。",
+   "original_en": "I'd like to open a bank account.",
+   "occurrence_reading": "かいせつ",
+   "target_surface": "開設",
+   "status": "answered"
+  },
+  {
+   "id": "TE0114",
+   "original_ja": "薬はどこに保管してるの？",
+   "original_en": "Where do you keep your medicine?",
+   "occurrence_reading": "ほかん",
+   "target_surface": "保管",
+   "status": "answered"
+  },
+  {
+   "id": "TE0116",
+   "original_ja": "速記を勉強することにしたよ。",
+   "original_en": "I decided to study stenography.",
+   "occurrence_reading": "そっき",
+   "target_surface": "速記",
+   "status": "answered"
+  },
+  {
+   "id": "TE0118",
+   "original_ja": "彼女はね、児童心理学を専攻してるのよ。",
+   "original_en": "She majors in child psychology.",
+   "occurrence_reading": "かのじょ",
+   "target_surface": "彼女",
+   "status": "answered"
+  },
+  {
+   "id": "TE0119",
+   "original_ja": "彼女はすることがいくらでもあった。",
+   "original_en": "She had a lot to do.",
+   "occurrence_reading": "かのじょ",
+   "target_surface": "彼女",
+   "status": "answered"
+  },
+  {
+   "id": "TE0120",
+   "original_ja": "初詣でとは、初めて詣でるという意味です。",
+   "original_en": "This is called hatsumode, the first visit to a shrine.",
+   "occurrence_reading": "はつもうで",
+   "target_surface": "初詣",
+   "status": "answered"
+  },
+  {
+   "id": "TE0121",
+   "original_ja": "北海道にお住まいですか？",
+   "original_en": "Is your residence in Hokkaido?",
+   "occurrence_reading": "ほっかいどう",
+   "target_surface": "北海道",
+   "status": "answered"
+  },
+  {
+   "id": "TE0123",
+   "original_ja": "午後は友達と一緒だったよ。",
+   "original_en": "I spent the afternoon with my friends.",
+   "occurrence_reading": "ごご",
+   "target_surface": "午後",
+   "status": "answered"
+  },
+  {
+   "id": "TE0124",
+   "original_ja": "指輪はどこにも見当たらなかった。",
+   "original_en": "The ring couldn't be found anywhere.",
+   "occurrence_reading": "ゆびわ",
+   "target_surface": "指輪",
+   "status": "answered"
+  },
+  {
+   "id": "TE0126",
+   "original_ja": "それは著作権で保護されてるよ。",
+   "original_en": "It's copyrighted.",
+   "occurrence_reading": "けん",
+   "target_surface": "権",
+   "status": "answered"
+  },
+  {
+   "id": "TE0127",
+   "original_ja": "心の底から言いたい。",
+   "original_en": "I want to say something from the bottom of my heart.",
+   "occurrence_reading": "こころ",
+   "target_surface": "心",
+   "status": "answered"
+  },
+  {
+   "id": "TE0128",
+   "original_ja": "心底、言いたい。",
+   "original_en": "I want to say something from the bottom of my heart.",
+   "occurrence_reading": "こころ",
+   "target_surface": "心",
+   "status": "answered"
+  },
+  {
+   "id": "TE0129",
+   "original_ja": "第３課を読みましょう。",
+   "original_en": "Let's read Lesson 3.",
+   "occurrence_reading": "だい",
+   "target_surface": "第",
+   "status": "answered"
+  },
+  {
+   "id": "TE0130",
+   "original_ja": "ほとんどの生徒が落第しました。",
+   "original_en": "Almost every student failed the exam.",
+   "occurrence_reading": "らくだい",
+   "target_surface": "落第",
+   "status": "answered"
+  },
+  {
+   "id": "TE0131",
+   "original_ja": "会長は結論を下した。",
+   "original_en": "The company's president has come to a conclusion.",
+   "occurrence_reading": "けつろん",
+   "target_surface": "結論",
+   "status": "answered"
+  },
+  {
+   "id": "TE0132",
+   "original_ja": "彼は努力を惜しまない立派な人だ。",
+   "original_en": "He is a fine man who spares no effort.",
+   "occurrence_reading": "りっぱ",
+   "target_surface": "立派",
    "status": "answered"
   }
  ]

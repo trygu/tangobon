@@ -31,3 +31,6 @@ test:
 
 clean:
 	rm -rf output .venv
+
+app-deck:
+	python src/tangobon/prune_app.py

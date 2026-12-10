@@ -6,7 +6,7 @@
  "verdict_files": [
   "tatoeba-batch1-verdicts-v2-2026-12-08.json",
   "tatoeba-batch2-verdicts-2026-12-08.json",
-  "tatoeba-batch6-verdicts-2026-12-08.json"
+  "tatoeba-batch7-verdicts-2026-12-08.json"
  ],
  "items": [
   {
@@ -4431,6 +4431,1382 @@
    "original_en": "I'm not the best at receiving compliments.",
    "occurrence_reading": "とくい",
    "target_surface": "得意",
+   "status": "answered"
+  },
+  {
+   "id": "TH0002",
+   "original_ja": "それ、明日トムにあげるんだ。",
+   "original_en": "I'll give it to Tom tomorrow.",
+   "occurrence_reading": "あした",
+   "target_surface": "明日",
+   "status": "answered"
+  },
+  {
+   "id": "TH0003",
+   "original_ja": "アルジェリアのオリーブオイルは世界一だよ。",
+   "original_en": "Algerian olive oil is the best in the world.",
+   "occurrence_reading": "せかいいち",
+   "target_surface": "世界一",
+   "status": "answered"
+  },
+  {
+   "id": "TH0004",
+   "original_ja": "一日中ずっと待ってたんですよ。",
+   "original_en": "We waited for you all day long.",
+   "occurrence_reading": "いちにちじゅう",
+   "target_surface": "一日中",
+   "status": "answered"
+  },
+  {
+   "id": "TH0005",
+   "original_ja": "トムは母国を誇りに思う。",
+   "original_en": "Tom is proud of his country.",
+   "occurrence_reading": "ぼこく",
+   "target_surface": "母国",
+   "status": "answered"
+  },
+  {
+   "id": "TH0006",
+   "original_ja": "ジブラルタルって、国なの？",
+   "original_en": "Is Gibraltar a country?",
+   "occurrence_reading": "くに",
+   "target_surface": "国",
+   "status": "answered"
+  },
+  {
+   "id": "TH0014",
+   "original_ja": "そこで大きいのを捕まえたんだ。",
+   "original_en": "We caught a large one there.",
+   "occurrence_reading": "おお",
+   "target_surface": "大",
+   "status": "answered"
+  },
+  {
+   "id": "TH0016",
+   "original_ja": "仕事に集中しろ。",
+   "original_en": "Keep focused on your work.",
+   "occurrence_reading": "しゅうちゅう",
+   "target_surface": "集中",
+   "status": "answered"
+  },
+  {
+   "id": "TH0017",
+   "original_ja": "トムはボストンに出張中だよ。",
+   "original_en": "Tom has gone to Boston on business.",
+   "occurrence_reading": "なか",
+   "target_surface": "中",
+   "status": "answered"
+  },
+  {
+   "id": "TH0020",
+   "original_ja": "今日のランチは俺が出すよ。",
+   "original_en": "I'll pay for your lunch today.",
+   "occurrence_reading": "で",
+   "target_surface": "出",
+   "status": "answered"
+  },
+  {
+   "id": "TH0021",
+   "original_ja": "本当のこと言うと、出かけるよりも家にいたいんだよ。",
+   "original_en": "To tell the truth, I'd rather stay home than go out.",
+   "occurrence_reading": "で",
+   "target_surface": "出",
+   "status": "answered"
+  },
+  {
+   "id": "TH0022",
+   "original_ja": "三人の子供が公園で遊んでいます。",
+   "original_en": "Three children are playing in the park.",
+   "occurrence_reading": "さんにん",
+   "target_surface": "三人",
+   "status": "answered"
+  },
+  {
+   "id": "TH0023",
+   "original_ja": "三十路じゃありません。",
+   "original_en": "I'm not thirty years old.",
+   "occurrence_reading": "みそじ",
+   "target_surface": "三十路",
+   "status": "answered"
+  },
+  {
+   "id": "TH0024",
+   "original_ja": "その意見には同意いたしかねます。",
+   "original_en": "I don't agree with that opinion.",
+   "occurrence_reading": "どうい",
+   "target_surface": "同意",
+   "status": "answered"
+  },
+  {
+   "id": "TH0026",
+   "original_ja": "うん。時々そういうことがあるの。",
+   "original_en": "Yes, it happens from time to time.",
+   "occurrence_reading": "とき",
+   "target_surface": "時",
+   "status": "answered"
+  },
+  {
+   "id": "TH0028",
+   "original_ja": "政治に関心があるの？",
+   "original_en": "Are you interested in politics?",
+   "occurrence_reading": "せいじ",
+   "target_surface": "政治",
+   "status": "answered"
+  },
+  {
+   "id": "TH0029",
+   "original_ja": "トムは政治に無関心だ。",
+   "original_en": "Tom is not interested in politics.",
+   "occurrence_reading": "せいじ",
+   "target_surface": "政治",
+   "status": "answered"
+  },
+  {
+   "id": "TH0035",
+   "original_ja": "自分の名前消すの忘れたでしょ。",
+   "original_en": "You forgot to erase your name.",
+   "occurrence_reading": "じぶん",
+   "target_surface": "自分",
+   "status": "answered"
+  },
+  {
+   "id": "TH0036",
+   "original_ja": "あなた、自分の名前消し忘れてたわよ。",
+   "original_en": "You forgot to erase your name.",
+   "occurrence_reading": "じぶん",
+   "target_surface": "自分",
+   "status": "answered"
+  },
+  {
+   "id": "TH0037",
+   "original_ja": "彼女は議長に任命された。",
+   "original_en": "She was appointed chairperson.",
+   "occurrence_reading": "ぎちょう",
+   "target_surface": "議長",
+   "status": "answered"
+  },
+  {
+   "id": "TH0038",
+   "original_ja": "いつも不思議に思ってたんだよ。",
+   "original_en": "I've always wondered about that.",
+   "occurrence_reading": "ぎ",
+   "target_surface": "議",
+   "status": "answered"
+  },
+  {
+   "id": "TH0039",
+   "original_ja": "放課後によくサッカーをするよ。",
+   "original_en": "I often play soccer after school.",
+   "occurrence_reading": "ほうかご",
+   "target_surface": "放課後",
+   "status": "answered"
+  },
+  {
+   "id": "TH0041",
+   "original_ja": "「僕の名前って実はトムじゃないんだ」なんてこと言ったら驚く？",
+   "original_en": "Would you be surprised if I told you my name isn't actually Tom?",
+   "occurrence_reading": "なまえ",
+   "target_surface": "名前",
+   "status": "answered"
+  },
+  {
+   "id": "TH0046",
+   "original_ja": "どうして五円玉と五十円玉の真ん中に穴があいているの？",
+   "original_en": "Why do the five yen coin and the fifty yen coin have holes in the center?",
+   "occurrence_reading": "ごえんだま",
+   "target_surface": "五円玉",
+   "status": "answered"
+  },
+  {
+   "id": "TH0047",
+   "original_ja": "発言を取り消せ！",
+   "original_en": "Withdraw your remarks!",
+   "occurrence_reading": "はつげん",
+   "target_surface": "発言",
+   "status": "answered"
+  },
+  {
+   "id": "TH0048",
+   "original_ja": "発言をするときは挙手してください。",
+   "original_en": "Please raise your hand before you speak.",
+   "occurrence_reading": "はつげん",
+   "target_surface": "発言",
+   "status": "answered"
+  },
+  {
+   "id": "TH0050",
+   "original_ja": "スピーチするときは絶対あがっちゃうんだよ。",
+   "original_en": "I never make a speech without being nervous.",
+   "occurrence_reading": "ぜったい",
+   "target_surface": "絶対",
+   "status": "answered"
+  },
+  {
+   "id": "TH0051",
+   "original_ja": "もう絶対にやらないの？",
+   "original_en": "Don't you ever do that anymore?",
+   "occurrence_reading": "ぜったい",
+   "target_surface": "絶対",
+   "status": "answered"
+  },
+  {
+   "id": "TH0052",
+   "original_ja": "トムがメアリーより３つぐらい上だってことは知ってるよ。",
+   "original_en": "I know that Tom is about three years older than Mary.",
+   "occurrence_reading": "うえ",
+   "target_surface": "上",
+   "status": "answered"
+  },
+  {
+   "id": "TH0053",
+   "original_ja": "ここから３キロ以上あるよ。",
+   "original_en": "It's over three kilometers from here.",
+   "occurrence_reading": "いじょう",
+   "target_surface": "以上",
+   "status": "answered"
+  },
+  {
+   "id": "TH0054",
+   "original_ja": "全部、お前のせいだ。",
+   "original_en": "It's all your fault.",
+   "occurrence_reading": "ぶ",
+   "target_surface": "部",
+   "status": "answered"
+  },
+  {
+   "id": "TH0055",
+   "original_ja": "これ全部でいくらだったの？",
+   "original_en": "How much did all this cost?",
+   "occurrence_reading": "ぶ",
+   "target_surface": "部",
+   "status": "answered"
+  },
+  {
+   "id": "TH0060",
+   "original_ja": "最終目的地はどこですか？",
+   "original_en": "What is your final destination?",
+   "occurrence_reading": "もくてきち",
+   "target_surface": "目的地",
+   "status": "answered"
+  },
+  {
+   "id": "TH0064",
+   "original_ja": "ボストンは大都市です。",
+   "original_en": "Boston is a big city.",
+   "occurrence_reading": "とし",
+   "target_surface": "都市",
+   "status": "answered"
+  },
+  {
+   "id": "TH0065",
+   "original_ja": "ドイツの都市、フランクフルトにちなんで名づけられました。",
+   "original_en": "It was named after Frankfurt, a German city.",
+   "occurrence_reading": "とし",
+   "target_surface": "都市",
+   "status": "answered"
+  },
+  {
+   "id": "TH0066",
+   "original_ja": "機内では眠れないんだ。",
+   "original_en": "I can't sleep on planes.",
+   "occurrence_reading": "きない",
+   "target_surface": "機内",
+   "status": "answered"
+  },
+  {
+   "id": "TH0067",
+   "original_ja": "ご案内します。",
+   "original_en": "I'll guide you.",
+   "occurrence_reading": "あんない",
+   "target_surface": "案内",
+   "status": "answered"
+  },
+  {
+   "id": "TH0072",
+   "original_ja": "ご決定に異存はございません。",
+   "original_en": "I don't disagree with your decision.",
+   "occurrence_reading": "けってい",
+   "target_surface": "決定",
+   "status": "answered"
+  },
+  {
+   "id": "TH0074",
+   "original_ja": "今ね、しないといけないことがたくさんあるの。",
+   "original_en": "I have many things to do now.",
+   "occurrence_reading": "いま",
+   "target_surface": "今",
+   "status": "answered"
+  },
+  {
+   "id": "TH0075",
+   "original_ja": "今日は雲一つなかったよ。",
+   "original_en": "There were no clouds today.",
+   "occurrence_reading": "きょう",
+   "target_surface": "今日",
+   "status": "answered"
+  },
+  {
+   "id": "TH0078",
+   "original_ja": "新しいブラウザを入れてみたんだ。",
+   "original_en": "I tried to install a new browser.",
+   "occurrence_reading": "しん",
+   "target_surface": "新",
+   "status": "answered"
+  },
+  {
+   "id": "TH0079",
+   "original_ja": "新しいブラウザをインストールしてみたよ。",
+   "original_en": "I tried to install a new browser.",
+   "occurrence_reading": "しん",
+   "target_surface": "新",
+   "status": "answered"
+  },
+  {
+   "id": "TH0080",
+   "original_ja": "工場で働いています。",
+   "original_en": "I work in a factory.",
+   "occurrence_reading": "こうじょう",
+   "target_surface": "工場",
+   "status": "answered"
+  },
+  {
+   "id": "TH0081",
+   "original_ja": "その場にいたんでしょ？",
+   "original_en": "You were there, right?",
+   "occurrence_reading": "ば",
+   "target_surface": "場",
+   "status": "answered"
+  },
+  {
+   "id": "TH0083",
+   "original_ja": "「金のなる木なんてないよ」「どうぶつの森したことないでしょう？」",
+   "original_en": "\"Money doesn't grow on trees.\" \"I see you haven't played Animal Crossing before.\"",
+   "occurrence_reading": "かね",
+   "target_surface": "金",
+   "status": "answered"
+  },
+  {
+   "id": "TH0084",
+   "original_ja": "ヤニーはセブンイレブンの店員だった。",
+   "original_en": "Yanni was a 7-Eleven clerk.",
+   "occurrence_reading": "てんいん",
+   "target_surface": "店員",
+   "status": "answered"
+  },
+  {
+   "id": "TH0085",
+   "original_ja": "全員がトムに向かって駆けつけた。",
+   "original_en": "Everybody rushed towards Tom.",
+   "occurrence_reading": "いん",
+   "target_surface": "員",
+   "status": "answered"
+  },
+  {
+   "id": "TH0086",
+   "original_ja": "十中八九、トムは忘れてたね。",
+   "original_en": "Most likely Tom forgot.",
+   "occurrence_reading": "きゅう",
+   "target_surface": "九",
+   "status": "answered"
+  },
+  {
+   "id": "TH0087",
+   "original_ja": "トムはバーに入っていった。",
+   "original_en": "Tom went into the bar.",
+   "occurrence_reading": "いり",
+   "target_surface": "入",
+   "status": "answered"
+  },
+  {
+   "id": "TH0088",
+   "original_ja": "アンチウイルスソフトは入れたの？",
+   "original_en": "Have you installed any antivirus software?",
+   "occurrence_reading": "いり",
+   "target_surface": "入",
+   "status": "answered"
+  },
+  {
+   "id": "TH0091",
+   "original_ja": "トムは、片手腕立て伏せができないんだ。",
+   "original_en": "Tom can't do one handed push-ups.",
+   "occurrence_reading": "うでたて",
+   "target_surface": "腕立",
+   "status": "answered"
+  },
+  {
+   "id": "TH0094",
+   "original_ja": "サミはサッカー選手でした。",
+   "original_en": "Sami was a football player.",
+   "occurrence_reading": "せんしゅ",
+   "target_surface": "選手",
+   "status": "answered"
+  },
+  {
+   "id": "TH0095",
+   "original_ja": "トムって、野球選手なんだよね？",
+   "original_en": "Tom is a baseball player, isn't he?",
+   "occurrence_reading": "やきゅうせんしゅ",
+   "target_surface": "野球選手",
+   "status": "answered"
+  },
+  {
+   "id": "TH0098",
+   "original_ja": "まずは語彙力を鍛えないとね。",
+   "original_en": "First you have to build up your vocabulary.",
+   "occurrence_reading": "ごいりょく",
+   "target_surface": "語彙力",
+   "status": "answered"
+  },
+  {
+   "id": "TH0100",
+   "original_ja": "数学はとんとダメです。",
+   "original_en": "I'm bad at maths.",
+   "occurrence_reading": "すうがく",
+   "target_surface": "数学",
+   "status": "answered"
+  },
+  {
+   "id": "TH0101",
+   "original_ja": "数学には関心がなくなっていった。",
+   "original_en": "I became less and less interested in mathematics.",
+   "occurrence_reading": "すうがく",
+   "target_surface": "数学",
+   "status": "answered"
+  },
+  {
+   "id": "TH0102",
+   "original_ja": "質問があれば、聞いてください。",
+   "original_en": "If you have any questions, just ask.",
+   "occurrence_reading": "しつもん",
+   "target_surface": "質問",
+   "status": "answered"
+  },
+  {
+   "id": "TH0103",
+   "original_ja": "質問があれば、どうぞ。",
+   "original_en": "If you have any questions, just ask.",
+   "occurrence_reading": "しつもん",
+   "target_surface": "質問",
+   "status": "answered"
+  },
+  {
+   "id": "TH0104",
+   "original_ja": "思ったほど高くなかったよ。",
+   "original_en": "It doesn't cost as much as I thought.",
+   "occurrence_reading": "たか",
+   "target_surface": "高",
+   "status": "answered"
+  },
+  {
+   "id": "TH0105",
+   "original_ja": "ピアノって、めちゃめちゃ高いよな？",
+   "original_en": "Pianos are really expensive, aren't they?",
+   "occurrence_reading": "たか",
+   "target_surface": "高",
+   "status": "answered"
+  },
+  {
+   "id": "TH0106",
+   "original_ja": "切符代、ある？",
+   "original_en": "Do you have money for a ticket?",
+   "occurrence_reading": "きっぷだい",
+   "target_surface": "切符代",
+   "status": "answered"
+  },
+  {
+   "id": "TH0110",
+   "original_ja": "実はハンバーガー、苦手なんだ。",
+   "original_en": "I actually don't really like burgers.",
+   "occurrence_reading": "じつ",
+   "target_surface": "実",
+   "status": "answered"
+  },
+  {
+   "id": "TH0111",
+   "original_ja": "どうしてトムは真実を言わないのだろうか？",
+   "original_en": "Why doesn't Tom tell the truth?",
+   "occurrence_reading": "しんじつ",
+   "target_surface": "真実",
+   "status": "answered"
+  },
+  {
+   "id": "TH0118",
+   "original_ja": "帽子が買いたいの。",
+   "original_en": "I want to buy a hat.",
+   "occurrence_reading": "ぼうし",
+   "target_surface": "帽子",
+   "status": "answered"
+  },
+  {
+   "id": "TH0121",
+   "original_ja": "東京から電話してきたのよ。",
+   "original_en": "She called from Tokyo.",
+   "occurrence_reading": "とうきょう",
+   "target_surface": "東京",
+   "status": "answered"
+  },
+  {
+   "id": "TH0122",
+   "original_ja": "ここから東京までどれぐらいありますか？",
+   "original_en": "How far is it from here to Tokyo?",
+   "occurrence_reading": "とうきょう",
+   "target_surface": "東京",
+   "status": "answered"
+  },
+  {
+   "id": "TH0123",
+   "original_ja": "目が覚めたばかりで、まだウトウトしてたんだ。",
+   "original_en": "I'd just woken up and was still drowsy.",
+   "occurrence_reading": "め",
+   "target_surface": "目",
+   "status": "answered"
+  },
+  {
+   "id": "TH0130",
+   "original_ja": "外でお待ちください。",
+   "original_en": "Please wait outside.",
+   "occurrence_reading": "そと",
+   "target_surface": "外",
+   "status": "answered"
+  },
+  {
+   "id": "TH0131",
+   "original_ja": "それは意外だな。",
+   "original_en": "That is surprising.",
+   "occurrence_reading": "いがい",
+   "target_surface": "意外",
+   "status": "answered"
+  },
+  {
+   "id": "TH0132",
+   "original_ja": "最近、忙しいの？",
+   "original_en": "Have you been busy recently?",
+   "occurrence_reading": "さいきん",
+   "target_surface": "最近",
+   "status": "answered"
+  },
+  {
+   "id": "TH0133",
+   "original_ja": "トムは最近、ギターにハマっている。",
+   "original_en": "Tom's been into guitar recently.",
+   "occurrence_reading": "さいきん",
+   "target_surface": "最近",
+   "status": "answered"
+  },
+  {
+   "id": "TH0134",
+   "original_ja": "トムはね、ギャンブルに現を抜かしてるの。",
+   "original_en": "Tom is addicted to gambling.",
+   "occurrence_reading": "うつつ",
+   "target_surface": "現",
+   "status": "answered"
+  },
+  {
+   "id": "TH0135",
+   "original_ja": "いい表現だね。",
+   "original_en": "That's a great way of putting it.",
+   "occurrence_reading": "ひょうげん",
+   "target_surface": "表現",
+   "status": "answered"
+  },
+  {
+   "id": "TH0138",
+   "original_ja": "エレキッドはエレブーに進化できる。",
+   "original_en": "Elekid can evolve into Electabuzz.",
+   "occurrence_reading": "しんか",
+   "target_surface": "進化",
+   "status": "answered"
+  },
+  {
+   "id": "TH0139",
+   "original_ja": "その爆発で、施設は廃墟と化した。",
+   "original_en": "The explosion reduced the facilities to ruins.",
+   "occurrence_reading": "か",
+   "target_surface": "化",
+   "status": "answered"
+  },
+  {
+   "id": "TH0141",
+   "original_ja": "本当のこと、トムに言いたいな。",
+   "original_en": "I want to tell Tom the truth.",
+   "occurrence_reading": "ほんとう",
+   "target_surface": "本当",
+   "status": "answered"
+  },
+  {
+   "id": "TH0142",
+   "original_ja": "違うよ。トムはクラリネット担当で、サックスじゃないよ。",
+   "original_en": "You're mistaken. Tom plays the clarinet, not the saxophone.",
+   "occurrence_reading": "たんとう",
+   "target_surface": "担当",
+   "status": "answered"
+  },
+  {
+   "id": "TH0143",
+   "original_ja": "彼女は八つだ。",
+   "original_en": "She is eight.",
+   "occurrence_reading": "はち",
+   "target_surface": "八",
+   "status": "answered"
+  },
+  {
+   "id": "TH0144",
+   "original_ja": "レッスンは、八時に始まりました。",
+   "original_en": "The lesson started at eight o'clock.",
+   "occurrence_reading": "はちじ",
+   "target_surface": "八時",
+   "status": "answered"
+  },
+  {
+   "id": "TH0145",
+   "original_ja": "六時はどうですか。",
+   "original_en": "How about six o'clock?",
+   "occurrence_reading": "ろくじ",
+   "target_surface": "六時",
+   "status": "answered"
+  },
+  {
+   "id": "TH0146",
+   "original_ja": "もうすぐ六時になります。",
+   "original_en": "It's almost six o'clock.",
+   "occurrence_reading": "ろくじ",
+   "target_surface": "六時",
+   "status": "answered"
+  },
+  {
+   "id": "TH0147",
+   "original_ja": "約３．２キロです。",
+   "original_en": "It's about two miles.",
+   "occurrence_reading": "やく",
+   "target_surface": "約",
+   "status": "answered"
+  },
+  {
+   "id": "TH0148",
+   "original_ja": "予約が要るよ。",
+   "original_en": "You have to make a reservation.",
+   "occurrence_reading": "やく",
+   "target_surface": "約",
+   "status": "answered"
+  },
+  {
+   "id": "TH0149",
+   "original_ja": "やっぱり主人公だからかっこいいな。",
+   "original_en": "As expected, the main character is cool.",
+   "occurrence_reading": "しゅじんこう",
+   "target_surface": "主人公",
+   "status": "answered"
+  },
+  {
+   "id": "TH0150",
+   "original_ja": "トムが主催するパーティーに招かれた。",
+   "original_en": "I was invited to Tom's party.",
+   "occurrence_reading": "しゅさい",
+   "target_surface": "主催",
+   "status": "answered"
+  },
+  {
+   "id": "TH0153",
+   "original_ja": "トムはメアリーの首にキスをした。",
+   "original_en": "Tom kissed Mary on the neck.",
+   "occurrence_reading": "くび",
+   "target_surface": "首",
+   "status": "answered"
+  },
+  {
+   "id": "TH0154",
+   "original_ja": "このセーター、首のところがチクチクする。",
+   "original_en": "This sweater irritates my neck.",
+   "occurrence_reading": "くび",
+   "target_surface": "首",
+   "status": "answered"
+  },
+  {
+   "id": "TH0156",
+   "original_ja": "トムは世界的に有名な作家です。",
+   "original_en": "Tom is a world-famous writer.",
+   "occurrence_reading": "さっか",
+   "target_surface": "作家",
+   "status": "answered"
+  },
+  {
+   "id": "TH0158",
+   "original_ja": "あなたが見たのはこの男性ですか？",
+   "original_en": "Was this the man you saw?",
+   "occurrence_reading": "だんせい",
+   "target_surface": "男性",
+   "status": "answered"
+  },
+  {
+   "id": "TH0160",
+   "original_ja": "トムが知的だとは思わないよ。",
+   "original_en": "I don't think Tom is intelligent.",
+   "occurrence_reading": "ちてき",
+   "target_surface": "知的",
+   "status": "answered"
+  },
+  {
+   "id": "TH0164",
+   "original_ja": "この用紙は、どう記入すればいいですか？",
+   "original_en": "Can you tell me how to fill in this form?",
+   "occurrence_reading": "ようし",
+   "target_surface": "用紙",
+   "status": "answered"
+  },
+  {
+   "id": "TH0165",
+   "original_ja": "洗濯機で該当オプションを適用した。",
+   "original_en": "I've entered the appropriate settings on the washing machine.",
+   "occurrence_reading": "てきよう",
+   "target_surface": "適用",
+   "status": "answered"
+  },
+  {
+   "id": "TH0166",
+   "original_ja": "トムは銃規制に賛成だ。",
+   "original_en": "Tom is in favor of gun control.",
+   "occurrence_reading": "じゅうきせい",
+   "target_surface": "銃規制",
+   "status": "answered"
+  },
+  {
+   "id": "TH0168",
+   "original_ja": "トムはクスリをやりすぎて、治療で入院している。",
+   "original_en": "Tom is in the hospital, recovering from a drug overdose.",
+   "occurrence_reading": "ちりょう",
+   "target_surface": "治療",
+   "status": "answered"
+  },
+  {
+   "id": "TH0171",
+   "original_ja": "計画力があると業務がスムーズに進みます。",
+   "original_en": "If one has organisational skills, then work should proceed smoothly.",
+   "occurrence_reading": "ぎょうむ",
+   "target_surface": "業務",
+   "status": "answered"
+  },
+  {
+   "id": "TH0172",
+   "original_ja": "今日は在宅勤務をしてるよ。",
+   "original_en": "Today I'm working from home.",
+   "occurrence_reading": "ざいたくきんむ",
+   "target_surface": "在宅勤務",
+   "status": "answered"
+  },
+  {
+   "id": "TH0174",
+   "original_ja": "トムが気にするわけないじゃん。",
+   "original_en": "Why would Tom care?",
+   "occurrence_reading": "き",
+   "target_surface": "気",
+   "status": "answered"
+  },
+  {
+   "id": "TH0175",
+   "original_ja": "あの犬気に入ったわ。",
+   "original_en": "I like the dog.",
+   "occurrence_reading": "き",
+   "target_surface": "気",
+   "status": "answered"
+  },
+  {
+   "id": "TH0178",
+   "original_ja": "二かける七は十四です。",
+   "original_en": "Two times seven is fourteen.",
+   "occurrence_reading": "しち",
+   "target_surface": "七",
+   "status": "answered"
+  },
+  {
+   "id": "TH0179",
+   "original_ja": "トムに100%賛成です。",
+   "original_en": "I agree with Tom a hundred percent.",
+   "occurrence_reading": "さんせい",
+   "target_surface": "賛成",
+   "status": "answered"
+  },
+  {
+   "id": "TH0180",
+   "original_ja": "賛成なのかと思った。",
+   "original_en": "I thought you'd agree.",
+   "occurrence_reading": "さんせい",
+   "target_surface": "賛成",
+   "status": "answered"
+  },
+  {
+   "id": "TH0181",
+   "original_ja": "倦怠期らしいです。",
+   "original_en": "It seems that they're bored of married life.",
+   "occurrence_reading": "き",
+   "target_surface": "期",
+   "status": "answered"
+  },
+  {
+   "id": "TH0186",
+   "original_ja": "ところで君何語取ってたの？",
+   "original_en": "By the way, which language did you learn?",
+   "occurrence_reading": "とり",
+   "target_surface": "取",
+   "status": "answered"
+  },
+  {
+   "id": "TH0187",
+   "original_ja": "ティンホイル・ハットを取りなさい。",
+   "original_en": "Take off your tinfoil hat.",
+   "occurrence_reading": "とり",
+   "target_surface": "取",
+   "status": "answered"
+  },
+  {
+   "id": "TH0188",
+   "original_ja": "オーストラリアの首都はどこにあるの？",
+   "original_en": "Where is Australia's capital?",
+   "occurrence_reading": "しゅと",
+   "target_surface": "首都",
+   "status": "answered"
+  },
+  {
+   "id": "TH0189",
+   "original_ja": "ハイチの首都はどこですか。",
+   "original_en": "What is the capital of Haiti?",
+   "occurrence_reading": "しゅと",
+   "target_surface": "首都",
+   "status": "answered"
+  },
+  {
+   "id": "TH0190",
+   "original_ja": "温和な太陽が出ている。",
+   "original_en": "It's pleasantly sunny.",
+   "occurrence_reading": "おんわ",
+   "target_surface": "温和",
+   "status": "answered"
+  },
+  {
+   "id": "TH0191",
+   "original_ja": "これ以外なら、どれでもあげるよ。",
+   "original_en": "I'll give you anything but this.",
+   "occurrence_reading": "いがい",
+   "target_surface": "以外",
+   "status": "answered"
+  },
+  {
+   "id": "TH0192",
+   "original_ja": "３営業日以内にお返事いたします。",
+   "original_en": "We will get back to you within 3 working days.",
+   "occurrence_reading": "いない",
+   "target_surface": "以内",
+   "status": "answered"
+  },
+  {
+   "id": "TH0193",
+   "original_ja": "トムは自販機を探していた。",
+   "original_en": "Tom was looking for a vending machine.",
+   "occurrence_reading": "じはんき",
+   "target_surface": "自販機",
+   "status": "answered"
+  },
+  {
+   "id": "TH0194",
+   "original_ja": "洗濯機のスイッチ入れるの忘れてた。",
+   "original_en": "I forgot to turn on the washing machine.",
+   "occurrence_reading": "せんたくき",
+   "target_surface": "洗濯機",
+   "status": "answered"
+  },
+  {
+   "id": "TH0198",
+   "original_ja": "ウィッシュリストに追加します。",
+   "original_en": "I'm adding that to my wishlist.",
+   "occurrence_reading": "ついか",
+   "target_surface": "追加",
+   "status": "answered"
+  },
+  {
+   "id": "TH0199",
+   "original_ja": "やることは山ほどある。",
+   "original_en": "I have lots of work to do.",
+   "occurrence_reading": "やま",
+   "target_surface": "山",
+   "status": "answered"
+  },
+  {
+   "id": "TH0200",
+   "original_ja": "思考とは、自らの心と対話することである。",
+   "original_en": "To think is to have a conversation with one's own mind.",
+   "occurrence_reading": "しこう",
+   "target_surface": "思考",
+   "status": "answered"
+  },
+  {
+   "id": "TH0201",
+   "original_ja": "家を売らなきゃいけないんだ。",
+   "original_en": "We need to sell our house.",
+   "occurrence_reading": "いえ",
+   "target_surface": "家",
+   "status": "answered"
+  },
+  {
+   "id": "TH0202",
+   "original_ja": "家が見えます。",
+   "original_en": "I see a house.",
+   "occurrence_reading": "いえ",
+   "target_surface": "家",
+   "status": "answered"
+  },
+  {
+   "id": "TH0203",
+   "original_ja": "てんで話にならないよ。",
+   "original_en": "That's ridiculous.",
+   "occurrence_reading": "はなし",
+   "target_surface": "話",
+   "status": "answered"
+  },
+  {
+   "id": "TH0208",
+   "original_ja": "多忙な毎日を送っています。",
+   "original_en": "I live a busy life.",
+   "occurrence_reading": "たぼう",
+   "target_surface": "多忙",
+   "status": "answered"
+  },
+  {
+   "id": "TH0210",
+   "original_ja": "正解です。",
+   "original_en": "Your answer is right.",
+   "occurrence_reading": "せいかい",
+   "target_surface": "正解",
+   "status": "answered"
+  },
+  {
+   "id": "TH0213",
+   "original_ja": "トムは報告書を改竄した。",
+   "original_en": "Tom falsified the reports.",
+   "occurrence_reading": "かいざん",
+   "target_surface": "改竄",
+   "status": "answered"
+  },
+  {
+   "id": "TH0214",
+   "original_ja": "１は素数だとみなされますか？",
+   "original_en": "Is 1 considered a prime number?",
+   "occurrence_reading": "そすう",
+   "target_surface": "素数",
+   "status": "answered"
+  },
+  {
+   "id": "TH0215",
+   "original_ja": "電話はベルの数ある発明品の一つだ。",
+   "original_en": "The telephone is one of Bell's many inventions.",
+   "occurrence_reading": "かず",
+   "target_surface": "数",
+   "status": "answered"
+  },
+  {
+   "id": "TH0216",
+   "original_ja": "トムが世界記録を更新した。",
+   "original_en": "Tom broke the world record.",
+   "occurrence_reading": "きろく",
+   "target_surface": "記録",
+   "status": "answered"
+  },
+  {
+   "id": "TH0217",
+   "original_ja": "トムはメアリーが記録を塗りかえるなんてあり得ないと思っている。",
+   "original_en": "Tom thinks it's impossible for Mary to break the record.",
+   "occurrence_reading": "きろく",
+   "target_surface": "記録",
+   "status": "answered"
+  },
+  {
+   "id": "TH0220",
+   "original_ja": "彼女はやることがたくさんあった。",
+   "original_en": "She had a lot to do.",
+   "occurrence_reading": "かのじょ",
+   "target_surface": "彼女",
+   "status": "answered"
+  },
+  {
+   "id": "TH0221",
+   "original_ja": "彼女はそれができないんだ。",
+   "original_en": "She can't do it.",
+   "occurrence_reading": "かのじょ",
+   "target_surface": "彼女",
+   "status": "answered"
+  },
+  {
+   "id": "TH0222",
+   "original_ja": "彼はうっかり金槌で親指を叩いてしまった。",
+   "original_en": "He accidentally hit his thumb with the hammer.",
+   "occurrence_reading": "おやゆび",
+   "target_surface": "親指",
+   "status": "answered"
+  },
+  {
+   "id": "TH0223",
+   "original_ja": "どのコートがあなたのか指摘してください。",
+   "original_en": "Can you identify which coat is yours?",
+   "occurrence_reading": "してき",
+   "target_surface": "指摘",
+   "status": "answered"
+  },
+  {
+   "id": "TH0224",
+   "original_ja": "メアリーに心を奪われていたのは事実だよ。",
+   "original_en": "It's true that I was madly in love with Mary.",
+   "occurrence_reading": "こころ",
+   "target_surface": "心",
+   "status": "answered"
+  },
+  {
+   "id": "TH0225",
+   "original_ja": "心配しないで。覚えとくよ。",
+   "original_en": "Don't worry. I'll remember.",
+   "occurrence_reading": "しんぱい",
+   "target_surface": "心配",
+   "status": "answered"
+  },
+  {
+   "id": "TH0228",
+   "original_ja": "このバナナはエクアドル産です。",
+   "original_en": "These bananas are from Ecuador.",
+   "occurrence_reading": "さん",
+   "target_surface": "産",
+   "status": "answered"
+  },
+  {
+   "id": "TH0229",
+   "original_ja": "トムは全財産をカジノで失った。",
+   "original_en": "Tom lost all his money at the casino.",
+   "occurrence_reading": "ざいさん",
+   "target_surface": "財産",
+   "status": "answered"
+  },
+  {
+   "id": "TH0230",
+   "original_ja": "結論を出す前に、一度トムの意見を聞いておきたいな。",
+   "original_en": "I'd like to hear Tom's opinion at least once before we come to a conclusion.",
+   "occurrence_reading": "けつろん",
+   "target_surface": "結論",
+   "status": "answered"
+  },
+  {
+   "id": "TH0231",
+   "original_ja": "百セントは一ドルになります。",
+   "original_en": "One hundred cents makes one dollar.",
+   "occurrence_reading": "ひゃく",
+   "target_surface": "百",
+   "status": "answered"
+  },
+  {
+   "id": "TH0232",
+   "original_ja": "百聞は一見にしかず。",
+   "original_en": "To see is to believe.",
+   "occurrence_reading": "ひゃくぶん",
+   "target_surface": "百聞",
+   "status": "answered"
+  },
+  {
+   "id": "TH0233",
+   "original_ja": "全体を見渡す視点が大事。",
+   "original_en": "An extensive viewpoint that covers everything is important.",
+   "occurrence_reading": "してん",
+   "target_surface": "視点",
+   "status": "answered"
+  },
+  {
+   "id": "TH0234",
+   "original_ja": "終点で降りて。",
+   "original_en": "Get off at the last station.",
+   "occurrence_reading": "しゅうてん",
+   "target_surface": "終点",
+   "status": "answered"
+  },
+  {
+   "id": "TH0235",
+   "original_ja": "こういう時はどうするのがいいか、教えてください。",
+   "original_en": "Please tell me what I should do in this situation.",
+   "occurrence_reading": "きょう",
+   "target_surface": "教",
+   "status": "answered"
+  },
+  {
+   "id": "TH0236",
+   "original_ja": "初めてキスした時のこと、教えてよ。",
+   "original_en": "Tell me about your first kiss.",
+   "occurrence_reading": "きょう",
+   "target_surface": "教",
+   "status": "answered"
+  },
+  {
+   "id": "TH0237",
+   "original_ja": "電報を送りたいんですが。",
+   "original_en": "I want to send a telegram.",
+   "occurrence_reading": "でんぽう",
+   "target_surface": "電報",
+   "status": "answered"
+  },
+  {
+   "id": "TH0238",
+   "original_ja": "ニュース速報です。",
+   "original_en": "This is breaking news.",
+   "occurrence_reading": "そくほう",
+   "target_surface": "速報",
+   "status": "answered"
+  },
+  {
+   "id": "TH0239",
+   "original_ja": "この辞書、うちのお姉ちゃんのなんだ。",
+   "original_en": "This dictionary is my sister's.",
+   "occurrence_reading": "じしょ",
+   "target_surface": "辞書",
+   "status": "answered"
+  },
+  {
+   "id": "TH0241",
+   "original_ja": "政府は俺らのことを気にしてなんていやしない。",
+   "original_en": "Our government doesn't care about us.",
+   "occurrence_reading": "せいふ",
+   "target_surface": "政府",
+   "status": "answered"
+  },
+  {
+   "id": "TH0242",
+   "original_ja": "トムはボストン生活が嫌でたまらなかった。",
+   "original_en": "Tom hated living in Boston.",
+   "occurrence_reading": "せいかつ",
+   "target_surface": "生活",
+   "status": "answered"
+  },
+  {
+   "id": "TH0243",
+   "original_ja": "そんな生活してたら体こわすよ。",
+   "original_en": "If you live like that, you'll get sick.",
+   "occurrence_reading": "せいかつ",
+   "target_surface": "生活",
+   "status": "answered"
+  },
+  {
+   "id": "TH0247",
+   "original_ja": "トムとメアリーは共通点が多い。",
+   "original_en": "Tom and Mary have a lot in common.",
+   "occurrence_reading": "きょうつうてん",
+   "target_surface": "共通点",
+   "status": "answered"
+  },
+  {
+   "id": "TH0248",
+   "original_ja": "トムはメアリーを説得することができなかった。",
+   "original_en": "Tom failed to persuade Mary.",
+   "occurrence_reading": "せっとく",
+   "target_surface": "説得",
+   "status": "answered"
+  },
+  {
+   "id": "TH0249",
+   "original_ja": "トムはメアリーを説得できなかった。",
+   "original_en": "Tom couldn't convince Mary.",
+   "occurrence_reading": "せっとく",
+   "target_surface": "説得",
+   "status": "answered"
+  },
+  {
+   "id": "TH0252",
+   "original_ja": "タイヤ交換しなくっちゃ。",
+   "original_en": "I need to change my tires.",
+   "occurrence_reading": "こうかん",
+   "target_surface": "交換",
+   "status": "answered"
+  },
+  {
+   "id": "TH0253",
+   "original_ja": "婚前交渉についてどう思いますか？",
+   "original_en": "How do you feel about sex before marriage?",
+   "occurrence_reading": "こんぜんこうしょう",
+   "target_surface": "婚前交渉",
+   "status": "answered"
+  },
+  {
+   "id": "TH0254",
+   "original_ja": "資金が底をついた。",
+   "original_en": "Our money ran out.",
+   "occurrence_reading": "しきん",
+   "target_surface": "資金",
+   "status": "answered"
+  },
+  {
+   "id": "TH0255",
+   "original_ja": "資金のことについて心配しなくてもいいですよ。",
+   "original_en": "There is no need to worry about funds.",
+   "occurrence_reading": "しきん",
+   "target_surface": "資金",
+   "status": "answered"
+  },
+  {
+   "id": "TH0256",
+   "original_ja": "予想外だった。",
+   "original_en": "That was unexpected.",
+   "occurrence_reading": "よそうがい",
+   "target_surface": "予想外",
+   "status": "answered"
+  },
+  {
+   "id": "TH0257",
+   "original_ja": "予備のシューズでも買っておこうか。",
+   "original_en": "Should we buy some spare shoes as well?",
+   "occurrence_reading": "よび",
+   "target_surface": "予備",
+   "status": "answered"
+  },
+  {
+   "id": "TH0258",
+   "original_ja": "川って、きれいね。",
+   "original_en": "The river is beautiful.",
+   "occurrence_reading": "かわ",
+   "target_surface": "川",
+   "status": "answered"
+  },
+  {
+   "id": "TH0259",
+   "original_ja": "トムって外向的だよね。",
+   "original_en": "Tom is extroverted, isn't he?",
+   "occurrence_reading": "がいこうてき",
+   "target_surface": "外向的",
+   "status": "answered"
+  },
+  {
+   "id": "TH0260",
+   "original_ja": "トムは外向的だけど、メアリーはそうでもない。",
+   "original_en": "Tom is extroverted, but Mary isn't.",
+   "occurrence_reading": "がいこうてき",
+   "target_surface": "外向的",
+   "status": "answered"
+  },
+  {
+   "id": "TH0267",
+   "original_ja": "トムは告発したくない。",
+   "original_en": "Tom doesn't want to press charges.",
+   "occurrence_reading": "こくはつ",
+   "target_surface": "告発",
+   "status": "answered"
+  },
+  {
+   "id": "TH0268",
+   "original_ja": "報告してもたいして読まれない。",
+   "original_en": "Even if you report it, not many will read it.",
+   "occurrence_reading": "ほうこく",
+   "target_surface": "報告",
+   "status": "answered"
+  },
+  {
+   "id": "TH0270",
+   "original_ja": "本当のこと言うと、反対です。",
+   "original_en": "To tell the truth, I don't agree.",
+   "occurrence_reading": "はんたい",
+   "target_surface": "反対",
+   "status": "answered"
+  },
+  {
+   "id": "TH0271",
+   "original_ja": "反対だって言っただろ。",
+   "original_en": "I told you I was against it.",
+   "occurrence_reading": "はんたい",
+   "target_surface": "反対",
+   "status": "answered"
+  },
+  {
+   "id": "TH0272",
+   "original_ja": "彼女、元気にしてるのかな？",
+   "original_en": "I wonder how she is doing.",
+   "occurrence_reading": "げんき",
+   "target_surface": "元気",
+   "status": "answered"
+  },
+  {
+   "id": "TH0273",
+   "original_ja": "ダメ元でやってみたら？",
+   "original_en": "Why don't you give it a try?",
+   "occurrence_reading": "もと",
+   "target_surface": "元",
+   "status": "answered"
+  },
+  {
+   "id": "TH0274",
+   "original_ja": "わしのバックパックは、ぶち重いぞ。",
+   "original_en": "My backpack is very heavy.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TH0275",
+   "original_ja": "俺のナップサックは、すごく重いぞ。",
+   "original_en": "My knapsack is very heavy.",
+   "occurrence_reading": "おも",
+   "target_surface": "重",
+   "status": "answered"
+  },
+  {
+   "id": "TH0276",
+   "original_ja": "この病気で数千の犠牲者が出た。",
+   "original_en": "Thousands of people became victims of this disease.",
+   "occurrence_reading": "すうせん",
+   "target_surface": "数千",
+   "status": "answered"
+  },
+  {
+   "id": "TH0277",
+   "original_ja": "千葉県の県庁所在地は千葉市です。",
+   "original_en": "Chiba Prefecture's capital is Chiba City.",
+   "occurrence_reading": "ちばけん",
+   "target_surface": "千葉県",
+   "status": "answered"
+  },
+  {
+   "id": "TH0278",
+   "original_ja": "あれこれ言わないで。自分で考えるから。",
+   "original_en": "Don't lecture me, I can think for myself.",
+   "occurrence_reading": "こう",
+   "target_surface": "考",
+   "status": "answered"
+  },
+  {
+   "id": "TH0279",
+   "original_ja": "考えてみるよ。",
+   "original_en": "I'll think about it.",
+   "occurrence_reading": "こう",
+   "target_surface": "考",
+   "status": "answered"
+  },
+  {
+   "id": "TH0280",
+   "original_ja": "それをして批判を浴びた。",
+   "original_en": "I was criticized for doing that.",
+   "occurrence_reading": "ひはん",
+   "target_surface": "批判",
+   "status": "answered"
+  },
+  {
+   "id": "TH0281",
+   "original_ja": "この計画は、上手くいくかもな。",
+   "original_en": "This plan might work.",
+   "occurrence_reading": "けいかく",
+   "target_surface": "計画",
+   "status": "answered"
+  },
+  {
+   "id": "TH0282",
+   "original_ja": "邦画が見たいな。",
+   "original_en": "I want to see a Japanese movie.",
+   "occurrence_reading": "ほうが",
+   "target_surface": "邦画",
+   "status": "answered"
+  },
+  {
+   "id": "TH0117",
+   "original_ja": "マリの女性が９つ子を出産しました。",
+   "original_en": "A Malian woman gave birth to nine babies.",
+   "occurrence_reading": "こ",
+   "target_surface": "子",
    "status": "answered"
   }
  ]

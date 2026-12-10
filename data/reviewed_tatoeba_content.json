@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "review_sha256": "8eb9ebb7f0049e5fb39251ae53d4ea516c85978cb76dc9ad1bb4c244d37faf11",
+ "review_sha256": "8eafcba13be9c0f6e53d3871475a16ecb1554ac5e4b55abcb39423a0a0f1c9f7",
  "source_review": "reviews/aiko-tatoeba-2026-12-08.json",
  "patches": [],
  "sentences": [
@@ -29109,6 +29109,6432 @@
      "form": "出産",
      "reading": "しゅっさん",
      "entry_ref": "1339010"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0003",
+   "sent_id": "reviewed:tatoeba:20261208:一:TI0003",
+   "focus_kanji": [
+    "一"
+   ],
+   "tatoeba": {
+    "id": "10844844",
+    "username": "small_snow",
+    "added": "2022-05-20 22:59:50"
+   },
+   "eng": "Who on earth is that?",
+   "text": "あれは、一体どこのどいつだ？",
+   "translation": "Who on earth is that?",
+   "ent_seq": "1164510",
+   "surface": "一体",
+   "reading": "いったい",
+   "target_form": "一体",
+   "target_reading": "いったい",
+   "tokens": [
+    {
+     "lemma": "一体",
+     "form": "一体",
+     "reading": "いったい",
+     "entry_ref": "1164510"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0004",
+   "sent_id": "reviewed:tatoeba:20261208:一:TI0004",
+   "focus_kanji": [
+    "一"
+   ],
+   "tatoeba": {
+    "id": "10853710",
+    "username": "small_snow",
+    "added": "2022-05-24 05:13:48"
+   },
+   "eng": "I waited for Tom all day.",
+   "text": "一日中、トムを待ってたのよ。",
+   "translation": "I waited for Tom all day.",
+   "ent_seq": "1165500",
+   "surface": "一日中",
+   "reading": "いちにちじゅう",
+   "target_form": "一日中",
+   "target_reading": "いちにちじゅう",
+   "tokens": [
+    {
+     "lemma": "一日中",
+     "form": "一日中",
+     "reading": "いちにちじゅう",
+     "entry_ref": "1165500"
+    },
+    {
+     "lemma": "トムを",
+     "form": "トムを",
+     "reading": "トムを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "待",
+     "form": "待",
+     "reading": "ま",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0005",
+   "sent_id": "reviewed:tatoeba:20261208:国:TI0005",
+   "focus_kanji": [
+    "国"
+   ],
+   "tatoeba": {
+    "id": "10914888",
+    "username": "small_snow",
+    "added": "2022-06-16 05:46:34"
+   },
+   "eng": "Which country are you from?",
+   "text": "国はどちらですか。",
+   "translation": "Which country are you from?",
+   "ent_seq": "1592250",
+   "surface": "国",
+   "reading": "くに",
+   "target_form": "国",
+   "target_reading": "くに",
+   "tokens": [
+    {
+     "lemma": "国",
+     "form": "国",
+     "reading": "くに",
+     "entry_ref": "1592250"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0006",
+   "sent_id": "reviewed:tatoeba:20261208:国:TI0006",
+   "focus_kanji": [
+    "国"
+   ],
+   "tatoeba": {
+    "id": "10914890",
+    "username": "small_snow",
+    "added": "2022-06-16 05:47:54"
+   },
+   "eng": "Which country are you from?",
+   "text": "お国はどちらですか？",
+   "translation": "Which country are you from?",
+   "ent_seq": "1592250",
+   "surface": "国",
+   "reading": "くに",
+   "target_form": "国",
+   "target_reading": "くに",
+   "tokens": [
+    {
+     "lemma": "国",
+     "form": "国",
+     "reading": "くに",
+     "entry_ref": "1592250"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0010",
+   "sent_id": "reviewed:tatoeba:20261208:人:TI0010",
+   "focus_kanji": [
+    "人"
+   ],
+   "tatoeba": {
+    "id": "10032409",
+    "username": "bunbuku",
+    "added": "2021-05-14 00:59:20"
+   },
+   "eng": "She gave away all her dolls.",
+   "text": "彼女は自分の人形を全て手放した。",
+   "translation": "She gave away all her dolls.",
+   "ent_seq": "1367120",
+   "surface": "人形",
+   "reading": "にんぎょう",
+   "target_form": "人形",
+   "target_reading": "にんぎょう",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "自分",
+     "form": "自分",
+     "reading": "じぶん",
+     "entry_ref": null
+    },
+    {
+     "lemma": "人形",
+     "form": "人形",
+     "reading": "にんぎょう",
+     "entry_ref": "1367120"
+    },
+    {
+     "lemma": "全て",
+     "form": "全て",
+     "reading": "すべて",
+     "entry_ref": "1595730"
+    },
+    {
+     "lemma": "手放し",
+     "form": "手放し",
+     "reading": "てばなし",
+     "entry_ref": "1659080"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0011",
+   "sent_id": "reviewed:tatoeba:20261208:年:TI0011",
+   "focus_kanji": [
+    "年"
+   ],
+   "tatoeba": {
+    "id": "10066634",
+    "username": "small_snow",
+    "added": "2021-05-27 08:21:22"
+   },
+   "eng": "He became a nice young man.",
+   "text": "彼、素敵な青年になったわ。",
+   "translation": "He became a nice young man.",
+   "ent_seq": "1381750",
+   "surface": "青年",
+   "reading": "せいねん",
+   "target_form": "青年",
+   "target_reading": "せいねん",
+   "tokens": [
+    {
+     "lemma": "彼",
+     "form": "彼",
+     "reading": "かれ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "素敵",
+     "form": "素敵",
+     "reading": "すてき",
+     "entry_ref": "1397350"
+    },
+    {
+     "lemma": "青年",
+     "form": "青年",
+     "reading": "せいねん",
+     "entry_ref": "1381750"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0014",
+   "sent_id": "reviewed:tatoeba:20261208:十:TI0014",
+   "focus_kanji": [
+    "十"
+   ],
+   "tatoeba": {
+    "id": "10983040",
+    "username": "small_snow",
+    "added": "2022-07-12 04:15:49"
+   },
+   "eng": "It's still ten o'clock.",
+   "text": "今まだ十時です。",
+   "translation": "It's still ten o'clock.",
+   "ent_seq": "2845369",
+   "surface": "十時",
+   "reading": "じゅうじ",
+   "target_form": "十時",
+   "target_reading": "じゅうじ",
+   "tokens": [
+    {
+     "lemma": "今",
+     "form": "今",
+     "reading": "いま",
+     "entry_ref": "1288850"
+    },
+    {
+     "lemma": "まだ",
+     "form": "まだ",
+     "reading": "まだ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "十時",
+     "form": "十時",
+     "reading": "じゅうじ",
+     "entry_ref": "2845369"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0015",
+   "sent_id": "reviewed:tatoeba:20261208:十:TI0015",
+   "focus_kanji": [
+    "十"
+   ],
+   "tatoeba": {
+    "id": "1528158",
+    "username": "bunbuku",
+    "added": "2012-04-12 06:30:27"
+   },
+   "eng": "She can count from one to ten.",
+   "text": "彼女は一から十まで数えることができる。",
+   "translation": "She can count from one to ten.",
+   "ent_seq": "1579840",
+   "surface": "十",
+   "reading": "じゅう",
+   "target_form": "十",
+   "target_reading": "じゅう",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "一から",
+     "form": "一から",
+     "reading": "いちから",
+     "entry_ref": "2067910"
+    },
+    {
+     "lemma": "十",
+     "form": "十",
+     "reading": "じゅう",
+     "entry_ref": "1579840"
+    },
+    {
+     "lemma": "まで",
+     "form": "まで",
+     "reading": "まで",
+     "entry_ref": null
+    },
+    {
+     "lemma": "数える",
+     "form": "数える",
+     "reading": "かぞえる",
+     "entry_ref": "1372900"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0016",
+   "sent_id": "reviewed:tatoeba:20261208:二:TI0016",
+   "focus_kanji": [
+    "二"
+   ],
+   "tatoeba": {
+    "id": "10557655",
+    "username": "small_snow",
+    "added": "2021-12-12 01:00:53"
+   },
+   "eng": "They're both free.",
+   "text": "二つともタダだよ。",
+   "translation": "They're both free.",
+   "ent_seq": "1461140",
+   "surface": "二",
+   "reading": "に",
+   "target_form": "二",
+   "target_reading": "に",
+   "tokens": [
+    {
+     "lemma": "二",
+     "form": "二",
+     "reading": "に",
+     "entry_ref": "1461140"
+    },
+    {
+     "lemma": "タダだよ",
+     "form": "タダだよ",
+     "reading": "タダだよ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0017",
+   "sent_id": "reviewed:tatoeba:20261208:二:TI0017",
+   "focus_kanji": [
+    "二"
+   ],
+   "tatoeba": {
+    "id": "1066293",
+    "username": "bunbuku",
+    "added": "2011-08-26 19:55:25"
+   },
+   "eng": "May I ask a couple of questions?",
+   "text": "二つ質問してもいいですか。",
+   "translation": "May I ask a couple of questions?",
+   "ent_seq": "1461140",
+   "surface": "二",
+   "reading": "に",
+   "target_form": "二",
+   "target_reading": "に",
+   "tokens": [
+    {
+     "lemma": "二",
+     "form": "二",
+     "reading": "に",
+     "entry_ref": "1461140"
+    },
+    {
+     "lemma": "質問",
+     "form": "質問",
+     "reading": "しつもん",
+     "entry_ref": "1320760"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0021",
+   "sent_id": "reviewed:tatoeba:20261208:三:TI0021",
+   "focus_kanji": [
+    "三"
+   ],
+   "tatoeba": {
+    "id": "1066992",
+    "username": "mookeee",
+    "added": "2011-08-27 08:41:38"
+   },
+   "eng": "I started a new blog. I'll do my best to keep it going.",
+   "text": "新しくブログを始めた。三日坊主にならないようがんばるぞ！",
+   "translation": "I started a new blog. I'll do my best to keep it going.",
+   "ent_seq": "1301380",
+   "surface": "三日坊主",
+   "reading": "みっかぼうず",
+   "target_form": "三日坊主",
+   "target_reading": "みっかぼうず",
+   "tokens": [
+    {
+     "lemma": "新しく",
+     "form": "新しく",
+     "reading": "あたらしく",
+     "entry_ref": "1856610"
+    },
+    {
+     "lemma": "ブログを",
+     "form": "ブログを",
+     "reading": "ブログを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "始め",
+     "form": "始め",
+     "reading": "はじめ",
+     "entry_ref": "1342540"
+    },
+    {
+     "lemma": "三日坊主",
+     "form": "三日坊主",
+     "reading": "みっかぼうず",
+     "entry_ref": "1301380"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0022",
+   "sent_id": "reviewed:tatoeba:20261208:三:TI0022",
+   "focus_kanji": [
+    "三"
+   ],
+   "tatoeba": {
+    "id": "10932447",
+    "username": "small_snow",
+    "added": "2022-06-23 06:31:52"
+   },
+   "eng": "Today is 23 November 2016.",
+   "text": "今日は、二千十六年十一月二十三日です。",
+   "translation": "Today is 23 November 2016.",
+   "ent_seq": "2738200",
+   "surface": "二十三日",
+   "reading": "にじゅうさんにち",
+   "target_form": "二十三日",
+   "target_reading": "にじゅうさんにち",
+   "tokens": [
+    {
+     "lemma": "今日",
+     "form": "今日",
+     "reading": "きょう",
+     "entry_ref": "1579110"
+    },
+    {
+     "lemma": "二",
+     "form": "二",
+     "reading": "に",
+     "entry_ref": null
+    },
+    {
+     "lemma": "千",
+     "form": "千",
+     "reading": "せん",
+     "entry_ref": "1388740"
+    },
+    {
+     "lemma": "十六",
+     "form": "十六",
+     "reading": "じゅうろく",
+     "entry_ref": "1335180"
+    },
+    {
+     "lemma": "年",
+     "form": "年",
+     "reading": "ねん",
+     "entry_ref": null
+    },
+    {
+     "lemma": "十一月",
+     "form": "十一月",
+     "reading": "じゅういちがつ",
+     "entry_ref": "1334480"
+    },
+    {
+     "lemma": "二十三日",
+     "form": "二十三日",
+     "reading": "にじゅうさんにち",
+     "entry_ref": "2738200"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0025",
+   "sent_id": "reviewed:tatoeba:20261208:時:TI0025",
+   "focus_kanji": [
+    "時"
+   ],
+   "tatoeba": {
+    "id": "10162912",
+    "username": "bunbuku",
+    "added": "2021-07-11 00:10:02"
+   },
+   "eng": "You can always count on him in any emergency.",
+   "text": "いざという時は、いつでもあいつを頼ればいいからな。",
+   "translation": "You can always count on him in any emergency.",
+   "ent_seq": "1315840",
+   "surface": "時",
+   "reading": "とき",
+   "target_form": "時",
+   "target_reading": "とき",
+   "tokens": [
+    {
+     "lemma": "いざという",
+     "form": "いざという",
+     "reading": "いざという",
+     "entry_ref": null
+    },
+    {
+     "lemma": "時",
+     "form": "時",
+     "reading": "とき",
+     "entry_ref": "1315840"
+    },
+    {
+     "lemma": "頼",
+     "form": "頼",
+     "reading": "たの",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0026",
+   "sent_id": "reviewed:tatoeba:20261208:時:TI0026",
+   "focus_kanji": [
+    "時"
+   ],
+   "tatoeba": {
+    "id": "10175932",
+    "username": "small_snow",
+    "added": "2021-07-17 01:36:27"
+   },
+   "eng": "I'll know someday.",
+   "text": "いつかわかる時がくるさ。",
+   "translation": "I'll know someday.",
+   "ent_seq": "1315840",
+   "surface": "時",
+   "reading": "とき",
+   "target_form": "時",
+   "target_reading": "とき",
+   "tokens": [
+    {
+     "lemma": "いつかわかる",
+     "form": "いつかわかる",
+     "reading": "いつかわかる",
+     "entry_ref": null
+    },
+    {
+     "lemma": "時",
+     "form": "時",
+     "reading": "とき",
+     "entry_ref": "1315840"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0027",
+   "sent_id": "reviewed:tatoeba:20261208:事:TI0027",
+   "focus_kanji": [
+    "事"
+   ],
+   "tatoeba": {
+    "id": "10032550",
+    "username": "small_snow",
+    "added": "2021-05-14 03:14:07"
+   },
+   "eng": "I want to work at my own pace.",
+   "text": "マイペースに仕事したい。",
+   "translation": "I want to work at my own pace.",
+   "ent_seq": "1304970",
+   "surface": "仕事",
+   "reading": "しごと",
+   "target_form": "仕事",
+   "target_reading": "しごと",
+   "tokens": [
+    {
+     "lemma": "マイペースに",
+     "form": "マイペースに",
+     "reading": "マイペースに",
+     "entry_ref": null
+    },
+    {
+     "lemma": "仕事",
+     "form": "仕事",
+     "reading": "しごと",
+     "entry_ref": "1304970"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0028",
+   "sent_id": "reviewed:tatoeba:20261208:事:TI0028",
+   "focus_kanji": [
+    "事"
+   ],
+   "tatoeba": {
+    "id": "10042049",
+    "username": "bunbuku",
+    "added": "2021-05-16 20:35:00"
+   },
+   "eng": "Don't do a half-assed job.",
+   "text": "ダラダラ仕事をするなよ。",
+   "translation": "Don't do a half-assed job.",
+   "ent_seq": "1304970",
+   "surface": "仕事",
+   "reading": "しごと",
+   "target_form": "仕事",
+   "target_reading": "しごと",
+   "tokens": [
+    {
+     "lemma": "ダラダラ",
+     "form": "ダラダラ",
+     "reading": "ダラダラ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "仕事",
+     "form": "仕事",
+     "reading": "しごと",
+     "entry_ref": "1304970"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0032",
+   "sent_id": "reviewed:tatoeba:20261208:見:TI0032",
+   "focus_kanji": [
+    "見"
+   ],
+   "tatoeba": {
+    "id": "10023271",
+    "username": "small_snow",
+    "added": "2021-05-11 09:24:46"
+   },
+   "eng": "Did you see my younger brother?",
+   "text": "弟見なかった？",
+   "translation": "Did you see my younger brother?",
+   "ent_seq": "2256270",
+   "surface": "見",
+   "reading": "み",
+   "target_form": "見",
+   "target_reading": "み",
+   "tokens": [
+    {
+     "lemma": "弟",
+     "form": "弟",
+     "reading": "おとうと",
+     "entry_ref": "1581930"
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0033",
+   "sent_id": "reviewed:tatoeba:20261208:見:TI0033",
+   "focus_kanji": [
+    "見"
+   ],
+   "tatoeba": {
+    "id": "10038129",
+    "username": "small_snow",
+    "added": "2021-05-15 09:30:06"
+   },
+   "eng": "Mary saw Tom and Conchita holding hands.",
+   "text": "メアリーね、トムとコンチータが手をつないでるとこ見ちゃったの。",
+   "translation": "Mary saw Tom and Conchita holding hands.",
+   "ent_seq": "2256270",
+   "surface": "見",
+   "reading": "み",
+   "target_form": "見",
+   "target_reading": "み",
+   "tokens": [
+    {
+     "lemma": "メアリーね",
+     "form": "メアリーね",
+     "reading": "メアリーね",
+     "entry_ref": null
+    },
+    {
+     "lemma": "トムとコンチータが",
+     "form": "トムとコンチータが",
+     "reading": "トムとコンチータが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "手",
+     "form": "手",
+     "reading": "て",
+     "entry_ref": null
+    },
+    {
+     "lemma": "をつないでるとこ",
+     "form": "をつないでるとこ",
+     "reading": "をつないでるとこ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0036",
+   "sent_id": "reviewed:tatoeba:20261208:分:TI0036",
+   "focus_kanji": [
+    "分"
+   ],
+   "tatoeba": {
+    "id": "10040578",
+    "username": "small_snow",
+    "added": "2021-05-16 09:24:45"
+   },
+   "eng": "Tom can't tie his own tie.",
+   "text": "トムったら、自分でネクタイを結べないのよ。",
+   "translation": "Tom can't tie his own tie.",
+   "ent_seq": "1318610",
+   "surface": "自分",
+   "reading": "じぶん",
+   "target_form": "自分",
+   "target_reading": "じぶん",
+   "tokens": [
+    {
+     "lemma": "トムったら",
+     "form": "トムったら",
+     "reading": "トムったら",
+     "entry_ref": null
+    },
+    {
+     "lemma": "自分",
+     "form": "自分",
+     "reading": "じぶん",
+     "entry_ref": "1318610"
+    },
+    {
+     "lemma": "ネクタイを",
+     "form": "ネクタイを",
+     "reading": "ネクタイを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "結",
+     "form": "結",
+     "reading": "むす",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0039",
+   "sent_id": "reviewed:tatoeba:20261208:議:TI0039",
+   "focus_kanji": [
+    "議"
+   ],
+   "tatoeba": {
+    "id": "5039",
+    "username": "mookeee",
+    "added": "\\N"
+   },
+   "eng": "To be surprised, to wonder, is to begin to understand.",
+   "text": "驚くこと、不思議に思うことは理解し始めるということなんだ。",
+   "translation": "To be surprised, to wonder, is to begin to understand.",
+   "ent_seq": "2273760",
+   "surface": "議",
+   "reading": "ぎ",
+   "target_form": "議",
+   "target_reading": "ぎ",
+   "tokens": [
+    {
+     "lemma": "驚く",
+     "form": "驚く",
+     "reading": "おどろく",
+     "entry_ref": "1238680"
+    },
+    {
+     "lemma": "不",
+     "form": "不",
+     "reading": "ふ",
+     "entry_ref": "1922780"
+    },
+    {
+     "lemma": "思",
+     "form": "思",
+     "reading": "シ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "議",
+     "form": "議",
+     "reading": "ぎ",
+     "entry_ref": "2273760"
+    },
+    {
+     "lemma": "思う",
+     "form": "思う",
+     "reading": "おもう",
+     "entry_ref": "1589350"
+    },
+    {
+     "lemma": "ことは",
+     "form": "ことは",
+     "reading": "ことは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "理解",
+     "form": "理解",
+     "reading": "りかい",
+     "entry_ref": "1549910"
+    },
+    {
+     "lemma": "始める",
+     "form": "始める",
+     "reading": "はじめる",
+     "entry_ref": "1307550"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0040",
+   "sent_id": "reviewed:tatoeba:20261208:後:TI0040",
+   "focus_kanji": [
+    "後"
+   ],
+   "tatoeba": {
+    "id": "10183721",
+    "username": "bunbuku",
+    "added": "2021-07-21 08:07:53"
+   },
+   "eng": "This is the last time.",
+   "text": "これで最後だよ。",
+   "translation": "This is the last time.",
+   "ent_seq": "1293810",
+   "surface": "最後",
+   "reading": "さいご",
+   "target_form": "最後",
+   "target_reading": "さいご",
+   "tokens": [
+    {
+     "lemma": "これで",
+     "form": "これで",
+     "reading": "これで",
+     "entry_ref": null
+    },
+    {
+     "lemma": "最後",
+     "form": "最後",
+     "reading": "さいご",
+     "entry_ref": "1293810"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0047",
+   "sent_id": "reviewed:tatoeba:20261208:五:TI0047",
+   "focus_kanji": [
+    "五"
+   ],
+   "tatoeba": {
+    "id": "1562748",
+    "username": "bunbuku",
+    "added": "2012-05-05 01:00:12"
+   },
+   "eng": "When did she leave? Was it at four or five PM?",
+   "text": "彼女はいつ出発したのですか。午後の四時それとも五時ですか。",
+   "translation": "When did she leave? Was it at four or five PM?",
+   "ent_seq": "2845367",
+   "surface": "五時",
+   "reading": "ごじ",
+   "target_form": "五時",
+   "target_reading": "ごじ",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "はいつ",
+     "form": "はいつ",
+     "reading": "はいつ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "出発",
+     "form": "出発",
+     "reading": "しゅっぱつ",
+     "entry_ref": "1340000"
+    },
+    {
+     "lemma": "午後",
+     "form": "午後",
+     "reading": "ごご",
+     "entry_ref": "1268990"
+    },
+    {
+     "lemma": "四時",
+     "form": "四時",
+     "reading": "よじ",
+     "entry_ref": "1307230"
+    },
+    {
+     "lemma": "それとも",
+     "form": "それとも",
+     "reading": "それとも",
+     "entry_ref": null
+    },
+    {
+     "lemma": "五時",
+     "form": "五時",
+     "reading": "ごじ",
+     "entry_ref": "2845367"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0048",
+   "sent_id": "reviewed:tatoeba:20261208:発:TI0048",
+   "focus_kanji": [
+    "発"
+   ],
+   "tatoeba": {
+    "id": "11022968",
+    "username": "small_snow",
+    "added": "2022-07-25 08:41:30"
+   },
+   "eng": "Each and every statement they make reveals their flaws.",
+   "text": "発言するたびにボロが出る。",
+   "translation": "Each and every statement they make reveals their flaws.",
+   "ent_seq": "1477350",
+   "surface": "発言",
+   "reading": "はつげん",
+   "target_form": "発言",
+   "target_reading": "はつげん",
+   "tokens": [
+    {
+     "lemma": "発言",
+     "form": "発言",
+     "reading": "はつげん",
+     "entry_ref": "1477350"
+    },
+    {
+     "lemma": "ボロが",
+     "form": "ボロが",
+     "reading": "ボロが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "出る",
+     "form": "出る",
+     "reading": "でる",
+     "entry_ref": "1338240"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0049",
+   "sent_id": "reviewed:tatoeba:20261208:発:TI0049",
+   "focus_kanji": [
+    "発"
+   ],
+   "tatoeba": {
+    "id": "11897857",
+    "username": "bunbuku",
+    "added": "2023-07-02 01:46:23"
+   },
+   "eng": "Be careful what you say when Tom is around.",
+   "text": "トムが近くにいるときは、発言に気をつけな。",
+   "translation": "Be careful what you say when Tom is around.",
+   "ent_seq": "1477350",
+   "surface": "発言",
+   "reading": "はつげん",
+   "target_form": "発言",
+   "target_reading": "はつげん",
+   "tokens": [
+    {
+     "lemma": "トムが",
+     "form": "トムが",
+     "reading": "トムが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "近く",
+     "form": "近く",
+     "reading": "ちかく",
+     "entry_ref": "1242160"
+    },
+    {
+     "lemma": "発言",
+     "form": "発言",
+     "reading": "はつげん",
+     "entry_ref": "1477350"
+    },
+    {
+     "lemma": "気をつけ",
+     "form": "気をつけ",
+     "reading": "きをつけ",
+     "entry_ref": "1221860"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0057",
+   "sent_id": "reviewed:tatoeba:20261208:党:TI0057",
+   "focus_kanji": [
+    "党"
+   ],
+   "tatoeba": {
+    "id": "1046599",
+    "username": "mookeee",
+    "added": "2011-08-16 11:01:12"
+   },
+   "eng": "I willingly join the Chinese Communist Party.",
+   "text": "喜んで中国共産党に入ります。",
+   "translation": "I willingly join the Chinese Communist Party.",
+   "ent_seq": "1234550",
+   "surface": "共産党",
+   "reading": "きょうさんとう",
+   "target_form": "共産党",
+   "target_reading": "きょうさんとう",
+   "tokens": [
+    {
+     "lemma": "喜んで",
+     "form": "喜んで",
+     "reading": "よろこんで",
+     "entry_ref": "1218770"
+    },
+    {
+     "lemma": "中国",
+     "form": "中国",
+     "reading": "ちゅうごく",
+     "entry_ref": "1424270"
+    },
+    {
+     "lemma": "共産党",
+     "form": "共産党",
+     "reading": "きょうさんとう",
+     "entry_ref": "1234550"
+    },
+    {
+     "lemma": "入り",
+     "form": "入り",
+     "reading": "いり",
+     "entry_ref": "1465410"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0058",
+   "sent_id": "reviewed:tatoeba:20261208:党:TI0058",
+   "focus_kanji": [
+    "党"
+   ],
+   "tatoeba": {
+    "id": "8797912",
+    "username": "bunbuku",
+    "added": "2020-05-28 02:48:28"
+   },
+   "eng": "Are you still a coffee drinker?",
+   "text": "今でもコーヒー党なの？",
+   "translation": "Are you still a coffee drinker?",
+   "ent_seq": "1445980",
+   "surface": "党",
+   "reading": "とう",
+   "target_form": "党",
+   "target_reading": "とう",
+   "tokens": [
+    {
+     "lemma": "今でも",
+     "form": "今でも",
+     "reading": "いまでも",
+     "entry_ref": "1288920"
+    },
+    {
+     "lemma": "コーヒー",
+     "form": "コーヒー",
+     "reading": "コーヒー",
+     "entry_ref": null
+    },
+    {
+     "lemma": "党",
+     "form": "党",
+     "reading": "とう",
+     "entry_ref": "1445980"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0059",
+   "sent_id": "reviewed:tatoeba:20261208:地:TI0059",
+   "focus_kanji": [
+    "地"
+   ],
+   "tatoeba": {
+    "id": "11294707",
+    "username": "small_snow",
+    "added": "2022-12-04 22:17:16"
+   },
+   "eng": "This cloth is smooth.",
+   "text": "この生地、すべすべね。",
+   "translation": "This cloth is smooth.",
+   "ent_seq": "1379330",
+   "surface": "生地",
+   "reading": "きじ",
+   "target_form": "生地",
+   "target_reading": "きじ",
+   "tokens": [
+    {
+     "lemma": "この",
+     "form": "この",
+     "reading": "この",
+     "entry_ref": null
+    },
+    {
+     "lemma": "生地",
+     "form": "生地",
+     "reading": "きじ",
+     "entry_ref": "1379330"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0060",
+   "sent_id": "reviewed:tatoeba:20261208:地:TI0060",
+   "focus_kanji": [
+    "地"
+   ],
+   "tatoeba": {
+    "id": "11584321",
+    "username": "small_snow",
+    "added": "2023-03-08 22:56:15"
+   },
+   "eng": "Knead the dough.",
+   "text": "生地を捏ねます。",
+   "translation": "Knead the dough.",
+   "ent_seq": "1379330",
+   "surface": "生地",
+   "reading": "きじ",
+   "target_form": "生地",
+   "target_reading": "きじ",
+   "tokens": [
+    {
+     "lemma": "生地",
+     "form": "生地",
+     "reading": "きじ",
+     "entry_ref": "1379330"
+    },
+    {
+     "lemma": "捏ね",
+     "form": "捏ね",
+     "reading": "つくね",
+     "entry_ref": "1567400"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0063",
+   "sent_id": "reviewed:tatoeba:20261208:市:TI0063",
+   "focus_kanji": [
+    "市"
+   ],
+   "tatoeba": {
+    "id": "11584344",
+    "username": "small_snow",
+    "added": "2023-03-08 23:21:27"
+   },
+   "eng": "The figs on the market are too expensive.",
+   "text": "市販のイチジクは、高すぎます。",
+   "translation": "The figs on the market are too expensive.",
+   "ent_seq": "1308660",
+   "surface": "市販",
+   "reading": "しはん",
+   "target_form": "市販",
+   "target_reading": "しはん",
+   "tokens": [
+    {
+     "lemma": "市販",
+     "form": "市販",
+     "reading": "しはん",
+     "entry_ref": "1308660"
+    },
+    {
+     "lemma": "イチジクは",
+     "form": "イチジクは",
+     "reading": "イチジクは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "高",
+     "form": "高",
+     "reading": "たか",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0064",
+   "sent_id": "reviewed:tatoeba:20261208:市:TI0064",
+   "focus_kanji": [
+    "市"
+   ],
+   "tatoeba": {
+    "id": "11795515",
+    "username": "small_snow",
+    "added": "2023-05-26 22:22:26"
+   },
+   "eng": "Is it a city or a country?",
+   "text": "それって、都市なの？それとも国？",
+   "translation": "Is it a city or a country?",
+   "ent_seq": "1444990",
+   "surface": "都市",
+   "reading": "とし",
+   "target_form": "都市",
+   "target_reading": "とし",
+   "tokens": [
+    {
+     "lemma": "都市",
+     "form": "都市",
+     "reading": "とし",
+     "entry_ref": "1444990"
+    },
+    {
+     "lemma": "国",
+     "form": "国",
+     "reading": "くに",
+     "entry_ref": "1592250"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0065",
+   "sent_id": "reviewed:tatoeba:20261208:業:TI0065",
+   "focus_kanji": [
+    "業"
+   ],
+   "tatoeba": {
+    "id": "12453491",
+    "username": "small_snow",
+    "added": "2024-05-12 07:27:13"
+   },
+   "eng": "Mary is working overtime, isn't she?",
+   "text": "メアリーって、残業してるんだよね？",
+   "translation": "Mary is working overtime, isn't she?",
+   "ent_seq": "1304560",
+   "surface": "残業",
+   "reading": "ざんぎょう",
+   "target_form": "残業",
+   "target_reading": "ざんぎょう",
+   "tokens": [
+    {
+     "lemma": "メアリーって",
+     "form": "メアリーって",
+     "reading": "メアリーって",
+     "entry_ref": null
+    },
+    {
+     "lemma": "残業",
+     "form": "残業",
+     "reading": "ざんぎょう",
+     "entry_ref": "1304560"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0066",
+   "sent_id": "reviewed:tatoeba:20261208:業:TI0066",
+   "focus_kanji": [
+    "業"
+   ],
+   "tatoeba": {
+    "id": "8867949",
+    "username": "bunbuku",
+    "added": "2020-06-23 19:22:50"
+   },
+   "eng": "I don't want to work overtime.",
+   "text": "残業はしたくないよ。",
+   "translation": "I don't want to work overtime.",
+   "ent_seq": "1304560",
+   "surface": "残業",
+   "reading": "ざんぎょう",
+   "target_form": "残業",
+   "target_reading": "ざんぎょう",
+   "tokens": [
+    {
+     "lemma": "残業",
+     "form": "残業",
+     "reading": "ざんぎょう",
+     "entry_ref": "1304560"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0067",
+   "sent_id": "reviewed:tatoeba:20261208:方:TI0067",
+   "focus_kanji": [
+    "方"
+   ],
+   "tatoeba": {
+    "id": "10016631",
+    "username": "small_snow",
+    "added": "2021-05-08 23:07:28"
+   },
+   "eng": "You should fix your tie.",
+   "text": "ネクタイ、直した方がいいよ。",
+   "translation": "You should fix your tie.",
+   "ent_seq": "1516930",
+   "surface": "方",
+   "reading": "ほう",
+   "target_form": "方",
+   "target_reading": "ほう",
+   "tokens": [
+    {
+     "lemma": "ネクタイ",
+     "form": "ネクタイ",
+     "reading": "ネクタイ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "直し",
+     "form": "直し",
+     "reading": "なおし",
+     "entry_ref": "1430650"
+    },
+    {
+     "lemma": "方",
+     "form": "方",
+     "reading": "ほう",
+     "entry_ref": "1516930"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0068",
+   "sent_id": "reviewed:tatoeba:20261208:方:TI0068",
+   "focus_kanji": [
+    "方"
+   ],
+   "tatoeba": {
+    "id": "10025925",
+    "username": "small_snow",
+    "added": "2021-05-12 06:36:36"
+   },
+   "eng": "Stockings should be of the proper size.",
+   "text": "ストッキングは、ジャストサイズの方がいいよ。",
+   "translation": "Stockings should be of the proper size.",
+   "ent_seq": "1516930",
+   "surface": "方",
+   "reading": "ほう",
+   "target_form": "方",
+   "target_reading": "ほう",
+   "tokens": [
+    {
+     "lemma": "ストッキングは",
+     "form": "ストッキングは",
+     "reading": "ストッキングは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "ジャストサイズの",
+     "form": "ジャストサイズの",
+     "reading": "ジャストサイズの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "方",
+     "form": "方",
+     "reading": "ほう",
+     "entry_ref": "1516930"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0072",
+   "sent_id": "reviewed:tatoeba:20261208:回:TI0072",
+   "focus_kanji": [
+    "回"
+   ],
+   "tatoeba": {
+    "id": "10325687",
+    "username": "small_snow",
+    "added": "2021-09-27 22:44:14"
+   },
+   "eng": "Withdraw your remarks!",
+   "text": "発言を撤回しろ！",
+   "translation": "Withdraw your remarks!",
+   "ent_seq": "1437710",
+   "surface": "撤回",
+   "reading": "てっかい",
+   "target_form": "撤回",
+   "target_reading": "てっかい",
+   "tokens": [
+    {
+     "lemma": "発言",
+     "form": "発言",
+     "reading": "はつげん",
+     "entry_ref": "1477350"
+    },
+    {
+     "lemma": "撤回",
+     "form": "撤回",
+     "reading": "てっかい",
+     "entry_ref": "1437710"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0075",
+   "sent_id": "reviewed:tatoeba:20261208:場:TI0075",
+   "focus_kanji": [
+    "場"
+   ],
+   "tatoeba": {
+    "id": "10691922",
+    "username": "small_snow",
+    "added": "2022-02-26 00:00:27"
+   },
+   "eng": "Is there a parking lot?",
+   "text": "駐車場はある？",
+   "translation": "Is there a parking lot?",
+   "ent_seq": "1426920",
+   "surface": "駐車場",
+   "reading": "ちゅうしゃじょう",
+   "target_form": "駐車場",
+   "target_reading": "ちゅうしゃじょう",
+   "tokens": [
+    {
+     "lemma": "駐車場",
+     "form": "駐車場",
+     "reading": "ちゅうしゃじょう",
+     "entry_ref": "1426920"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0076",
+   "sent_id": "reviewed:tatoeba:20261208:場:TI0076",
+   "focus_kanji": [
+    "場"
+   ],
+   "tatoeba": {
+    "id": "10691925",
+    "username": "small_snow",
+    "added": "2022-02-26 00:01:01"
+   },
+   "eng": "Is there a car park?",
+   "text": "駐車場はありますか？",
+   "translation": "Is there a car park?",
+   "ent_seq": "1426920",
+   "surface": "駐車場",
+   "reading": "ちゅうしゃじょう",
+   "target_form": "駐車場",
+   "target_reading": "ちゅうしゃじょう",
+   "tokens": [
+    {
+     "lemma": "駐車場",
+     "form": "駐車場",
+     "reading": "ちゅうしゃじょう",
+     "entry_ref": "1426920"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0077",
+   "sent_id": "reviewed:tatoeba:20261208:金:TI0077",
+   "focus_kanji": [
+    "金"
+   ],
+   "tatoeba": {
+    "id": "10136200",
+    "username": "small_snow",
+    "added": "2021-06-29 01:59:23"
+   },
+   "eng": "Money does not grow on trees.",
+   "text": "金のなる木なんてないよ。",
+   "translation": "Money does not grow on trees.",
+   "ent_seq": "1242590",
+   "surface": "金",
+   "reading": "かね",
+   "target_form": "金",
+   "target_reading": "かね",
+   "tokens": [
+    {
+     "lemma": "金",
+     "form": "金",
+     "reading": "かね",
+     "entry_ref": "1242590"
+    },
+    {
+     "lemma": "のなる",
+     "form": "のなる",
+     "reading": "のなる",
+     "entry_ref": null
+    },
+    {
+     "lemma": "木",
+     "form": "木",
+     "reading": "き",
+     "entry_ref": "1534520"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0078",
+   "sent_id": "reviewed:tatoeba:20261208:金:TI0078",
+   "focus_kanji": [
+    "金"
+   ],
+   "tatoeba": {
+    "id": "10162767",
+    "username": "small_snow",
+    "added": "2021-07-10 21:08:43"
+   },
+   "eng": "Mom often said time is money.",
+   "text": "「時は金なり」って母がよく言ってました。",
+   "translation": "Mom often said time is money.",
+   "ent_seq": "1242590",
+   "surface": "金",
+   "reading": "かね",
+   "target_form": "金",
+   "target_reading": "かね",
+   "tokens": [
+    {
+     "lemma": "時",
+     "form": "時",
+     "reading": "とき",
+     "entry_ref": "1315840"
+    },
+    {
+     "lemma": "金",
+     "form": "金",
+     "reading": "かね",
+     "entry_ref": "1242590"
+    },
+    {
+     "lemma": "母",
+     "form": "母",
+     "reading": "はは",
+     "entry_ref": "1514990"
+    },
+    {
+     "lemma": "がよく",
+     "form": "がよく",
+     "reading": "がよく",
+     "entry_ref": null
+    },
+    {
+     "lemma": "言",
+     "form": "言",
+     "reading": "い",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0079",
+   "sent_id": "reviewed:tatoeba:20261208:員:TI0079",
+   "focus_kanji": [
+    "員"
+   ],
+   "tatoeba": {
+    "id": "873930",
+    "username": "thyc244",
+    "added": "\\N"
+   },
+   "eng": "Every bus is full.",
+   "text": "どのバスも満員だ。",
+   "translation": "Every bus is full.",
+   "ent_seq": "1526720",
+   "surface": "満員",
+   "reading": "まんいん",
+   "target_form": "満員",
+   "target_reading": "まんいん",
+   "tokens": [
+    {
+     "lemma": "バスも",
+     "form": "バスも",
+     "reading": "バスも",
+     "entry_ref": null
+    },
+    {
+     "lemma": "満員",
+     "form": "満員",
+     "reading": "まんいん",
+     "entry_ref": "1526720"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0080",
+   "sent_id": "reviewed:tatoeba:20261208:員:TI0080",
+   "focus_kanji": [
+    "員"
+   ],
+   "tatoeba": {
+    "id": "917778",
+    "username": "Scott",
+    "added": "2011-05-31 23:14:48"
+   },
+   "eng": "The small thug beat up the convenience store employee.",
+   "text": "チンピラがコンビニの店員をぶちのめした。",
+   "translation": "The small thug beat up the convenience store employee.",
+   "ent_seq": "1440670",
+   "surface": "店員",
+   "reading": "てんいん",
+   "target_form": "店員",
+   "target_reading": "てんいん",
+   "tokens": [
+    {
+     "lemma": "チンピラがコンビニの",
+     "form": "チンピラがコンビニの",
+     "reading": "チンピラがコンビニの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "店員",
+     "form": "店員",
+     "reading": "てんいん",
+     "entry_ref": "1440670"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0086",
+   "sent_id": "reviewed:tatoeba:20261208:力:TI0086",
+   "focus_kanji": [
+    "力"
+   ],
+   "tatoeba": {
+    "id": "10906727",
+    "username": "small_snow",
+    "added": "2022-06-13 01:20:09"
+   },
+   "eng": "I'll help you, too.",
+   "text": "俺も協力してやるから。",
+   "translation": "I'll help you, too.",
+   "ent_seq": "1591720",
+   "surface": "協力",
+   "reading": "きょうりょく",
+   "target_form": "協力",
+   "target_reading": "きょうりょく",
+   "tokens": [
+    {
+     "lemma": "俺",
+     "form": "俺",
+     "reading": "おれ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "協力",
+     "form": "協力",
+     "reading": "きょうりょく",
+     "entry_ref": "1591720"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0087",
+   "sent_id": "reviewed:tatoeba:20261208:力:TI0087",
+   "focus_kanji": [
+    "力"
+   ],
+   "tatoeba": {
+    "id": "11127294",
+    "username": "small_snow",
+    "added": "2022-09-19 08:48:29"
+   },
+   "eng": "I'm tired and I've lost my power to concentrate.",
+   "text": "もう疲れて、集中力がなくなりました。",
+   "translation": "I'm tired and I've lost my power to concentrate.",
+   "ent_seq": "1554820",
+   "surface": "力",
+   "reading": "ちから",
+   "target_form": "力",
+   "target_reading": "ちから",
+   "tokens": [
+    {
+     "lemma": "もう",
+     "form": "もう",
+     "reading": "もう",
+     "entry_ref": null
+    },
+    {
+     "lemma": "疲れ",
+     "form": "疲れ",
+     "reading": "つかれ",
+     "entry_ref": "1483730"
+    },
+    {
+     "lemma": "集中",
+     "form": "集中",
+     "reading": "しゅうちゅう",
+     "entry_ref": "1333750"
+    },
+    {
+     "lemma": "力",
+     "form": "力",
+     "reading": "ちから",
+     "entry_ref": "1554820"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0088",
+   "sent_id": "reviewed:tatoeba:20261208:問:TI0088",
+   "focus_kanji": [
+    "問"
+   ],
+   "tatoeba": {
+    "id": "10159842",
+    "username": "small_snow",
+    "added": "2021-07-09 00:22:01"
+   },
+   "eng": "Stop asking stupid questions.",
+   "text": "バカな質問をするのはやめなさい。",
+   "translation": "Stop asking stupid questions.",
+   "ent_seq": "1320760",
+   "surface": "質問",
+   "reading": "しつもん",
+   "target_form": "質問",
+   "target_reading": "しつもん",
+   "tokens": [
+    {
+     "lemma": "バカな",
+     "form": "バカな",
+     "reading": "バカな",
+     "entry_ref": null
+    },
+    {
+     "lemma": "質問",
+     "form": "質問",
+     "reading": "しつもん",
+     "entry_ref": "1320760"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0090",
+   "sent_id": "reviewed:tatoeba:20261208:高:TI0090",
+   "focus_kanji": [
+    "高"
+   ],
+   "tatoeba": {
+    "id": "10183663",
+    "username": "small_snow",
+    "added": "2021-07-21 06:39:28"
+   },
+   "eng": "Tom's concert was very good.",
+   "text": "トムのコンサートは最高だったよ。",
+   "translation": "Tom's concert was very good.",
+   "ent_seq": "1633260",
+   "surface": "高",
+   "reading": "たか",
+   "target_form": "高",
+   "target_reading": "たか",
+   "tokens": [
+    {
+     "lemma": "トムのコンサートは",
+     "form": "トムのコンサートは",
+     "reading": "トムのコンサートは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "最",
+     "form": "最",
+     "reading": "さい",
+     "entry_ref": "1956280"
+    },
+    {
+     "lemma": "高",
+     "form": "高",
+     "reading": "たか",
+     "entry_ref": "1633260"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0091",
+   "sent_id": "reviewed:tatoeba:20261208:高:TI0091",
+   "focus_kanji": [
+    "高"
+   ],
+   "tatoeba": {
+    "id": "1019460",
+    "username": "nxvjjang",
+    "added": "2011-08-03 07:47:08"
+   },
+   "eng": "This is not expensive.",
+   "text": "これは高くないです。",
+   "translation": "This is not expensive.",
+   "ent_seq": "1633260",
+   "surface": "高",
+   "reading": "たか",
+   "target_form": "高",
+   "target_reading": "たか",
+   "tokens": [
+    {
+     "lemma": "これは",
+     "form": "これは",
+     "reading": "これは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "高",
+     "form": "高",
+     "reading": "たか",
+     "entry_ref": "1633260"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0094",
+   "sent_id": "reviewed:tatoeba:20261208:明:TI0094",
+   "focus_kanji": [
+    "明"
+   ],
+   "tatoeba": {
+    "id": "10056949",
+    "username": "small_snow",
+    "added": "2021-05-23 01:06:08"
+   },
+   "eng": "His explanation was not satisfactory.",
+   "text": "彼の説明は、納得のいくものではなかった。",
+   "translation": "His explanation was not satisfactory.",
+   "ent_seq": "1386460",
+   "surface": "説明",
+   "reading": "せつめい",
+   "target_form": "説明",
+   "target_reading": "せつめい",
+   "tokens": [
+    {
+     "lemma": "彼の",
+     "form": "彼の",
+     "reading": "かの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "説明",
+     "form": "説明",
+     "reading": "せつめい",
+     "entry_ref": "1386460"
+    },
+    {
+     "lemma": "納得",
+     "form": "納得",
+     "reading": "なっとく",
+     "entry_ref": "1470080"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0095",
+   "sent_id": "reviewed:tatoeba:20261208:明:TI0095",
+   "focus_kanji": [
+    "明"
+   ],
+   "tatoeba": {
+    "id": "10060485",
+    "username": "small_snow",
+    "added": "2021-05-24 14:08:29"
+   },
+   "eng": "Thank you so much for your always easily understandable explanations.",
+   "text": "いつも分かりやすい説明をありがとうございます。",
+   "translation": "Thank you so much for your always easily understandable explanations.",
+   "ent_seq": "1386460",
+   "surface": "説明",
+   "reading": "せつめい",
+   "target_form": "説明",
+   "target_reading": "せつめい",
+   "tokens": [
+    {
+     "lemma": "いつも",
+     "form": "いつも",
+     "reading": "いつも",
+     "entry_ref": null
+    },
+    {
+     "lemma": "分かりやすい",
+     "form": "分かりやすい",
+     "reading": "わかりやすい",
+     "entry_ref": "1606550"
+    },
+    {
+     "lemma": "説明",
+     "form": "説明",
+     "reading": "せつめい",
+     "entry_ref": "1386460"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0096",
+   "sent_id": "reviewed:tatoeba:20261208:実:TI0096",
+   "focus_kanji": [
+    "実"
+   ],
+   "tatoeba": {
+    "id": "10593267",
+    "username": "small_snow",
+    "added": "2021-12-30 08:30:07"
+   },
+   "eng": "Is this a real number?",
+   "text": "これって、実数なの？",
+   "translation": "Is this a real number?",
+   "ent_seq": "1321230",
+   "surface": "実数",
+   "reading": "じっすう",
+   "target_form": "実数",
+   "target_reading": "じっすう",
+   "tokens": [
+    {
+     "lemma": "実数",
+     "form": "実数",
+     "reading": "じっすう",
+     "entry_ref": "1321230"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0097",
+   "sent_id": "reviewed:tatoeba:20261208:実:TI0097",
+   "focus_kanji": [
+    "実"
+   ],
+   "tatoeba": {
+    "id": "10593268",
+    "username": "small_snow",
+    "added": "2021-12-30 08:30:14"
+   },
+   "eng": "Is this a real number?",
+   "text": "これは実数ですか？",
+   "translation": "Is this a real number?",
+   "ent_seq": "1321230",
+   "surface": "実数",
+   "reading": "じっすう",
+   "target_form": "実数",
+   "target_reading": "じっすう",
+   "tokens": [
+    {
+     "lemma": "これは",
+     "form": "これは",
+     "reading": "これは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "実数",
+     "form": "実数",
+     "reading": "じっすう",
+     "entry_ref": "1321230"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0102",
+   "sent_id": "reviewed:tatoeba:20261208:決:TI0102",
+   "focus_kanji": [
+    "決"
+   ],
+   "tatoeba": {
+    "id": "10979961",
+    "username": "small_snow",
+    "added": "2022-07-11 04:04:22"
+   },
+   "eng": "It was then resolved.",
+   "text": "そして、解決しました。",
+   "translation": "It was then resolved.",
+   "ent_seq": "1198960",
+   "surface": "解決",
+   "reading": "かいけつ",
+   "target_form": "解決",
+   "target_reading": "かいけつ",
+   "tokens": [
+    {
+     "lemma": "解決",
+     "form": "解決",
+     "reading": "かいけつ",
+     "entry_ref": "1198960"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0103",
+   "sent_id": "reviewed:tatoeba:20261208:子:TI0103",
+   "focus_kanji": [
+    "子"
+   ],
+   "tatoeba": {
+    "id": "10038137",
+    "username": "small_snow",
+    "added": "2021-05-15 09:34:54"
+   },
+   "eng": "I saw Tom holding hands with a girl.",
+   "text": "トムが女の子と手をつないでるの見ちゃった。",
+   "translation": "I saw Tom holding hands with a girl.",
+   "ent_seq": "1307770",
+   "surface": "子",
+   "reading": "こ",
+   "target_form": "子",
+   "target_reading": "こ",
+   "tokens": [
+    {
+     "lemma": "トムが",
+     "form": "トムが",
+     "reading": "トムが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "女",
+     "form": "女",
+     "reading": "おんな",
+     "entry_ref": "1344930"
+    },
+    {
+     "lemma": "子",
+     "form": "子",
+     "reading": "こ",
+     "entry_ref": "1307770"
+    },
+    {
+     "lemma": "手",
+     "form": "手",
+     "reading": "て",
+     "entry_ref": null
+    },
+    {
+     "lemma": "をつないでるの",
+     "form": "をつないでるの",
+     "reading": "をつないでるの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0104",
+   "sent_id": "reviewed:tatoeba:20261208:子:TI0104",
+   "focus_kanji": [
+    "子"
+   ],
+   "tatoeba": {
+    "id": "10040430",
+    "username": "Sim5634",
+    "added": "2021-05-16 08:06:23"
+   },
+   "eng": "There's someone I'm concerned about.",
+   "text": "気になってる子がいるんだ。",
+   "translation": "There's someone I'm concerned about.",
+   "ent_seq": "1307770",
+   "surface": "子",
+   "reading": "こ",
+   "target_form": "子",
+   "target_reading": "こ",
+   "tokens": [
+    {
+     "lemma": "気",
+     "form": "気",
+     "reading": "き",
+     "entry_ref": "1221520"
+    },
+    {
+     "lemma": "になってる",
+     "form": "になってる",
+     "reading": "になってる",
+     "entry_ref": null
+    },
+    {
+     "lemma": "子",
+     "form": "子",
+     "reading": "こ",
+     "entry_ref": "1307770"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0105",
+   "sent_id": "reviewed:tatoeba:20261208:動:TI0105",
+   "focus_kanji": [
+    "動"
+   ],
+   "tatoeba": {
+    "id": "10194173",
+    "username": "bunbuku",
+    "added": "2021-07-26 17:35:18"
+   },
+   "eng": "I would act differently in your place.",
+   "text": "俺だったら、違う行動を取るけどな。",
+   "translation": "I would act differently in your place.",
+   "ent_seq": "1282100",
+   "surface": "行動",
+   "reading": "こうどう",
+   "target_form": "行動",
+   "target_reading": "こうどう",
+   "tokens": [
+    {
+     "lemma": "俺",
+     "form": "俺",
+     "reading": "おれ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "違う",
+     "form": "違う",
+     "reading": "ちがう",
+     "entry_ref": "1158880"
+    },
+    {
+     "lemma": "行動",
+     "form": "行動",
+     "reading": "こうどう",
+     "entry_ref": "1282100"
+    },
+    {
+     "lemma": "取る",
+     "form": "取る",
+     "reading": "とる",
+     "entry_ref": "1326980"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0107",
+   "sent_id": "reviewed:tatoeba:20261208:全:TI0107",
+   "focus_kanji": [
+    "全"
+   ],
+   "tatoeba": {
+    "id": "10197580",
+    "username": "bunbuku",
+    "added": "2021-07-28 18:04:39"
+   },
+   "eng": "I bet everything will turn out well.",
+   "text": "全てうまくいくはずだよ。",
+   "translation": "I bet everything will turn out well.",
+   "ent_seq": "1394770",
+   "surface": "全",
+   "reading": "ぜん",
+   "target_form": "全",
+   "target_reading": "ぜん",
+   "tokens": [
+    {
+     "lemma": "全",
+     "form": "全",
+     "reading": "ぜん",
+     "entry_ref": "1394770"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0108",
+   "sent_id": "reviewed:tatoeba:20261208:全:TI0108",
+   "focus_kanji": [
+    "全"
+   ],
+   "tatoeba": {
+    "id": "10247025",
+    "username": "h_aibe",
+    "added": "2021-08-17 06:32:26"
+   },
+   "eng": "Tom did everything Mary asked him to do.",
+   "text": "トムは、メアリーが頼んだことを全てこなした。",
+   "translation": "Tom did everything Mary asked him to do.",
+   "ent_seq": "1394770",
+   "surface": "全",
+   "reading": "ぜん",
+   "target_form": "全",
+   "target_reading": "ぜん",
+   "tokens": [
+    {
+     "lemma": "トムは",
+     "form": "トムは",
+     "reading": "トムは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "メアリーが",
+     "form": "メアリーが",
+     "reading": "メアリーが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "頼",
+     "form": "頼",
+     "reading": "たの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "んだことを",
+     "form": "んだことを",
+     "reading": "んだことを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "全",
+     "form": "全",
+     "reading": "ぜん",
+     "entry_ref": "1394770"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0112",
+   "sent_id": "reviewed:tatoeba:20261208:戦:TI0112",
+   "focus_kanji": [
+    "戦"
+   ],
+   "tatoeba": {
+    "id": "2976139",
+    "username": "Fukuko",
+    "added": "2014-01-11 06:08:56"
+   },
+   "eng": "I want to try again.",
+   "text": "もう一回挑戦してみたいです。",
+   "translation": "I want to try again.",
+   "ent_seq": "1428240",
+   "surface": "挑戦",
+   "reading": "ちょうせん",
+   "target_form": "挑戦",
+   "target_reading": "ちょうせん",
+   "tokens": [
+    {
+     "lemma": "もう",
+     "form": "もう",
+     "reading": "もう",
+     "entry_ref": null
+    },
+    {
+     "lemma": "一回",
+     "form": "一回",
+     "reading": "いっかい",
+     "entry_ref": "1161310"
+    },
+    {
+     "lemma": "挑戦",
+     "form": "挑戦",
+     "reading": "ちょうせん",
+     "entry_ref": "1428240"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0116",
+   "sent_id": "reviewed:tatoeba:20261208:通:TI0116",
+   "focus_kanji": [
+    "通"
+   ],
+   "tatoeba": {
+    "id": "10099858",
+    "username": "small_snow",
+    "added": "2021-06-11 23:47:17"
+   },
+   "eng": "An inbound train will be passing shortly. Please be careful.",
+   "text": "まもなく、上り電車が通過します。ご注意ください。",
+   "translation": "An inbound train will be passing shortly. Please be careful.",
+   "ent_seq": "1433070",
+   "surface": "通過",
+   "reading": "つうか",
+   "target_form": "通過",
+   "target_reading": "つうか",
+   "tokens": [
+    {
+     "lemma": "上り",
+     "form": "上り",
+     "reading": "のぼり",
+     "entry_ref": "1352510"
+    },
+    {
+     "lemma": "電車",
+     "form": "電車",
+     "reading": "でんしゃ",
+     "entry_ref": "1443530"
+    },
+    {
+     "lemma": "通過",
+     "form": "通過",
+     "reading": "つうか",
+     "entry_ref": "1433070"
+    },
+    {
+     "lemma": "注意",
+     "form": "注意",
+     "reading": "ちゅうい",
+     "entry_ref": "1426530"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0119",
+   "sent_id": "reviewed:tatoeba:20261208:理:TI0119",
+   "focus_kanji": [
+    "理"
+   ],
+   "tatoeba": {
+    "id": "142682",
+    "username": "Kaede",
+    "added": "\\N"
+   },
+   "eng": "I don't menstruate.",
+   "text": "生理がありません。",
+   "translation": "I don't menstruate.",
+   "ent_seq": "1379580",
+   "surface": "生理",
+   "reading": "せいり",
+   "target_form": "生理",
+   "target_reading": "せいり",
+   "tokens": [
+    {
+     "lemma": "生理",
+     "form": "生理",
+     "reading": "せいり",
+     "entry_ref": "1379580"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0120",
+   "sent_id": "reviewed:tatoeba:20261208:理:TI0120",
+   "focus_kanji": [
+    "理"
+   ],
+   "tatoeba": {
+    "id": "2734205",
+    "username": "tommy_san",
+    "added": "2013-09-11 15:42:04"
+   },
+   "eng": "I can't follow Tom's logic.",
+   "text": "トムの論理にはついていけない。",
+   "translation": "I can't follow Tom's logic.",
+   "ent_seq": "1561850",
+   "surface": "論理",
+   "reading": "ろんり",
+   "target_form": "論理",
+   "target_reading": "ろんり",
+   "tokens": [
+    {
+     "lemma": "トムの",
+     "form": "トムの",
+     "reading": "トムの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "論理",
+     "form": "論理",
+     "reading": "ろんり",
+     "entry_ref": "1561850"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0121",
+   "sent_id": "reviewed:tatoeba:20261208:調:TI0121",
+   "focus_kanji": [
+    "調"
+   ],
+   "tatoeba": {
+    "id": "10314181",
+    "username": "bunbuku",
+    "added": "2021-09-22 19:23:43"
+   },
+   "eng": "We're doing fine so far.",
+   "text": "今のところ順調ですよ。",
+   "translation": "We're doing fine so far.",
+   "ent_seq": "1342380",
+   "surface": "順調",
+   "reading": "じゅんちょう",
+   "target_form": "順調",
+   "target_reading": "じゅんちょう",
+   "tokens": [
+    {
+     "lemma": "今のところ",
+     "form": "今のところ",
+     "reading": "いまのところ",
+     "entry_ref": "1288960"
+    },
+    {
+     "lemma": "順調",
+     "form": "順調",
+     "reading": "じゅんちょう",
+     "entry_ref": "1342380"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0122",
+   "sent_id": "reviewed:tatoeba:20261208:調:TI0122",
+   "focus_kanji": [
+    "調"
+   ],
+   "tatoeba": {
+    "id": "10614520",
+    "username": "small_snow",
+    "added": "2022-01-09 05:12:29"
+   },
+   "eng": "I thought everything went well.",
+   "text": "全て順調だと思ったのに。",
+   "translation": "I thought everything went well.",
+   "ent_seq": "1342380",
+   "surface": "順調",
+   "reading": "じゅんちょう",
+   "target_form": "順調",
+   "target_reading": "じゅんちょう",
+   "tokens": [
+    {
+     "lemma": "全て",
+     "form": "全て",
+     "reading": "すべて",
+     "entry_ref": "1595730"
+    },
+    {
+     "lemma": "順調",
+     "form": "順調",
+     "reading": "じゅんちょう",
+     "entry_ref": "1342380"
+    },
+    {
+     "lemma": "だと",
+     "form": "だと",
+     "reading": "だと",
+     "entry_ref": null
+    },
+    {
+     "lemma": "思",
+     "form": "思",
+     "reading": "おも",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0123",
+   "sent_id": "reviewed:tatoeba:20261208:体:TI0123",
+   "focus_kanji": [
+    "体"
+   ],
+   "tatoeba": {
+    "id": "10212648",
+    "username": "small_snow",
+    "added": "2021-08-04 03:09:47"
+   },
+   "eng": "\"A snail is fucking big\", said the ladybird.",
+   "text": "「カタツムリめ、でかい図体しやがって」と、テントウムシが言いました。",
+   "translation": "\"A snail is fucking big\", said the ladybird.",
+   "ent_seq": "1634640",
+   "surface": "図体",
+   "reading": "ずうたい",
+   "target_form": "図体",
+   "target_reading": "ずうたい",
+   "tokens": [
+    {
+     "lemma": "カタツムリめ",
+     "form": "カタツムリめ",
+     "reading": "カタツムリめ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "図体",
+     "form": "図体",
+     "reading": "ずうたい",
+     "entry_ref": "1634640"
+    },
+    {
+     "lemma": "テントウムシが",
+     "form": "テントウムシが",
+     "reading": "テントウムシが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "言",
+     "form": "言",
+     "reading": "い",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0124",
+   "sent_id": "reviewed:tatoeba:20261208:体:TI0124",
+   "focus_kanji": [
+    "体"
+   ],
+   "tatoeba": {
+    "id": "10361157",
+    "username": "bunbuku",
+    "added": "2021-10-13 23:25:33"
+   },
+   "eng": "Tom, who had been working all day, wanted to have a rest.",
+   "text": "一日中働いていたトムは、体を休めたかった。",
+   "translation": "Tom, who had been working all day, wanted to have a rest.",
+   "ent_seq": "1409140",
+   "surface": "体",
+   "reading": "からだ",
+   "target_form": "体",
+   "target_reading": "からだ",
+   "tokens": [
+    {
+     "lemma": "一日中",
+     "form": "一日中",
+     "reading": "いちにちじゅう",
+     "entry_ref": "1165500"
+    },
+    {
+     "lemma": "働",
+     "form": "働",
+     "reading": "はたら",
+     "entry_ref": null
+    },
+    {
+     "lemma": "トムは",
+     "form": "トムは",
+     "reading": "トムは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "体",
+     "form": "体",
+     "reading": "からだ",
+     "entry_ref": "1409140"
+    },
+    {
+     "lemma": "休め",
+     "form": "休め",
+     "reading": "やすめ",
+     "entry_ref": "1221830"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0125",
+   "sent_id": "reviewed:tatoeba:20261208:当:TI0125",
+   "focus_kanji": [
+    "当"
+   ],
+   "tatoeba": {
+    "id": "10120111",
+    "username": "bunbuku",
+    "added": "2021-06-21 08:01:46"
+   },
+   "eng": "Do you really like this dress?",
+   "text": "このドレス、本当に気に入ったの？",
+   "translation": "Do you really like this dress?",
+   "ent_seq": "1523060",
+   "surface": "本当",
+   "reading": "ほんとう",
+   "target_form": "本当",
+   "target_reading": "ほんとう",
+   "tokens": [
+    {
+     "lemma": "ドレス",
+     "form": "ドレス",
+     "reading": "ドレス",
+     "entry_ref": null
+    },
+    {
+     "lemma": "本当",
+     "form": "本当",
+     "reading": "ほんとう",
+     "entry_ref": "1523060"
+    },
+    {
+     "lemma": "気",
+     "form": "気",
+     "reading": "き",
+     "entry_ref": "1221520"
+    },
+    {
+     "lemma": "入",
+     "form": "入",
+     "reading": "いり",
+     "entry_ref": "1465410"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0126",
+   "sent_id": "reviewed:tatoeba:20261208:当:TI0126",
+   "focus_kanji": [
+    "当"
+   ],
+   "tatoeba": {
+    "id": "10125391",
+    "username": "small_snow",
+    "added": "2021-06-23 22:58:51"
+   },
+   "eng": "Are you sure, Tom?",
+   "text": "本当に、トム？",
+   "translation": "Are you sure, Tom?",
+   "ent_seq": "1523060",
+   "surface": "本当",
+   "reading": "ほんとう",
+   "target_form": "本当",
+   "target_reading": "ほんとう",
+   "tokens": [
+    {
+     "lemma": "本当",
+     "form": "本当",
+     "reading": "ほんとう",
+     "entry_ref": "1523060"
+    },
+    {
+     "lemma": "トム",
+     "form": "トム",
+     "reading": "トム",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0127",
+   "sent_id": "reviewed:tatoeba:20261208:八:TI0127",
+   "focus_kanji": [
+    "八"
+   ],
+   "tatoeba": {
+    "id": "12622768",
+    "username": "FEN1X64",
+    "added": "2024-08-02 18:14:12"
+   },
+   "eng": "The event starts at 8am.",
+   "text": "イベントは午前八時に始まるよ。",
+   "translation": "The event starts at 8am.",
+   "ent_seq": "2845368",
+   "surface": "八時",
+   "reading": "はちじ",
+   "target_form": "八時",
+   "target_reading": "はちじ",
+   "tokens": [
+    {
+     "lemma": "イベントは",
+     "form": "イベントは",
+     "reading": "イベントは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "午前",
+     "form": "午前",
+     "reading": "ごぜん",
+     "entry_ref": "1269060"
+    },
+    {
+     "lemma": "八時",
+     "form": "八時",
+     "reading": "はちじ",
+     "entry_ref": "2845368"
+    },
+    {
+     "lemma": "始まる",
+     "form": "始まる",
+     "reading": "はじまる",
+     "entry_ref": "1307500"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0128",
+   "sent_id": "reviewed:tatoeba:20261208:八:TI0128",
+   "focus_kanji": [
+    "八"
+   ],
+   "tatoeba": {
+    "id": "12735947",
+    "username": "small_snow",
+    "added": "2024-09-23 16:15:05"
+   },
+   "eng": "This article is full of lies.",
+   "text": "この記事は嘘八百だ。",
+   "translation": "This article is full of lies.",
+   "ent_seq": "1172470",
+   "surface": "嘘八百",
+   "reading": "うそはっぴゃく",
+   "target_form": "嘘八百",
+   "target_reading": "うそはっぴゃく",
+   "tokens": [
+    {
+     "lemma": "この",
+     "form": "この",
+     "reading": "この",
+     "entry_ref": null
+    },
+    {
+     "lemma": "記事",
+     "form": "記事",
+     "reading": "きじ",
+     "entry_ref": "1223240"
+    },
+    {
+     "lemma": "嘘八百",
+     "form": "嘘八百",
+     "reading": "うそはっぴゃく",
+     "entry_ref": "1172470"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0129",
+   "sent_id": "reviewed:tatoeba:20261208:約:TI0129",
+   "focus_kanji": [
+    "約"
+   ],
+   "tatoeba": {
+    "id": "10953744",
+    "username": "small_snow",
+    "added": "2022-07-01 05:51:02"
+   },
+   "eng": "Was there a refund policy?",
+   "text": "払い戻しの規約なんてあったか？",
+   "translation": "Was there a refund policy?",
+   "ent_seq": "1223110",
+   "surface": "規約",
+   "reading": "きやく",
+   "target_form": "規約",
+   "target_reading": "きやく",
+   "tokens": [
+    {
+     "lemma": "払い戻し",
+     "form": "払い戻し",
+     "reading": "はらいもどし",
+     "entry_ref": "1902520"
+    },
+    {
+     "lemma": "規約",
+     "form": "規約",
+     "reading": "きやく",
+     "entry_ref": "1223110"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0130",
+   "sent_id": "reviewed:tatoeba:20261208:主:TI0130",
+   "focus_kanji": [
+    "主"
+   ],
+   "tatoeba": {
+    "id": "13203679",
+    "username": "atitarev",
+    "added": "2025-05-06 00:59:16"
+   },
+   "eng": "Ukraine is a sovereign country.",
+   "text": "ウクライナは主権国家だ。",
+   "translation": "Ukraine is a sovereign country.",
+   "ent_seq": "2132610",
+   "surface": "主権国家",
+   "reading": "しゅけんこっか",
+   "target_form": "主権国家",
+   "target_reading": "しゅけんこっか",
+   "tokens": [
+    {
+     "lemma": "ウクライナは",
+     "form": "ウクライナは",
+     "reading": "ウクライナは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "主権国家",
+     "form": "主権国家",
+     "reading": "しゅけんこっか",
+     "entry_ref": "2132610"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0131",
+   "sent_id": "reviewed:tatoeba:20261208:主:TI0131",
+   "focus_kanji": [
+    "主"
+   ],
+   "tatoeba": {
+    "id": "13203681",
+    "username": "atitarev",
+    "added": "2025-05-06 00:59:24"
+   },
+   "eng": "Ukraine is a sovereign country.",
+   "text": "ウクライナは主権国家です。",
+   "translation": "Ukraine is a sovereign country.",
+   "ent_seq": "2132610",
+   "surface": "主権国家",
+   "reading": "しゅけんこっか",
+   "target_form": "主権国家",
+   "target_reading": "しゅけんこっか",
+   "tokens": [
+    {
+     "lemma": "ウクライナは",
+     "form": "ウクライナは",
+     "reading": "ウクライナは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "主権国家",
+     "form": "主権国家",
+     "reading": "しゅけんこっか",
+     "entry_ref": "2132610"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0132",
+   "sent_id": "reviewed:tatoeba:20261208:題:TI0132",
+   "focus_kanji": [
+    "題"
+   ],
+   "tatoeba": {
+    "id": "10117902",
+    "username": "small_snow",
+    "added": "2021-06-20 00:07:12"
+   },
+   "eng": "The question is which to choose.",
+   "text": "問題はどっちにするかだよな。",
+   "translation": "The question is which to choose.",
+   "ent_seq": "1415470",
+   "surface": "題",
+   "reading": "だい",
+   "target_form": "題",
+   "target_reading": "だい",
+   "tokens": [
+    {
+     "lemma": "問",
+     "form": "問",
+     "reading": "もん",
+     "entry_ref": "1634040"
+    },
+    {
+     "lemma": "題",
+     "form": "題",
+     "reading": "だい",
+     "entry_ref": "1415470"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0133",
+   "sent_id": "reviewed:tatoeba:20261208:題:TI0133",
+   "focus_kanji": [
+    "題"
+   ],
+   "tatoeba": {
+    "id": "10136067",
+    "username": "small_snow",
+    "added": "2021-06-29 00:20:00"
+   },
+   "eng": "Sexual harassment has now become a social issue.",
+   "text": "今、性的嫌がらせは社会的問題になっています。",
+   "translation": "Sexual harassment has now become a social issue.",
+   "ent_seq": "1415470",
+   "surface": "題",
+   "reading": "だい",
+   "target_form": "題",
+   "target_reading": "だい",
+   "tokens": [
+    {
+     "lemma": "今",
+     "form": "今",
+     "reading": "いま",
+     "entry_ref": "1288850"
+    },
+    {
+     "lemma": "性的嫌がらせ",
+     "form": "性的嫌がらせ",
+     "reading": "せいてきいやがらせ",
+     "entry_ref": "2840920"
+    },
+    {
+     "lemma": "社会的",
+     "form": "社会的",
+     "reading": "しゃかいてき",
+     "entry_ref": "1702610"
+    },
+    {
+     "lemma": "問",
+     "form": "問",
+     "reading": "もん",
+     "entry_ref": "1634040"
+    },
+    {
+     "lemma": "題",
+     "form": "題",
+     "reading": "だい",
+     "entry_ref": "1415470"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0136",
+   "sent_id": "reviewed:tatoeba:20261208:意:TI0136",
+   "focus_kanji": [
+    "意"
+   ],
+   "tatoeba": {
+    "id": "10242738",
+    "username": "bunbuku",
+    "added": "2021-08-15 00:08:37"
+   },
+   "eng": "Give me your opinion, please.",
+   "text": "ご意見をお聞かせください。",
+   "translation": "Give me your opinion, please.",
+   "ent_seq": "1156530",
+   "surface": "意見",
+   "reading": "いけん",
+   "target_form": "意見",
+   "target_reading": "いけん",
+   "tokens": [
+    {
+     "lemma": "意見",
+     "form": "意見",
+     "reading": "いけん",
+     "entry_ref": "1156530"
+    },
+    {
+     "lemma": "をお",
+     "form": "をお",
+     "reading": "をお",
+     "entry_ref": null
+    },
+    {
+     "lemma": "聞",
+     "form": "聞",
+     "reading": "き",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0137",
+   "sent_id": "reviewed:tatoeba:20261208:意:TI0137",
+   "focus_kanji": [
+    "意"
+   ],
+   "tatoeba": {
+    "id": "10566717",
+    "username": "small_snow",
+    "added": "2021-12-16 20:29:19"
+   },
+   "eng": "Let's hear what Tom has to say.",
+   "text": "トムの意見を聞いてみよう。",
+   "translation": "Let's hear what Tom has to say.",
+   "ent_seq": "1156530",
+   "surface": "意見",
+   "reading": "いけん",
+   "target_form": "意見",
+   "target_reading": "いけん",
+   "tokens": [
+    {
+     "lemma": "トムの",
+     "form": "トムの",
+     "reading": "トムの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "意見",
+     "form": "意見",
+     "reading": "いけん",
+     "entry_ref": "1156530"
+    },
+    {
+     "lemma": "聞",
+     "form": "聞",
+     "reading": "き",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0138",
+   "sent_id": "reviewed:tatoeba:20261208:法:TI0138",
+   "focus_kanji": [
+    "法"
+   ],
+   "tatoeba": {
+    "id": "12047369",
+    "username": "small_snow",
+    "added": "2023-09-11 00:14:39"
+   },
+   "eng": "That's illegal.",
+   "text": "それは違法だよ。",
+   "translation": "That's illegal.",
+   "ent_seq": "1158960",
+   "surface": "違法",
+   "reading": "いほう",
+   "target_form": "違法",
+   "target_reading": "いほう",
+   "tokens": [
+    {
+     "lemma": "それは",
+     "form": "それは",
+     "reading": "それは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "違法",
+     "form": "違法",
+     "reading": "いほう",
+     "entry_ref": "1158960"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0139",
+   "sent_id": "reviewed:tatoeba:20261208:法:TI0139",
+   "focus_kanji": [
+    "法"
+   ],
+   "tatoeba": {
+    "id": "12047371",
+    "username": "small_snow",
+    "added": "2023-09-11 00:16:06"
+   },
+   "eng": "I did nothing illegal.",
+   "text": "違法なことはしてません。",
+   "translation": "I did nothing illegal.",
+   "ent_seq": "1158960",
+   "surface": "違法",
+   "reading": "いほう",
+   "target_form": "違法",
+   "target_reading": "いほう",
+   "tokens": [
+    {
+     "lemma": "違法",
+     "form": "違法",
+     "reading": "いほう",
+     "entry_ref": "1158960"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0140",
+   "sent_id": "reviewed:tatoeba:20261208:不:TI0140",
+   "focus_kanji": [
+    "不"
+   ],
+   "tatoeba": {
+    "id": "10624206",
+    "username": "small_snow",
+    "added": "2022-01-15 02:15:41"
+   },
+   "eng": "The scandal was an obstacle to his promotion.",
+   "text": "その不祥事は出世の妨げとなった。",
+   "translation": "The scandal was an obstacle to his promotion.",
+   "ent_seq": "1492930",
+   "surface": "不祥事",
+   "reading": "ふしょうじ",
+   "target_form": "不祥事",
+   "target_reading": "ふしょうじ",
+   "tokens": [
+    {
+     "lemma": "その",
+     "form": "その",
+     "reading": "その",
+     "entry_ref": null
+    },
+    {
+     "lemma": "不祥事",
+     "form": "不祥事",
+     "reading": "ふしょうじ",
+     "entry_ref": "1492930"
+    },
+    {
+     "lemma": "出世",
+     "form": "出世",
+     "reading": "しゅっせ",
+     "entry_ref": "1339340"
+    },
+    {
+     "lemma": "妨げ",
+     "form": "妨げ",
+     "reading": "さまたげ",
+     "entry_ref": "1519110"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0141",
+   "sent_id": "reviewed:tatoeba:20261208:不:TI0141",
+   "focus_kanji": [
+    "不"
+   ],
+   "tatoeba": {
+    "id": "10987969",
+    "username": "small_snow",
+    "added": "2022-07-14 02:01:25"
+   },
+   "eng": "How could you be so careless?",
+   "text": "なんて不用心なんだ。",
+   "translation": "How could you be so careless?",
+   "ent_seq": "1583610",
+   "surface": "不用心",
+   "reading": "ぶようじん",
+   "target_form": "不用心",
+   "target_reading": "ぶようじん",
+   "tokens": [
+    {
+     "lemma": "なんて",
+     "form": "なんて",
+     "reading": "なんて",
+     "entry_ref": null
+    },
+    {
+     "lemma": "不用心",
+     "form": "不用心",
+     "reading": "ぶようじん",
+     "entry_ref": "1583610"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0146",
+   "sent_id": "reviewed:tatoeba:20261208:性:TI0146",
+   "focus_kanji": [
+    "性"
+   ],
+   "tatoeba": {
+    "id": "11211824",
+    "username": "ITA",
+    "added": "2022-10-28 06:09:55"
+   },
+   "eng": "Macho men are said to be popular.",
+   "text": "マッチョな男性はモテるそう。",
+   "translation": "Macho men are said to be popular.",
+   "ent_seq": "1420160",
+   "surface": "男性",
+   "reading": "だんせい",
+   "target_form": "男性",
+   "target_reading": "だんせい",
+   "tokens": [
+    {
+     "lemma": "マッチョな",
+     "form": "マッチョな",
+     "reading": "マッチョな",
+     "entry_ref": null
+    },
+    {
+     "lemma": "男性",
+     "form": "男性",
+     "reading": "だんせい",
+     "entry_ref": "1420160"
+    },
+    {
+     "lemma": "モテるそう",
+     "form": "モテるそう",
+     "reading": "モテるそう",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0147",
+   "sent_id": "reviewed:tatoeba:20261208:的:TI0147",
+   "focus_kanji": [
+    "的"
+   ],
+   "tatoeba": {
+    "id": "10227935",
+    "username": "small_snow",
+    "added": "2021-08-09 03:41:22"
+   },
+   "eng": "Tom is objective, but Mary isn't.",
+   "text": "トムは客観的だけど、メアリーは違うよ。",
+   "translation": "Tom is objective, but Mary isn't.",
+   "ent_seq": "1437260",
+   "surface": "的",
+   "reading": "てき",
+   "target_form": "的",
+   "target_reading": "てき",
+   "tokens": [
+    {
+     "lemma": "トムは",
+     "form": "トムは",
+     "reading": "トムは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "客観",
+     "form": "客観",
+     "reading": "きゃっかん",
+     "entry_ref": null
+    },
+    {
+     "lemma": "的",
+     "form": "的",
+     "reading": "てき",
+     "entry_ref": "1437260"
+    },
+    {
+     "lemma": "メアリーは",
+     "form": "メアリーは",
+     "reading": "メアリーは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "違う",
+     "form": "違う",
+     "reading": "ちがう",
+     "entry_ref": "1158880"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0148",
+   "sent_id": "reviewed:tatoeba:20261208:的:TI0148",
+   "focus_kanji": [
+    "的"
+   ],
+   "tatoeba": {
+    "id": "10231890",
+    "username": "small_snow",
+    "added": "2021-08-10 11:13:04"
+   },
+   "eng": "It was so mystical.",
+   "text": "すごく神秘的だったよ。",
+   "translation": "It was so mystical.",
+   "ent_seq": "1364850",
+   "surface": "神秘的",
+   "reading": "しんぴてき",
+   "target_form": "神秘的",
+   "target_reading": "しんぴてき",
+   "tokens": [
+    {
+     "lemma": "すごく",
+     "form": "すごく",
+     "reading": "すごく",
+     "entry_ref": null
+    },
+    {
+     "lemma": "神秘的",
+     "form": "神秘的",
+     "reading": "しんぴてき",
+     "entry_ref": "1364850"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0149",
+   "sent_id": "reviewed:tatoeba:20261208:要:TI0149",
+   "focus_kanji": [
+    "要"
+   ],
+   "tatoeba": {
+    "id": "10276573",
+    "username": "h_aibe",
+    "added": "2021-09-04 02:36:31"
+   },
+   "eng": "I don't think that's important anymore.",
+   "text": "それはもはや重要なことではないと思うのだが。",
+   "translation": "I don't think that's important anymore.",
+   "ent_seq": "1336820",
+   "surface": "重要",
+   "reading": "じゅうよう",
+   "target_form": "重要",
+   "target_reading": "じゅうよう",
+   "tokens": [
+    {
+     "lemma": "それはもはや",
+     "form": "それはもはや",
+     "reading": "それはもはや",
+     "entry_ref": null
+    },
+    {
+     "lemma": "重要",
+     "form": "重要",
+     "reading": "じゅうよう",
+     "entry_ref": "1336820"
+    },
+    {
+     "lemma": "なことではないと",
+     "form": "なことではないと",
+     "reading": "なことではないと",
+     "entry_ref": null
+    },
+    {
+     "lemma": "思う",
+     "form": "思う",
+     "reading": "おもう",
+     "entry_ref": "1589350"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0151",
+   "sent_id": "reviewed:tatoeba:20261208:用:TI0151",
+   "focus_kanji": [
+    "用"
+   ],
+   "tatoeba": {
+    "id": "10181333",
+    "username": "small_snow",
+    "added": "2021-07-19 23:53:44"
+   },
+   "eng": "Not for drinking.",
+   "text": "飲料用ではありません。",
+   "translation": "Not for drinking.",
+   "ent_seq": "1546200",
+   "surface": "用",
+   "reading": "よう",
+   "target_form": "用",
+   "target_reading": "よう",
+   "tokens": [
+    {
+     "lemma": "飲料",
+     "form": "飲料",
+     "reading": "いんりょう",
+     "entry_ref": "1169990"
+    },
+    {
+     "lemma": "用",
+     "form": "用",
+     "reading": "よう",
+     "entry_ref": "1546200"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0152",
+   "sent_id": "reviewed:tatoeba:20261208:用:TI0152",
+   "focus_kanji": [
+    "用"
+   ],
+   "tatoeba": {
+    "id": "10211959",
+    "username": "bunbuku",
+    "added": "2021-08-03 18:44:35"
+   },
+   "eng": "About how much will it cost?",
+   "text": "費用は大体どれくらいかかりますか？",
+   "translation": "About how much will it cost?",
+   "ent_seq": "1484620",
+   "surface": "費用",
+   "reading": "ひよう",
+   "target_form": "費用",
+   "target_reading": "ひよう",
+   "tokens": [
+    {
+     "lemma": "費用",
+     "form": "費用",
+     "reading": "ひよう",
+     "entry_ref": "1484620"
+    },
+    {
+     "lemma": "大体",
+     "form": "大体",
+     "reading": "だいたい",
+     "entry_ref": "1414470"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0153",
+   "sent_id": "reviewed:tatoeba:20261208:治:TI0153",
+   "focus_kanji": [
+    "治"
+   ],
+   "tatoeba": {
+    "id": "750944",
+    "username": "arihato",
+    "added": "2011-02-11 12:52:08"
+   },
+   "eng": "Perhaps the illness is cured through medical treatment.",
+   "text": "治療により病気が治るかもしれません。",
+   "translation": "Perhaps the illness is cured through medical treatment.",
+   "ent_seq": "1316890",
+   "surface": "治療",
+   "reading": "ちりょう",
+   "target_form": "治療",
+   "target_reading": "ちりょう",
+   "tokens": [
+    {
+     "lemma": "治療",
+     "form": "治療",
+     "reading": "ちりょう",
+     "entry_ref": "1316890"
+    },
+    {
+     "lemma": "により",
+     "form": "により",
+     "reading": "により",
+     "entry_ref": null
+    },
+    {
+     "lemma": "病気",
+     "form": "病気",
+     "reading": "びょうき",
+     "entry_ref": null
+    },
+    {
+     "lemma": "治る",
+     "form": "治る",
+     "reading": "なおる",
+     "entry_ref": "1599400"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0158",
+   "sent_id": "reviewed:tatoeba:20261208:小:TI0158",
+   "focus_kanji": [
+    "小"
+   ],
+   "tatoeba": {
+    "id": "1048268",
+    "username": "bunbuku",
+    "added": "2011-08-17 02:37:49"
+   },
+   "eng": "I'm a little bit hungry.",
+   "text": "ちょっと小腹がすいたな。",
+   "translation": "I'm a little bit hungry.",
+   "ent_seq": "1744460",
+   "surface": "小腹",
+   "reading": "こばら",
+   "target_form": "小腹",
+   "target_reading": "こばら",
+   "tokens": [
+    {
+     "lemma": "ちょっと",
+     "form": "ちょっと",
+     "reading": "ちょっと",
+     "entry_ref": null
+    },
+    {
+     "lemma": "小腹",
+     "form": "小腹",
+     "reading": "こばら",
+     "entry_ref": "1744460"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0160",
+   "sent_id": "reviewed:tatoeba:20261208:成:TI0160",
+   "focus_kanji": [
+    "成"
+   ],
+   "tatoeba": {
+    "id": "11669342",
+    "username": "small_snow",
+    "added": "2023-04-09 19:56:49"
+   },
+   "eng": "I agree with you on that.",
+   "text": "それについては、賛成です。",
+   "translation": "I agree with you on that.",
+   "ent_seq": "1304200",
+   "surface": "賛成",
+   "reading": "さんせい",
+   "target_form": "賛成",
+   "target_reading": "さんせい",
+   "tokens": [
+    {
+     "lemma": "賛成",
+     "form": "賛成",
+     "reading": "さんせい",
+     "entry_ref": "1304200"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0161",
+   "sent_id": "reviewed:tatoeba:20261208:成:TI0161",
+   "focus_kanji": [
+    "成"
+   ],
+   "tatoeba": {
+    "id": "11669345",
+    "username": "small_snow",
+    "added": "2023-04-09 19:57:21"
+   },
+   "eng": "I agree with you on that.",
+   "text": "それについては、あなたに賛成です。",
+   "translation": "I agree with you on that.",
+   "ent_seq": "1304200",
+   "surface": "賛成",
+   "reading": "さんせい",
+   "target_form": "賛成",
+   "target_reading": "さんせい",
+   "tokens": [
+    {
+     "lemma": "賛成",
+     "form": "賛成",
+     "reading": "さんせい",
+     "entry_ref": "1304200"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0164",
+   "sent_id": "reviewed:tatoeba:20261208:公:TI0164",
+   "focus_kanji": [
+    "公"
+   ],
+   "tatoeba": {
+    "id": "11831567",
+    "username": "bunbuku",
+    "added": "2023-06-09 01:56:58"
+   },
+   "eng": "You know I can't give out that kind of information.",
+   "text": "そういう情報を公にできないのは分かってるでしょ。",
+   "translation": "You know I can't give out that kind of information.",
+   "ent_seq": "1247250",
+   "surface": "公",
+   "reading": "おおやけ",
+   "target_form": "公",
+   "target_reading": "おおやけ",
+   "tokens": [
+    {
+     "lemma": "そういう",
+     "form": "そういう",
+     "reading": "そういう",
+     "entry_ref": null
+    },
+    {
+     "lemma": "情報",
+     "form": "情報",
+     "reading": "じょうほう",
+     "entry_ref": "1356370"
+    },
+    {
+     "lemma": "公",
+     "form": "公",
+     "reading": "おおやけ",
+     "entry_ref": "1247250"
+    },
+    {
+     "lemma": "にできないのは",
+     "form": "にできないのは",
+     "reading": "にできないのは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "分",
+     "form": "分",
+     "reading": "ぶん",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0165",
+   "sent_id": "reviewed:tatoeba:20261208:公:TI0165",
+   "focus_kanji": [
+    "公"
+   ],
+   "tatoeba": {
+    "id": "1592958",
+    "username": "bunbuku",
+    "added": "2012-05-26 06:31:24"
+   },
+   "eng": "You should not confuse business with personal affairs.",
+   "text": "公私混同するべきではない。",
+   "translation": "You should not confuse business with personal affairs.",
+   "ent_seq": "2028220",
+   "surface": "公私混同",
+   "reading": "こうしこんどう",
+   "target_form": "公私混同",
+   "target_reading": "こうしこんどう",
+   "tokens": [
+    {
+     "lemma": "公私混同",
+     "form": "公私混同",
+     "reading": "こうしこんどう",
+     "entry_ref": "2028220"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0167",
+   "sent_id": "reviewed:tatoeba:20261208:持:TI0167",
+   "focus_kanji": [
+    "持"
+   ],
+   "tatoeba": {
+    "id": "10085301",
+    "username": "bunbuku",
+    "added": "2021-06-05 00:39:36"
+   },
+   "eng": "I hope you don't get an upset stomach.",
+   "text": "気持ち悪くならないといいね。",
+   "translation": "I hope you don't get an upset stomach.",
+   "ent_seq": "1591430",
+   "surface": "気持",
+   "reading": "きもち",
+   "target_form": "気持",
+   "target_reading": "きもち",
+   "tokens": [
+    {
+     "lemma": "気持",
+     "form": "気持",
+     "reading": "きもち",
+     "entry_ref": "1591430"
+    },
+    {
+     "lemma": "悪",
+     "form": "悪",
+     "reading": "あく",
+     "entry_ref": "1151230"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0169",
+   "sent_id": "reviewed:tatoeba:20261208:取:TI0169",
+   "focus_kanji": [
+    "取"
+   ],
+   "tatoeba": {
+    "id": "10057093",
+    "username": "small_snow",
+    "added": "2021-05-23 04:18:27"
+   },
+   "eng": "Tom didn't take his sunglasses off.",
+   "text": "トムはサングラスを取らなかったよ。",
+   "translation": "Tom didn't take his sunglasses off.",
+   "ent_seq": "2451270",
+   "surface": "取",
+   "reading": "とり",
+   "target_form": "取",
+   "target_reading": "とり",
+   "tokens": [
+    {
+     "lemma": "トムはサングラスを",
+     "form": "トムはサングラスを",
+     "reading": "トムはサングラスを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "取",
+     "form": "取",
+     "reading": "とり",
+     "entry_ref": "2451270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0170",
+   "sent_id": "reviewed:tatoeba:20261208:取:TI0170",
+   "focus_kanji": [
+    "取"
+   ],
+   "tatoeba": {
+    "id": "10248575",
+    "username": "h_aibe",
+    "added": "2021-08-18 00:11:35"
+   },
+   "eng": "Could you pass me that wrench?",
+   "text": "あのレンチを取っていただけますか？",
+   "translation": "Could you pass me that wrench?",
+   "ent_seq": "2451270",
+   "surface": "取",
+   "reading": "とり",
+   "target_form": "取",
+   "target_reading": "とり",
+   "tokens": [
+    {
+     "lemma": "レンチを",
+     "form": "レンチを",
+     "reading": "レンチを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "取",
+     "form": "取",
+     "reading": "とり",
+     "entry_ref": "2451270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0171",
+   "sent_id": "reviewed:tatoeba:20261208:和:TI0171",
+   "focus_kanji": [
+    "和"
+   ],
+   "tatoeba": {
+    "id": "10999431",
+    "username": "terrywallwork",
+    "added": "2022-07-17 18:50:26"
+   },
+   "eng": "Wakayama Prefecture's capital is Wakayama City.",
+   "text": "和歌山県の県庁所在地は和歌山市です。",
+   "translation": "Wakayama Prefecture's capital is Wakayama City.",
+   "ent_seq": "1562010",
+   "surface": "和歌山県",
+   "reading": "わかやまけん",
+   "target_form": "和歌山県",
+   "target_reading": "わかやまけん",
+   "tokens": [
+    {
+     "lemma": "和歌山県",
+     "form": "和歌山県",
+     "reading": "わかやまけん",
+     "entry_ref": "1562010"
+    },
+    {
+     "lemma": "県庁所在地",
+     "form": "県庁所在地",
+     "reading": "けんちょうしょざいち",
+     "entry_ref": "1258890"
+    },
+    {
+     "lemma": "和歌山",
+     "form": "和歌山",
+     "reading": "わかやま",
+     "entry_ref": "2845098"
+    },
+    {
+     "lemma": "市",
+     "form": "市",
+     "reading": "し",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0172",
+   "sent_id": "reviewed:tatoeba:20261208:和:TI0172",
+   "focus_kanji": [
+    "和"
+   ],
+   "tatoeba": {
+    "id": "11151214",
+    "username": "bunbuku",
+    "added": "2022-10-01 01:29:27"
+   },
+   "eng": "The whole world hungers for peace.",
+   "text": "世界中が平和を渇望している。",
+   "translation": "The whole world hungers for peace.",
+   "ent_seq": "1508070",
+   "surface": "平和",
+   "reading": "へいわ",
+   "target_form": "平和",
+   "target_reading": "へいわ",
+   "tokens": [
+    {
+     "lemma": "世界中",
+     "form": "世界中",
+     "reading": "せかいじゅう",
+     "entry_ref": "1753790"
+    },
+    {
+     "lemma": "平和",
+     "form": "平和",
+     "reading": "へいわ",
+     "entry_ref": "1508070"
+    },
+    {
+     "lemma": "渇望",
+     "form": "渇望",
+     "reading": "かつぼう",
+     "entry_ref": "1208540"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0173",
+   "sent_id": "reviewed:tatoeba:20261208:以:TI0173",
+   "focus_kanji": [
+    "以"
+   ],
+   "tatoeba": {
+    "id": "11329099",
+    "username": "small_snow",
+    "added": "2022-12-14 12:29:46"
+   },
+   "eng": "Everyone was drunk, except for me.",
+   "text": "僕以外、みんな酔ってました。",
+   "translation": "Everyone was drunk, except for me.",
+   "ent_seq": "1155090",
+   "surface": "以外",
+   "reading": "いがい",
+   "target_form": "以外",
+   "target_reading": "いがい",
+   "tokens": [
+    {
+     "lemma": "僕",
+     "form": "僕",
+     "reading": "ぼく",
+     "entry_ref": null
+    },
+    {
+     "lemma": "以外",
+     "form": "以外",
+     "reading": "いがい",
+     "entry_ref": "1155090"
+    },
+    {
+     "lemma": "酔",
+     "form": "酔",
+     "reading": "よ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0174",
+   "sent_id": "reviewed:tatoeba:20261208:以:TI0174",
+   "focus_kanji": [
+    "以"
+   ],
+   "tatoeba": {
+    "id": "1147457",
+    "username": "bunbuku",
+    "added": "2011-10-03 19:25:03"
+   },
+   "eng": "Tom doesn't watch TV except on Saturdays.",
+   "text": "トムは土曜日以外はテレビを見ない。",
+   "translation": "Tom doesn't watch TV except on Saturdays.",
+   "ent_seq": "1155090",
+   "surface": "以外",
+   "reading": "いがい",
+   "target_form": "以外",
+   "target_reading": "いがい",
+   "tokens": [
+    {
+     "lemma": "トムは",
+     "form": "トムは",
+     "reading": "トムは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "土曜日",
+     "form": "土曜日",
+     "reading": "どようび",
+     "entry_ref": "1445590"
+    },
+    {
+     "lemma": "以外",
+     "form": "以外",
+     "reading": "いがい",
+     "entry_ref": "1155090"
+    },
+    {
+     "lemma": "テレビを",
+     "form": "テレビを",
+     "reading": "テレビを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0176",
+   "sent_id": "reviewed:tatoeba:20261208:機:TI0176",
+   "focus_kanji": [
+    "機"
+   ],
+   "tatoeba": {
+    "id": "11018129",
+    "username": "bunbuku",
+    "added": "2022-07-24 00:08:56"
+   },
+   "eng": "Wow, there's all sorts of different vending machines.",
+   "text": "いろんな自販機があるなあ。",
+   "translation": "Wow, there's all sorts of different vending machines.",
+   "ent_seq": "1318570",
+   "surface": "自販機",
+   "reading": "じはんき",
+   "target_form": "自販機",
+   "target_reading": "じはんき",
+   "tokens": [
+    {
+     "lemma": "いろんな",
+     "form": "いろんな",
+     "reading": "いろんな",
+     "entry_ref": null
+    },
+    {
+     "lemma": "自販機",
+     "form": "自販機",
+     "reading": "じはんき",
+     "entry_ref": "1318570"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0179",
+   "sent_id": "reviewed:tatoeba:20261208:総:TI0179",
+   "focus_kanji": [
+    "総"
+   ],
+   "tatoeba": {
+    "id": "11035493",
+    "username": "bunbuku",
+    "added": "2022-07-31 01:32:13"
+   },
+   "eng": "The cost amounted to five thousand yen.",
+   "text": "費用は総額５千円でした。",
+   "translation": "The cost amounted to five thousand yen.",
+   "ent_seq": "1401510",
+   "surface": "総額",
+   "reading": "そうがく",
+   "target_form": "総額",
+   "target_reading": "そうがく",
+   "tokens": [
+    {
+     "lemma": "費用",
+     "form": "費用",
+     "reading": "ひよう",
+     "entry_ref": "1484620"
+    },
+    {
+     "lemma": "総額",
+     "form": "総額",
+     "reading": "そうがく",
+     "entry_ref": "1401510"
+    },
+    {
+     "lemma": "千円",
+     "form": "千円",
+     "reading": "せんえん",
+     "entry_ref": "1388780"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0180",
+   "sent_id": "reviewed:tatoeba:20261208:加:TI0180",
+   "focus_kanji": [
+    "加"
+   ],
+   "tatoeba": {
+    "id": "10989587",
+    "username": "small_snow",
+    "added": "2022-07-14 12:13:06"
+   },
+   "eng": "By all means, please participate.",
+   "text": "ぜひ、ご参加ください。",
+   "translation": "By all means, please participate.",
+   "ent_seq": "1302090",
+   "surface": "参加",
+   "reading": "さんか",
+   "target_form": "参加",
+   "target_reading": "さんか",
+   "tokens": [
+    {
+     "lemma": "参加",
+     "form": "参加",
+     "reading": "さんか",
+     "entry_ref": "1302090"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0182",
+   "sent_id": "reviewed:tatoeba:20261208:山:TI0182",
+   "focus_kanji": [
+    "山"
+   ],
+   "tatoeba": {
+    "id": "10561189",
+    "username": "small_snow",
+    "added": "2021-12-14 09:30:16"
+   },
+   "eng": "I want to see a volcano.",
+   "text": "火山を見てみたい。",
+   "translation": "I want to see a volcano.",
+   "ent_seq": "1193910",
+   "surface": "火山",
+   "reading": "かざん",
+   "target_form": "火山",
+   "target_reading": "かざん",
+   "tokens": [
+    {
+     "lemma": "火山",
+     "form": "火山",
+     "reading": "かざん",
+     "entry_ref": "1193910"
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0183",
+   "sent_id": "reviewed:tatoeba:20261208:家:TI0183",
+   "focus_kanji": [
+    "家"
+   ],
+   "tatoeba": {
+    "id": "10072837",
+    "username": "bunbuku",
+    "added": "2021-05-29 18:31:28"
+   },
+   "eng": "We're going to stay at home today.",
+   "text": "今日は家にいるつもりよ。",
+   "translation": "We're going to stay at home today.",
+   "ent_seq": "1191730",
+   "surface": "家",
+   "reading": "いえ",
+   "target_form": "家",
+   "target_reading": "いえ",
+   "tokens": [
+    {
+     "lemma": "今日",
+     "form": "今日",
+     "reading": "きょう",
+     "entry_ref": "1579110"
+    },
+    {
+     "lemma": "家",
+     "form": "家",
+     "reading": "いえ",
+     "entry_ref": "1191730"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0184",
+   "sent_id": "reviewed:tatoeba:20261208:家:TI0184",
+   "focus_kanji": [
+    "家"
+   ],
+   "tatoeba": {
+    "id": "10081460",
+    "username": "small_snow",
+    "added": "2021-06-03 04:04:16"
+   },
+   "eng": "I am studying at Juana's house.",
+   "text": "フアナの家で勉強中。",
+   "translation": "I am studying at Juana's house.",
+   "ent_seq": "1191730",
+   "surface": "家",
+   "reading": "いえ",
+   "target_form": "家",
+   "target_reading": "いえ",
+   "tokens": [
+    {
+     "lemma": "フアナの",
+     "form": "フアナの",
+     "reading": "フアナの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "家",
+     "form": "家",
+     "reading": "いえ",
+     "entry_ref": "1191730"
+    },
+    {
+     "lemma": "勉強中",
+     "form": "勉強中",
+     "reading": "べんきょうちゅう",
+     "entry_ref": "1512690"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0185",
+   "sent_id": "reviewed:tatoeba:20261208:話:TI0185",
+   "focus_kanji": [
+    "話"
+   ],
+   "tatoeba": {
+    "id": "10089469",
+    "username": "small_snow",
+    "added": "2021-06-07 01:30:17"
+   },
+   "eng": "I was thinking the whole time that I'd love to try having a chat with Mary.",
+   "text": "ずっと、メアリーさんとお話ししてみたいなって、思ってたんです。",
+   "translation": "I was thinking the whole time that I'd love to try having a chat with Mary.",
+   "ent_seq": "1600900",
+   "surface": "話",
+   "reading": "はなし",
+   "target_form": "話",
+   "target_reading": "はなし",
+   "tokens": [
+    {
+     "lemma": "メアリーさんとお",
+     "form": "メアリーさんとお",
+     "reading": "メアリーさんとお",
+     "entry_ref": null
+    },
+    {
+     "lemma": "話",
+     "form": "話",
+     "reading": "はなし",
+     "entry_ref": "1600900"
+    },
+    {
+     "lemma": "思",
+     "form": "思",
+     "reading": "おも",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0186",
+   "sent_id": "reviewed:tatoeba:20261208:世:TI0186",
+   "focus_kanji": [
+    "世"
+   ],
+   "tatoeba": {
+    "id": "11030191",
+    "username": "bunbuku",
+    "added": "2022-07-28 12:18:03"
+   },
+   "eng": "I'll be in your care from now on.",
+   "text": "これからお世話になるね。",
+   "translation": "I'll be in your care from now on.",
+   "ent_seq": "1374300",
+   "surface": "世話",
+   "reading": "せわ",
+   "target_form": "世話",
+   "target_reading": "せわ",
+   "tokens": [
+    {
+     "lemma": "これからお",
+     "form": "これからお",
+     "reading": "これからお",
+     "entry_ref": null
+    },
+    {
+     "lemma": "世話",
+     "form": "世話",
+     "reading": "せわ",
+     "entry_ref": "1374300"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0187",
+   "sent_id": "reviewed:tatoeba:20261208:世:TI0187",
+   "focus_kanji": [
+    "世"
+   ],
+   "tatoeba": {
+    "id": "11033096",
+    "username": "DJ_Saidez",
+    "added": "2022-07-29 22:17:59"
+   },
+   "eng": "I took care of Tom.",
+   "text": "トムの世話をしてあげた。",
+   "translation": "I took care of Tom.",
+   "ent_seq": "1374300",
+   "surface": "世話",
+   "reading": "せわ",
+   "target_form": "世話",
+   "target_reading": "せわ",
+   "tokens": [
+    {
+     "lemma": "トムの",
+     "form": "トムの",
+     "reading": "トムの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "世話",
+     "form": "世話",
+     "reading": "せわ",
+     "entry_ref": "1374300"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0193",
+   "sent_id": "reviewed:tatoeba:20261208:多:TI0193",
+   "focus_kanji": [
+    "多"
+   ],
+   "tatoeba": {
+    "id": "10325649",
+    "username": "small_snow",
+    "added": "2021-09-27 22:18:15"
+   },
+   "eng": "Needless to say, it was a rare occurrence.",
+   "text": "言うまでもありませんが、それは滅多にないことでした。",
+   "translation": "Needless to say, it was a rare occurrence.",
+   "ent_seq": "1532980",
+   "surface": "滅多",
+   "reading": "めった",
+   "target_form": "滅多",
+   "target_reading": "めった",
+   "tokens": [
+    {
+     "lemma": "言う",
+     "form": "言う",
+     "reading": "いう",
+     "entry_ref": "1587040"
+    },
+    {
+     "lemma": "滅多",
+     "form": "滅多",
+     "reading": "めった",
+     "entry_ref": "1532980"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0196",
+   "sent_id": "reviewed:tatoeba:20261208:安:TI0196",
+   "focus_kanji": [
+    "安"
+   ],
+   "tatoeba": {
+    "id": "10155998",
+    "username": "small_snow",
+    "added": "2021-07-07 00:30:00"
+   },
+   "eng": "This skirt is cheap.",
+   "text": "このスカート、安いわね。",
+   "translation": "This skirt is cheap.",
+   "ent_seq": "2082150",
+   "surface": "安",
+   "reading": "やす",
+   "target_form": "安",
+   "target_reading": "やす",
+   "tokens": [
+    {
+     "lemma": "スカート",
+     "form": "スカート",
+     "reading": "スカート",
+     "entry_ref": null
+    },
+    {
+     "lemma": "安",
+     "form": "安",
+     "reading": "やす",
+     "entry_ref": "2082150"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0197",
+   "sent_id": "reviewed:tatoeba:20261208:安:TI0197",
+   "focus_kanji": [
+    "安"
+   ],
+   "tatoeba": {
+    "id": "10181649",
+    "username": "small_snow",
+    "added": "2021-07-20 05:05:54"
+   },
+   "eng": "\"How much did you buy it for?\" \"About 20 euros.\" \"That cheap? Really?\"",
+   "text": "「いくらだった？」「２０ユーロぐらい」「そんな安い？マジで？」",
+   "translation": "\"How much did you buy it for?\" \"About 20 euros.\" \"That cheap? Really?\"",
+   "ent_seq": "2082150",
+   "surface": "安",
+   "reading": "やす",
+   "target_form": "安",
+   "target_reading": "やす",
+   "tokens": [
+    {
+     "lemma": "ユーロぐらい",
+     "form": "ユーロぐらい",
+     "reading": "ユーロぐらい",
+     "entry_ref": null
+    },
+    {
+     "lemma": "安",
+     "form": "安",
+     "reading": "やす",
+     "entry_ref": "2082150"
+    },
+    {
+     "lemma": "マジで",
+     "form": "マジで",
+     "reading": "マジで",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0198",
+   "sent_id": "reviewed:tatoeba:20261208:保:TI0198",
+   "focus_kanji": [
+    "保"
+   ],
+   "tatoeba": {
+    "id": "3749134",
+    "username": "tommy_san",
+    "added": "2015-01-06 17:07:55"
+   },
+   "eng": "The download will start once you've clicked the save button.",
+   "text": "「保存」ボタンをクリックするとダウンロードが始まります。",
+   "translation": "The download will start once you've clicked the save button.",
+   "ent_seq": "1513940",
+   "surface": "保存",
+   "reading": "ほぞん",
+   "target_form": "保存",
+   "target_reading": "ほぞん",
+   "tokens": [
+    {
+     "lemma": "保存",
+     "form": "保存",
+     "reading": "ほぞん",
+     "entry_ref": "1513940"
+    },
+    {
+     "lemma": "ボタンをクリックするとダ",
+     "form": "ボタンをクリックするとダ",
+     "reading": "ボタンをクリックするとダ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "ウンロードが",
+     "form": "ウンロードが",
+     "reading": "ウンロードが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "始まり",
+     "form": "始まり",
+     "reading": "はじまり",
+     "entry_ref": "1611200"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0201",
+   "sent_id": "reviewed:tatoeba:20261208:数:TI0201",
+   "focus_kanji": [
+    "数"
+   ],
+   "tatoeba": {
+    "id": "10189273",
+    "username": "h_aibe",
+    "added": "2021-07-24 03:01:44"
+   },
+   "eng": "Eleven is a prime number.",
+   "text": "１１は素数です。",
+   "translation": "Eleven is a prime number.",
+   "ent_seq": "1397280",
+   "surface": "素数",
+   "reading": "そすう",
+   "target_form": "素数",
+   "target_reading": "そすう",
+   "tokens": [
+    {
+     "lemma": "素数",
+     "form": "素数",
+     "reading": "そすう",
+     "entry_ref": "1397280"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0202",
+   "sent_id": "reviewed:tatoeba:20261208:数:TI0202",
+   "focus_kanji": [
+    "数"
+   ],
+   "tatoeba": {
+    "id": "10189274",
+    "username": "h_aibe",
+    "added": "2021-07-24 03:02:00"
+   },
+   "eng": "Fifteen is not a prime number.",
+   "text": "１５は素数ではありません。",
+   "translation": "Fifteen is not a prime number.",
+   "ent_seq": "1397280",
+   "surface": "素数",
+   "reading": "そすう",
+   "target_form": "素数",
+   "target_reading": "そすう",
+   "tokens": [
+    {
+     "lemma": "素数",
+     "form": "素数",
+     "reading": "そすう",
+     "entry_ref": "1397280"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0208",
+   "sent_id": "reviewed:tatoeba:20261208:初:TI0208",
+   "focus_kanji": [
+    "初"
+   ],
+   "tatoeba": {
+    "id": "10470732",
+    "username": "h_aibe",
+    "added": "2021-10-30 01:21:45"
+   },
+   "eng": "Do this first.",
+   "text": "最初にこれをして。",
+   "translation": "Do this first.",
+   "ent_seq": "1293990",
+   "surface": "最初",
+   "reading": "さいしょ",
+   "target_form": "最初",
+   "target_reading": "さいしょ",
+   "tokens": [
+    {
+     "lemma": "最初",
+     "form": "最初",
+     "reading": "さいしょ",
+     "entry_ref": "1293990"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0209",
+   "sent_id": "reviewed:tatoeba:20261208:午:TI0209",
+   "focus_kanji": [
+    "午"
+   ],
+   "tatoeba": {
+    "id": "1452390",
+    "username": "bunbuku",
+    "added": "2012-02-24 15:05:01"
+   },
+   "eng": "How was your afternoon?",
+   "text": "午後はどうだった？",
+   "translation": "How was your afternoon?",
+   "ent_seq": "1268990",
+   "surface": "午後",
+   "reading": "ごご",
+   "target_form": "午後",
+   "target_reading": "ごご",
+   "tokens": [
+    {
+     "lemma": "午後",
+     "form": "午後",
+     "reading": "ごご",
+     "entry_ref": "1268990"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0210",
+   "sent_id": "reviewed:tatoeba:20261208:午:TI0210",
+   "focus_kanji": [
+    "午"
+   ],
+   "tatoeba": {
+    "id": "7610676",
+    "username": "Ninja",
+    "added": "2018-12-20 04:00:04"
+   },
+   "eng": "I often do that in the evening.",
+   "text": "午後にそれをよくやる。",
+   "translation": "I often do that in the evening.",
+   "ent_seq": "1268990",
+   "surface": "午後",
+   "reading": "ごご",
+   "target_form": "午後",
+   "target_reading": "ごご",
+   "tokens": [
+    {
+     "lemma": "午後",
+     "form": "午後",
+     "reading": "ごご",
+     "entry_ref": "1268990"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0211",
+   "sent_id": "reviewed:tatoeba:20261208:指:TI0211",
+   "focus_kanji": [
+    "指"
+   ],
+   "tatoeba": {
+    "id": "2045724",
+    "username": "bunbuku",
+    "added": "2012-11-29 14:10:42"
+   },
+   "eng": "Tom pointed out the mistakes that Mary had made.",
+   "text": "トムはメアリーの間違えていたところを指摘した。",
+   "translation": "Tom pointed out the mistakes that Mary had made.",
+   "ent_seq": "1309940",
+   "surface": "指摘",
+   "reading": "してき",
+   "target_form": "指摘",
+   "target_reading": "してき",
+   "tokens": [
+    {
+     "lemma": "トムはメアリーの",
+     "form": "トムはメアリーの",
+     "reading": "トムはメアリーの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "間違え",
+     "form": "間違え",
+     "reading": "まちがえ",
+     "entry_ref": "2017170"
+    },
+    {
+     "lemma": "ていたところを",
+     "form": "ていたところを",
+     "reading": "ていたところを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "指摘",
+     "form": "指摘",
+     "reading": "してき",
+     "entry_ref": "1309940"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0212",
+   "sent_id": "reviewed:tatoeba:20261208:指:TI0212",
+   "focus_kanji": [
+    "指"
+   ],
+   "tatoeba": {
+    "id": "2665202",
+    "username": "tommy_san",
+    "added": "2013-08-10 01:45:49"
+   },
+   "eng": "Thanks for pointing this out.",
+   "text": "ご指摘ありがとうございます。",
+   "translation": "Thanks for pointing this out.",
+   "ent_seq": "1309940",
+   "surface": "指摘",
+   "reading": "してき",
+   "target_form": "指摘",
+   "target_reading": "してき",
+   "tokens": [
+    {
+     "lemma": "指摘",
+     "form": "指摘",
+     "reading": "してき",
+     "entry_ref": "1309940"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0213",
+   "sent_id": "reviewed:tatoeba:20261208:権:TI0213",
+   "focus_kanji": [
+    "権"
+   ],
+   "tatoeba": {
+    "id": "9994423",
+    "username": "small_snow",
+    "added": "2021-04-29 02:37:50"
+   },
+   "eng": "If talking about copyright, I guess we need Tom!",
+   "text": "著作権と言えば、トムでしょ！",
+   "translation": "If talking about copyright, I guess we need Tom!",
+   "ent_seq": "1258080",
+   "surface": "権",
+   "reading": "けん",
+   "target_form": "権",
+   "target_reading": "けん",
+   "tokens": [
+    {
+     "lemma": "著作",
+     "form": "著作",
+     "reading": "ちょさく",
+     "entry_ref": "1427090"
+    },
+    {
+     "lemma": "権",
+     "form": "権",
+     "reading": "けん",
+     "entry_ref": "1258080"
+    },
+    {
+     "lemma": "言",
+     "form": "言",
+     "reading": "い",
+     "entry_ref": null
+    },
+    {
+     "lemma": "トムでしょ",
+     "form": "トムでしょ",
+     "reading": "トムでしょ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0214",
+   "sent_id": "reviewed:tatoeba:20261208:心:TI0214",
+   "focus_kanji": [
+    "心"
+   ],
+   "tatoeba": {
+    "id": "10177551",
+    "username": "small_snow",
+    "added": "2021-07-18 06:41:28"
+   },
+   "eng": "Don't worry. I'll remember.",
+   "text": "心配はいらないよ。覚えとくから。",
+   "translation": "Don't worry. I'll remember.",
+   "ent_seq": "1360930",
+   "surface": "心配",
+   "reading": "しんぱい",
+   "target_form": "心配",
+   "target_reading": "しんぱい",
+   "tokens": [
+    {
+     "lemma": "心配",
+     "form": "心配",
+     "reading": "しんぱい",
+     "entry_ref": "1360930"
+    },
+    {
+     "lemma": "覚え",
+     "form": "覚え",
+     "reading": "おぼえ",
+     "entry_ref": "1206040"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0215",
+   "sent_id": "reviewed:tatoeba:20261208:心:TI0215",
+   "focus_kanji": [
+    "心"
+   ],
+   "tatoeba": {
+    "id": "10227936",
+    "username": "small_snow",
+    "added": "2021-08-09 03:42:27"
+   },
+   "eng": "Don't worry about her.",
+   "text": "彼女のことは心配するな。",
+   "translation": "Don't worry about her.",
+   "ent_seq": "1360930",
+   "surface": "心配",
+   "reading": "しんぱい",
+   "target_form": "心配",
+   "target_reading": "しんぱい",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "のことは",
+     "form": "のことは",
+     "reading": "のことは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "心配",
+     "form": "心配",
+     "reading": "しんぱい",
+     "entry_ref": "1360930"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0218",
+   "sent_id": "reviewed:tatoeba:20261208:第:TI0218",
+   "focus_kanji": [
+    "第"
+   ],
+   "tatoeba": {
+    "id": "11831600",
+    "username": "small_snow",
+    "added": "2023-06-09 02:49:18"
+   },
+   "eng": "Have you seen the second episode?",
+   "text": "第2話って、見た？",
+   "translation": "Have you seen the second episode?",
+   "ent_seq": "1415260",
+   "surface": "第",
+   "reading": "だい",
+   "target_form": "第",
+   "target_reading": "だい",
+   "tokens": [
+    {
+     "lemma": "第",
+     "form": "第",
+     "reading": "だい",
+     "entry_ref": "1415260"
+    },
+    {
+     "lemma": "話",
+     "form": "話",
+     "reading": "はなし",
+     "entry_ref": "1600900"
+    },
+    {
+     "lemma": "見",
+     "form": "見",
+     "reading": "み",
+     "entry_ref": "2256270"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0222",
+   "sent_id": "reviewed:tatoeba:20261208:報:TI0222",
+   "focus_kanji": [
+    "報"
+   ],
+   "tatoeba": {
+    "id": "11960476",
+    "username": "small_snow",
+    "added": "2023-07-27 00:25:48"
+   },
+   "eng": "We have all the information.",
+   "text": "情報は全て握っている。",
+   "translation": "We have all the information.",
+   "ent_seq": "1356370",
+   "surface": "情報",
+   "reading": "じょうほう",
+   "target_form": "情報",
+   "target_reading": "じょうほう",
+   "tokens": [
+    {
+     "lemma": "情報",
+     "form": "情報",
+     "reading": "じょうほう",
+     "entry_ref": "1356370"
+    },
+    {
+     "lemma": "全て",
+     "form": "全て",
+     "reading": "すべて",
+     "entry_ref": "1595730"
+    },
+    {
+     "lemma": "握",
+     "form": "握",
+     "reading": "にぎ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0223",
+   "sent_id": "reviewed:tatoeba:20261208:報:TI0223",
+   "focus_kanji": [
+    "報"
+   ],
+   "tatoeba": {
+    "id": "12976325",
+    "username": "small_snow",
+    "added": "2025-01-13 06:56:59"
+   },
+   "eng": "I appreciate the update.",
+   "text": "最新情報をありがとう。",
+   "translation": "I appreciate the update.",
+   "ent_seq": "2131280",
+   "surface": "最新情報",
+   "reading": "さいしんじょうほう",
+   "target_form": "最新情報",
+   "target_reading": "さいしんじょうほう",
+   "tokens": [
+    {
+     "lemma": "最新情報",
+     "form": "最新情報",
+     "reading": "さいしんじょうほう",
+     "entry_ref": "2131280"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0225",
+   "sent_id": "reviewed:tatoeba:20261208:書:TI0225",
+   "focus_kanji": [
+    "書"
+   ],
+   "tatoeba": {
+    "id": "1033713",
+    "username": "bunbuku",
+    "added": "2011-08-09 02:02:36"
+   },
+   "eng": "I went on reading.",
+   "text": "読書を続けた。",
+   "translation": "I went on reading.",
+   "ent_seq": "1456420",
+   "surface": "読書",
+   "reading": "どくしょ",
+   "target_form": "読書",
+   "target_reading": "どくしょ",
+   "tokens": [
+    {
+     "lemma": "読書",
+     "form": "読書",
+     "reading": "どくしょ",
+     "entry_ref": "1456420"
+    },
+    {
+     "lemma": "続",
+     "form": "続",
+     "reading": "つづ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0226",
+   "sent_id": "reviewed:tatoeba:20261208:原:TI0226",
+   "focus_kanji": [
+    "原"
+   ],
+   "tatoeba": {
+    "id": "2355898",
+    "username": "tommy_san",
+    "added": "2013-04-04 17:46:32"
+   },
+   "eng": "Atoms are composed of protons, neutrons, and electrons.",
+   "text": "原子は陽子・中性子・電子で構成されている。",
+   "translation": "Atoms are composed of protons, neutrons, and electrons.",
+   "ent_seq": "1261570",
+   "surface": "原子",
+   "reading": "げんし",
+   "target_form": "原子",
+   "target_reading": "げんし",
+   "tokens": [
+    {
+     "lemma": "原子",
+     "form": "原子",
+     "reading": "げんし",
+     "entry_ref": "1261570"
+    },
+    {
+     "lemma": "陽子",
+     "form": "陽子",
+     "reading": "ようし",
+     "entry_ref": "1547020"
+    },
+    {
+     "lemma": "中性子",
+     "form": "中性子",
+     "reading": "ちゅうせいし",
+     "entry_ref": "1424720"
+    },
+    {
+     "lemma": "電子",
+     "form": "電子",
+     "reading": "でんし",
+     "entry_ref": "1443320"
+    },
+    {
+     "lemma": "構成",
+     "form": "構成",
+     "reading": "こうせい",
+     "entry_ref": "1279730"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0227",
+   "sent_id": "reviewed:tatoeba:20261208:先:TI0227",
+   "focus_kanji": [
+    "先"
+   ],
+   "tatoeba": {
+    "id": "10901568",
+    "username": "small_snow",
+    "added": "2022-06-11 03:15:57"
+   },
+   "eng": "It is no longer a developed country.",
+   "text": "もはや先進国ではない。",
+   "translation": "It is no longer a developed country.",
+   "ent_seq": "1387940",
+   "surface": "先進国",
+   "reading": "せんしんこく",
+   "target_form": "先進国",
+   "target_reading": "せんしんこく",
+   "tokens": [
+    {
+     "lemma": "もはや",
+     "form": "もはや",
+     "reading": "もはや",
+     "entry_ref": null
+    },
+    {
+     "lemma": "先進国",
+     "form": "先進国",
+     "reading": "せんしんこく",
+     "entry_ref": "1387940"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0228",
+   "sent_id": "reviewed:tatoeba:20261208:先:TI0228",
+   "focus_kanji": [
+    "先"
+   ],
+   "tatoeba": {
+    "id": "11056083",
+    "username": "small_snow",
+    "added": "2022-08-12 00:41:24"
+   },
+   "eng": "I've written down where I work.",
+   "text": "勤務先を書きました。",
+   "translation": "I've written down where I work.",
+   "ent_seq": "1241120",
+   "surface": "勤務先",
+   "reading": "きんむさき",
+   "target_form": "勤務先",
+   "target_reading": "きんむさき",
+   "tokens": [
+    {
+     "lemma": "勤務先",
+     "form": "勤務先",
+     "reading": "きんむさき",
+     "entry_ref": "1241120"
+    },
+    {
+     "lemma": "書",
+     "form": "書",
+     "reading": "ふみ",
+     "entry_ref": "1505080"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0231",
+   "sent_id": "reviewed:tatoeba:20261208:得:TI0231",
+   "focus_kanji": [
+    "得"
+   ],
+   "tatoeba": {
+    "id": "10172727",
+    "username": "small_snow",
+    "added": "2021-07-16 04:48:21"
+   },
+   "eng": "Tom is good at copy-and-pasting.",
+   "text": "トムはコピー&ペーストが得意です。",
+   "translation": "Tom is good at copy-and-pasting.",
+   "ent_seq": "1454510",
+   "surface": "得意",
+   "reading": "とくい",
+   "target_form": "得意",
+   "target_reading": "とくい",
+   "tokens": [
+    {
+     "lemma": "トムはコピー",
+     "form": "トムはコピー",
+     "reading": "トムはコピー",
+     "entry_ref": null
+    },
+    {
+     "lemma": "ペーストが",
+     "form": "ペーストが",
+     "reading": "ペーストが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "得意",
+     "form": "得意",
+     "reading": "とくい",
+     "entry_ref": "1454510"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0233",
+   "sent_id": "reviewed:tatoeba:20261208:解:TI0233",
+   "focus_kanji": [
+    "解"
+   ],
+   "tatoeba": {
+    "id": "10224909",
+    "username": "h_aibe",
+    "added": "2021-08-08 03:04:18"
+   },
+   "eng": "Is this the solution?",
+   "text": "解はこれですか？",
+   "translation": "Is this the solution?",
+   "ent_seq": "2076480",
+   "surface": "解",
+   "reading": "かい",
+   "target_form": "解",
+   "target_reading": "かい",
+   "tokens": [
+    {
+     "lemma": "解",
+     "form": "解",
+     "reading": "かい",
+     "entry_ref": "2076480"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0234",
+   "sent_id": "reviewed:tatoeba:20261208:解:TI0234",
+   "focus_kanji": [
+    "解"
+   ],
+   "tatoeba": {
+    "id": "10235470",
+    "username": "bunbuku",
+    "added": "2021-08-11 11:52:20"
+   },
+   "eng": "Did you understand the moral of this story?",
+   "text": "このお話の教訓は理解できましたか？",
+   "translation": "Did you understand the moral of this story?",
+   "ent_seq": "2076480",
+   "surface": "解",
+   "reading": "かい",
+   "target_form": "解",
+   "target_reading": "かい",
+   "tokens": [
+    {
+     "lemma": "このお",
+     "form": "このお",
+     "reading": "このお",
+     "entry_ref": null
+    },
+    {
+     "lemma": "話",
+     "form": "話",
+     "reading": "はなし",
+     "entry_ref": "1600900"
+    },
+    {
+     "lemma": "教訓",
+     "form": "教訓",
+     "reading": "きょうくん",
+     "entry_ref": "1237080"
+    },
+    {
+     "lemma": "理",
+     "form": "理",
+     "reading": "り",
+     "entry_ref": "1957060"
+    },
+    {
+     "lemma": "解",
+     "form": "解",
+     "reading": "かい",
+     "entry_ref": "2076480"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0235",
+   "sent_id": "reviewed:tatoeba:20261208:名:TI0235",
+   "focus_kanji": [
+    "名"
+   ],
+   "tatoeba": {
+    "id": "10040496",
+    "username": "small_snow",
+    "added": "2021-05-16 08:41:12"
+   },
+   "eng": "She's very famous.",
+   "text": "彼女って、すごく有名なのよ。",
+   "translation": "She's very famous.",
+   "ent_seq": "1541620",
+   "surface": "有名",
+   "reading": "ゆうめい",
+   "target_form": "有名",
+   "target_reading": "ゆうめい",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "有名",
+     "form": "有名",
+     "reading": "ゆうめい",
+     "entry_ref": "1541620"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0236",
+   "sent_id": "reviewed:tatoeba:20261208:名:TI0236",
+   "focus_kanji": [
+    "名"
+   ],
+   "tatoeba": {
+    "id": "10140571",
+    "username": "small_snow",
+    "added": "2021-07-01 00:35:09"
+   },
+   "eng": "The beaches in Hawaii are famous for their huge waves.",
+   "text": "ハワイのビーチはビッグウェーブで有名だよ。",
+   "translation": "The beaches in Hawaii are famous for their huge waves.",
+   "ent_seq": "1541620",
+   "surface": "有名",
+   "reading": "ゆうめい",
+   "target_form": "有名",
+   "target_reading": "ゆうめい",
+   "tokens": [
+    {
+     "lemma": "ハワイのビーチはビッグウ",
+     "form": "ハワイのビーチはビッグウ",
+     "reading": "ハワイのビーチはビッグウ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "ェーブで",
+     "form": "ェーブで",
+     "reading": "ェーブで",
+     "entry_ref": null
+    },
+    {
+     "lemma": "有名",
+     "form": "有名",
+     "reading": "ゆうめい",
+     "entry_ref": "1541620"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0237",
+   "sent_id": "reviewed:tatoeba:20261208:予:TI0237",
+   "focus_kanji": [
+    "予"
+   ],
+   "tatoeba": {
+    "id": "11052847",
+    "username": "small_snow",
+    "added": "2022-08-10 09:59:34"
+   },
+   "eng": "Hah! They won't even let me make a reservation.",
+   "text": "ははっ、予約すらさせてくれないんだぜ。",
+   "translation": "Hah! They won't even let me make a reservation.",
+   "ent_seq": "1543750",
+   "surface": "予約",
+   "reading": "よやく",
+   "target_form": "予約",
+   "target_reading": "よやく",
+   "tokens": [
+    {
+     "lemma": "予約",
+     "form": "予約",
+     "reading": "よやく",
+     "entry_ref": "1543750"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0238",
+   "sent_id": "reviewed:tatoeba:20261208:予:TI0238",
+   "focus_kanji": [
+    "予"
+   ],
+   "tatoeba": {
+    "id": "11058300",
+    "username": "small_snow",
+    "added": "2022-08-13 02:41:43"
+   },
+   "eng": "I need to cancel my reservation.",
+   "text": "予約をキャンセルしなきゃ。",
+   "translation": "I need to cancel my reservation.",
+   "ent_seq": "1543750",
+   "surface": "予約",
+   "reading": "よやく",
+   "target_form": "予約",
+   "target_reading": "よやく",
+   "tokens": [
+    {
+     "lemma": "予約",
+     "form": "予約",
+     "reading": "よやく",
+     "entry_ref": "1543750"
+    },
+    {
+     "lemma": "キャンセルしなきゃ",
+     "form": "キャンセルしなきゃ",
+     "reading": "キャンセルしなきゃ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0239",
+   "sent_id": "reviewed:tatoeba:20261208:川:TI0239",
+   "focus_kanji": [
+    "川"
+   ],
+   "tatoeba": {
+    "id": "10642329",
+    "username": "small_snow",
+    "added": "2022-01-25 08:24:27"
+   },
+   "eng": "There are many rivers in India.",
+   "text": "インドには川がたくさんあります。",
+   "translation": "There are many rivers in India.",
+   "ent_seq": "1390020",
+   "surface": "川",
+   "reading": "かわ",
+   "target_form": "川",
+   "target_reading": "かわ",
+   "tokens": [
+    {
+     "lemma": "インドには",
+     "form": "インドには",
+     "reading": "インドには",
+     "entry_ref": null
+    },
+    {
+     "lemma": "川",
+     "form": "川",
+     "reading": "かわ",
+     "entry_ref": "1390020"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0240",
+   "sent_id": "reviewed:tatoeba:20261208:川:TI0240",
+   "focus_kanji": [
+    "川"
+   ],
+   "tatoeba": {
+    "id": "1071545",
+    "username": "bunbuku",
+    "added": "2011-08-29 15:18:49"
+   },
+   "eng": "This river is very dangerous to swim in.",
+   "text": "この川で泳ぐのはとても危険だ。",
+   "translation": "This river is very dangerous to swim in.",
+   "ent_seq": "1390020",
+   "surface": "川",
+   "reading": "かわ",
+   "target_form": "川",
+   "target_reading": "かわ",
+   "tokens": [
+    {
+     "lemma": "この",
+     "form": "この",
+     "reading": "この",
+     "entry_ref": null
+    },
+    {
+     "lemma": "川",
+     "form": "川",
+     "reading": "かわ",
+     "entry_ref": "1390020"
+    },
+    {
+     "lemma": "泳ぐ",
+     "form": "泳ぐ",
+     "reading": "およぐ",
+     "entry_ref": "1174340"
+    },
+    {
+     "lemma": "のはとても",
+     "form": "のはとても",
+     "reading": "のはとても",
+     "entry_ref": null
+    },
+    {
+     "lemma": "危険",
+     "form": "危険",
+     "reading": "きけん",
+     "entry_ref": "1218560"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0241",
+   "sent_id": "reviewed:tatoeba:20261208:向:TI0241",
+   "focus_kanji": [
+    "向"
+   ],
+   "tatoeba": {
+    "id": "9740211",
+    "username": "small_snow",
+    "added": "2021-02-09 21:31:29"
+   },
+   "eng": "Tom is basking in the sun.",
+   "text": "トムなら日向ぼっこしてるよ。",
+   "translation": "Tom is basking in the sun.",
+   "ent_seq": "1464050",
+   "surface": "日向",
+   "reading": "ひなた",
+   "target_form": "日向",
+   "target_reading": "ひなた",
+   "tokens": [
+    {
+     "lemma": "トムなら",
+     "form": "トムなら",
+     "reading": "トムなら",
+     "entry_ref": null
+    },
+    {
+     "lemma": "日向",
+     "form": "日向",
+     "reading": "ひなた",
+     "entry_ref": "1464050"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0248",
+   "sent_id": "reviewed:tatoeba:20261208:告:TI0248",
+   "focus_kanji": [
+    "告"
+   ],
+   "tatoeba": {
+    "id": "10332779",
+    "username": "bunbuku",
+    "added": "2021-09-30 19:16:58"
+   },
+   "eng": "Have you turned in your report?",
+   "text": "報告書は提出したの？",
+   "translation": "Have you turned in your report?",
+   "ent_seq": "1515690",
+   "surface": "報告書",
+   "reading": "ほうこくしょ",
+   "target_form": "報告書",
+   "target_reading": "ほうこくしょ",
+   "tokens": [
+    {
+     "lemma": "報告書",
+     "form": "報告書",
+     "reading": "ほうこくしょ",
+     "entry_ref": "1515690"
+    },
+    {
+     "lemma": "提出",
+     "form": "提出",
+     "reading": "ていしゅつ",
+     "entry_ref": "1436410"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0249",
+   "sent_id": "reviewed:tatoeba:20261208:告:TI0249",
+   "focus_kanji": [
+    "告"
+   ],
+   "tatoeba": {
+    "id": "11029309",
+    "username": "small_snow",
+    "added": "2022-07-28 00:16:18"
+   },
+   "eng": "Do I need to report to you about everything?",
+   "text": "全部報告しなきゃいけないの？",
+   "translation": "Do I need to report to you about everything?",
+   "ent_seq": "1515670",
+   "surface": "報告",
+   "reading": "ほうこく",
+   "target_form": "報告",
+   "target_reading": "ほうこく",
+   "tokens": [
+    {
+     "lemma": "全部",
+     "form": "全部",
+     "reading": "ぜんぶ",
+     "entry_ref": "1396130"
+    },
+    {
+     "lemma": "報告",
+     "form": "報告",
+     "reading": "ほうこく",
+     "entry_ref": "1515670"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0250",
+   "sent_id": "reviewed:tatoeba:20261208:文:TI0250",
+   "focus_kanji": [
+    "文"
+   ],
+   "tatoeba": {
+    "id": "1004939",
+    "username": "mookeee",
+    "added": "2011-07-23 18:30:20"
+   },
+   "eng": "I bet that translating this text will be really easy.",
+   "text": "この文章を訳すのはすごく簡単だろう。",
+   "translation": "I bet that translating this text will be really easy.",
+   "ent_seq": "1505470",
+   "surface": "文章",
+   "reading": "ぶんしょう",
+   "target_form": "文章",
+   "target_reading": "ぶんしょう",
+   "tokens": [
+    {
+     "lemma": "この",
+     "form": "この",
+     "reading": "この",
+     "entry_ref": null
+    },
+    {
+     "lemma": "文章",
+     "form": "文章",
+     "reading": "ぶんしょう",
+     "entry_ref": "1505470"
+    },
+    {
+     "lemma": "訳す",
+     "form": "訳す",
+     "reading": "やくす",
+     "entry_ref": "1538350"
+    },
+    {
+     "lemma": "のはすごく",
+     "form": "のはすごく",
+     "reading": "のはすごく",
+     "entry_ref": null
+    },
+    {
+     "lemma": "簡単",
+     "form": "簡単",
+     "reading": "かんたん",
+     "entry_ref": "1214330"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0251",
+   "sent_id": "reviewed:tatoeba:20261208:反:TI0251",
+   "focus_kanji": [
+    "反"
+   ],
+   "tatoeba": {
+    "id": "11047953",
+    "username": "small_snow",
+    "added": "2022-08-08 01:33:33"
+   },
+   "eng": "I told you that I'm against it.",
+   "text": "反対したはずだ。",
+   "translation": "I told you that I'm against it.",
+   "ent_seq": "1480670",
+   "surface": "反対",
+   "reading": "はんたい",
+   "target_form": "反対",
+   "target_reading": "はんたい",
+   "tokens": [
+    {
+     "lemma": "反対",
+     "form": "反対",
+     "reading": "はんたい",
+     "entry_ref": "1480670"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0252",
+   "sent_id": "reviewed:tatoeba:20261208:反:TI0252",
+   "focus_kanji": [
+    "反"
+   ],
+   "tatoeba": {
+    "id": "11047954",
+    "username": "small_snow",
+    "added": "2022-08-08 01:33:50"
+   },
+   "eng": "I told you that I'm against it.",
+   "text": "反対だと言っただろ。",
+   "translation": "I told you that I'm against it.",
+   "ent_seq": "1480670",
+   "surface": "反対",
+   "reading": "はんたい",
+   "target_form": "反対",
+   "target_reading": "はんたい",
+   "tokens": [
+    {
+     "lemma": "反対",
+     "form": "反対",
+     "reading": "はんたい",
+     "entry_ref": "1480670"
+    },
+    {
+     "lemma": "だと",
+     "form": "だと",
+     "reading": "だと",
+     "entry_ref": null
+    },
+    {
+     "lemma": "言",
+     "form": "言",
+     "reading": "い",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0253",
+   "sent_id": "reviewed:tatoeba:20261208:元:TI0253",
+   "focus_kanji": [
+    "元"
+   ],
+   "tatoeba": {
+    "id": "10138579",
+    "username": "small_snow",
+    "added": "2021-06-30 07:18:27"
+   },
+   "eng": "I want to get back together with the boyfriend I broke up with.",
+   "text": "元サヤに戻りたい。",
+   "translation": "I want to get back together with the boyfriend I broke up with.",
+   "ent_seq": "1260670",
+   "surface": "元",
+   "reading": "もと",
+   "target_form": "元",
+   "target_reading": "もと",
+   "tokens": [
+    {
+     "lemma": "元",
+     "form": "元",
+     "reading": "もと",
+     "entry_ref": "1260670"
+    },
+    {
+     "lemma": "サヤに",
+     "form": "サヤに",
+     "reading": "サヤに",
+     "entry_ref": null
+    },
+    {
+     "lemma": "戻り",
+     "form": "戻り",
+     "reading": "もどり",
+     "entry_ref": "1535860"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0254",
+   "sent_id": "reviewed:tatoeba:20261208:元:TI0254",
+   "focus_kanji": [
+    "元"
+   ],
+   "tatoeba": {
+    "id": "10141200",
+    "username": "small_snow",
+    "added": "2021-07-01 11:31:44"
+   },
+   "eng": "I wonder how Tom is doing.",
+   "text": "トム、元気にしてるかしら？",
+   "translation": "I wonder how Tom is doing.",
+   "ent_seq": "1260720",
+   "surface": "元気",
+   "reading": "げんき",
+   "target_form": "元気",
+   "target_reading": "げんき",
+   "tokens": [
+    {
+     "lemma": "トム",
+     "form": "トム",
+     "reading": "トム",
+     "entry_ref": null
+    },
+    {
+     "lemma": "元気",
+     "form": "元気",
+     "reading": "げんき",
+     "entry_ref": "1260720"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0255",
+   "sent_id": "reviewed:tatoeba:20261208:重:TI0255",
+   "focus_kanji": [
+    "重"
+   ],
+   "tatoeba": {
+    "id": "10701146",
+    "username": "bunbuku",
+    "added": "2022-03-03 17:36:20"
+   },
+   "eng": "What a heavy bag!",
+   "text": "かばん、重たっ！",
+   "translation": "What a heavy bag!",
+   "ent_seq": "1324940",
+   "surface": "重",
+   "reading": "おも",
+   "target_form": "重",
+   "target_reading": "おも",
+   "tokens": [
+    {
+     "lemma": "重",
+     "form": "重",
+     "reading": "おも",
+     "entry_ref": "1324940"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0256",
+   "sent_id": "reviewed:tatoeba:20261208:重:TI0256",
+   "focus_kanji": [
+    "重"
+   ],
+   "tatoeba": {
+    "id": "1077930",
+    "username": "mookeee",
+    "added": "2011-09-02 14:09:21"
+   },
+   "eng": "This table is heavy.",
+   "text": "このテーブルは重たい。",
+   "translation": "This table is heavy.",
+   "ent_seq": "1324940",
+   "surface": "重",
+   "reading": "おも",
+   "target_form": "重",
+   "target_reading": "おも",
+   "tokens": [
+    {
+     "lemma": "テーブルは",
+     "form": "テーブルは",
+     "reading": "テーブルは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "重",
+     "form": "重",
+     "reading": "おも",
+     "entry_ref": "1324940"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0257",
+   "sent_id": "reviewed:tatoeba:20261208:考:TI0257",
+   "focus_kanji": [
+    "考"
+   ],
+   "tatoeba": {
+    "id": "10069773",
+    "username": "small_snow",
+    "added": "2021-05-28 17:50:57"
+   },
+   "eng": "She could not help but think about Tom.",
+   "text": "彼女は、トムのことを考えずにはいられなかった。",
+   "translation": "She could not help but think about Tom.",
+   "ent_seq": "2414430",
+   "surface": "考",
+   "reading": "こう",
+   "target_form": "考",
+   "target_reading": "こう",
+   "tokens": [
+    {
+     "lemma": "彼女",
+     "form": "彼女",
+     "reading": "かのじょ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "トムのことを",
+     "form": "トムのことを",
+     "reading": "トムのことを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "考",
+     "form": "考",
+     "reading": "こう",
+     "entry_ref": "2414430"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0258",
+   "sent_id": "reviewed:tatoeba:20261208:考:TI0258",
+   "focus_kanji": [
+    "考"
+   ],
+   "tatoeba": {
+    "id": "10162772",
+    "username": "small_snow",
+    "added": "2021-07-10 21:16:02"
+   },
+   "eng": "I don't know what I was thinking.",
+   "text": "俺、何考えてたんだろう。",
+   "translation": "I don't know what I was thinking.",
+   "ent_seq": "2414430",
+   "surface": "考",
+   "reading": "こう",
+   "target_form": "考",
+   "target_reading": "こう",
+   "tokens": [
+    {
+     "lemma": "俺",
+     "form": "俺",
+     "reading": "おれ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "何",
+     "form": "何",
+     "reading": "なに",
+     "entry_ref": null
+    },
+    {
+     "lemma": "考",
+     "form": "考",
+     "reading": "こう",
+     "entry_ref": "2414430"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0259",
+   "sent_id": "reviewed:tatoeba:20261208:判:TI0259",
+   "focus_kanji": [
+    "判"
+   ],
+   "tatoeba": {
+    "id": "12700647",
+    "username": "small_snow",
+    "added": "2024-08-30 23:32:04"
+   },
+   "eng": "That boy has quite a reputation.",
+   "text": "あの子は、かなり評判がいい。",
+   "translation": "That boy has quite a reputation.",
+   "ent_seq": "1490070",
+   "surface": "評判",
+   "reading": "ひょうばん",
+   "target_form": "評判",
+   "target_reading": "ひょうばん",
+   "tokens": [
+    {
+     "lemma": "あの",
+     "form": "あの",
+     "reading": "あの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "子",
+     "form": "子",
+     "reading": "こ",
+     "entry_ref": "1307770"
+    },
+    {
+     "lemma": "評判",
+     "form": "評判",
+     "reading": "ひょうばん",
+     "entry_ref": "1490070"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0260",
+   "sent_id": "reviewed:tatoeba:20261208:海:TI0260",
+   "focus_kanji": [
+    "海"
+   ],
+   "tatoeba": {
+    "id": "10125627",
+    "username": "small_snow",
+    "added": "2021-06-24 07:15:29"
+   },
+   "eng": "Tom's house is near the sea.",
+   "text": "トムの家は海の近くにあります。",
+   "translation": "Tom's house is near the sea.",
+   "ent_seq": "1201190",
+   "surface": "海",
+   "reading": "うみ",
+   "target_form": "海",
+   "target_reading": "うみ",
+   "tokens": [
+    {
+     "lemma": "トムの",
+     "form": "トムの",
+     "reading": "トムの",
+     "entry_ref": null
+    },
+    {
+     "lemma": "家",
+     "form": "家",
+     "reading": "いえ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "海",
+     "form": "海",
+     "reading": "うみ",
+     "entry_ref": "1201190"
+    },
+    {
+     "lemma": "近く",
+     "form": "近く",
+     "reading": "ちかく",
+     "entry_ref": "1242160"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0261",
+   "sent_id": "reviewed:tatoeba:20261208:海:TI0261",
+   "focus_kanji": [
+    "海"
+   ],
+   "tatoeba": {
+    "id": "10125628",
+    "username": "small_snow",
+    "added": "2021-06-24 07:17:26"
+   },
+   "eng": "Tom's house is near the sea.",
+   "text": "トムんちって、海の近くなんだよ。",
+   "translation": "Tom's house is near the sea.",
+   "ent_seq": "1201190",
+   "surface": "海",
+   "reading": "うみ",
+   "target_form": "海",
+   "target_reading": "うみ",
+   "tokens": [
+    {
+     "lemma": "トムんちって",
+     "form": "トムんちって",
+     "reading": "トムんちって",
+     "entry_ref": null
+    },
+    {
+     "lemma": "海",
+     "form": "海",
+     "reading": "うみ",
+     "entry_ref": "1201190"
+    },
+    {
+     "lemma": "近く",
+     "form": "近く",
+     "reading": "ちかく",
+     "entry_ref": "1242160"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0264",
+   "sent_id": "reviewed:tatoeba:20261208:売:TI0264",
+   "focus_kanji": [
+    "売"
+   ],
+   "tatoeba": {
+    "id": "10590009",
+    "username": "small_snow",
+    "added": "2021-12-29 07:17:59"
+   },
+   "eng": "He sells flowers in a little kiosk.",
+   "text": "彼は小さな売店で花を売っています。",
+   "translation": "He sells flowers in a little kiosk.",
+   "ent_seq": "1474040",
+   "surface": "売店",
+   "reading": "ばいてん",
+   "target_form": "売店",
+   "target_reading": "ばいてん",
+   "tokens": [
+    {
+     "lemma": "彼",
+     "form": "彼",
+     "reading": "かれ",
+     "entry_ref": null
+    },
+    {
+     "lemma": "小さな",
+     "form": "小さな",
+     "reading": "ちいさな",
+     "entry_ref": "2136180"
+    },
+    {
+     "lemma": "売店",
+     "form": "売店",
+     "reading": "ばいてん",
+     "entry_ref": "1474040"
+    },
+    {
+     "lemma": "花",
+     "form": "花",
+     "reading": "はな",
+     "entry_ref": null
+    },
+    {
+     "lemma": "売",
+     "form": "売",
+     "reading": "う",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0265",
+   "sent_id": "reviewed:tatoeba:20261208:売:TI0265",
+   "focus_kanji": [
+    "売"
+   ],
+   "tatoeba": {
+    "id": "10659505",
+    "username": "small_snow",
+    "added": "2022-02-05 02:38:58"
+   },
+   "eng": "Tom was looking for a vending machine.",
+   "text": "トムは自動販売機を探してたんだ。",
+   "translation": "Tom was looking for a vending machine.",
+   "ent_seq": "1481810",
+   "surface": "販売機",
+   "reading": "はんばいき",
+   "target_form": "販売機",
+   "target_reading": "はんばいき",
+   "tokens": [
+    {
+     "lemma": "トムは",
+     "form": "トムは",
+     "reading": "トムは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "自動",
+     "form": "自動",
+     "reading": "じどう",
+     "entry_ref": "1318340"
+    },
+    {
+     "lemma": "販売機",
+     "form": "販売機",
+     "reading": "はんばいき",
+     "entry_ref": "1481810"
+    },
+    {
+     "lemma": "探",
+     "form": "探",
+     "reading": "さぐ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0266",
+   "sent_id": "reviewed:tatoeba:20261208:利:TI0266",
+   "focus_kanji": [
+    "利"
+   ],
+   "tatoeba": {
+    "id": "10071036",
+    "username": "h_aibe",
+    "added": "2021-05-29 06:33:12"
+   },
+   "eng": "If you violate the terms of service, your account will be suspended.",
+   "text": "利用規約に違反すると、アカウントは停止されます。",
+   "translation": "If you violate the terms of service, your account will be suspended.",
+   "ent_seq": "2831622",
+   "surface": "利用規約",
+   "reading": "りようきやく",
+   "target_form": "利用規約",
+   "target_reading": "りようきやく",
+   "tokens": [
+    {
+     "lemma": "利用規約",
+     "form": "利用規約",
+     "reading": "りようきやく",
+     "entry_ref": "2831622"
+    },
+    {
+     "lemma": "違反",
+     "form": "違反",
+     "reading": "いはん",
+     "entry_ref": "1158950"
+    },
+    {
+     "lemma": "アカウントは",
+     "form": "アカウントは",
+     "reading": "アカウントは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "停止",
+     "form": "停止",
+     "reading": "ていし",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0267",
+   "sent_id": "reviewed:tatoeba:20261208:利:TI0267",
+   "focus_kanji": [
+    "利"
+   ],
+   "tatoeba": {
+    "id": "10236614",
+    "username": "bunbuku",
+    "added": "2021-08-11 23:56:48"
+   },
+   "eng": "You should take the shuttle bus.",
+   "text": "シャトルバスを利用するのがいいですよ。",
+   "translation": "You should take the shuttle bus.",
+   "ent_seq": "1549660",
+   "surface": "利用",
+   "reading": "りよう",
+   "target_form": "利用",
+   "target_reading": "りよう",
+   "tokens": [
+    {
+     "lemma": "シャトルバスを",
+     "form": "シャトルバスを",
+     "reading": "シャトルバスを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "利用",
+     "form": "利用",
+     "reading": "りよう",
+     "entry_ref": "1549660"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0272",
+   "sent_id": "reviewed:tatoeba:20261208:案:TI0272",
+   "focus_kanji": [
+    "案"
+   ],
+   "tatoeba": {
+    "id": "10083211",
+    "username": "DJ_Saidez",
+    "added": "2021-06-03 22:55:56"
+   },
+   "eng": "I've got tons of ideas. Good ones, not so much.",
+   "text": "案はいっぱいあるんだけど。いいものは、あんまり......。",
+   "translation": "I've got tons of ideas. Good ones, not so much.",
+   "ent_seq": "1154770",
+   "surface": "案",
+   "reading": "あん",
+   "target_form": "案",
+   "target_reading": "あん",
+   "tokens": [
+    {
+     "lemma": "案",
+     "form": "案",
+     "reading": "あん",
+     "entry_ref": "1154770"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0273",
+   "sent_id": "reviewed:tatoeba:20261208:案:TI0273",
+   "focus_kanji": [
+    "案"
+   ],
+   "tatoeba": {
+    "id": "10083212",
+    "username": "small_snow",
+    "added": "2021-06-03 22:56:05"
+   },
+   "eng": "I've got tons of ideas. Good ones, not so much.",
+   "text": "案はいっぱいあるんだけど。いいのは、あまりないな。",
+   "translation": "I've got tons of ideas. Good ones, not so much.",
+   "ent_seq": "1154770",
+   "surface": "案",
+   "reading": "あん",
+   "target_form": "案",
+   "target_reading": "あん",
+   "tokens": [
+    {
+     "lemma": "案",
+     "form": "案",
+     "reading": "あん",
+     "entry_ref": "1154770"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0274",
+   "sent_id": "reviewed:tatoeba:20261208:道:TI0274",
+   "focus_kanji": [
+    "道"
+   ],
+   "tatoeba": {
+    "id": "10066564",
+    "username": "small_snow",
+    "added": "2021-05-27 07:44:15"
+   },
+   "eng": "The roads are already covered with snow.",
+   "text": "道はもう雪で真っ白だ。",
+   "translation": "The roads are already covered with snow.",
+   "ent_seq": "1454080",
+   "surface": "道",
+   "reading": "みち",
+   "target_form": "道",
+   "target_reading": "みち",
+   "tokens": [
+    {
+     "lemma": "道",
+     "form": "道",
+     "reading": "みち",
+     "entry_ref": "1454080"
+    },
+    {
+     "lemma": "はもう",
+     "form": "はもう",
+     "reading": "はもう",
+     "entry_ref": null
+    },
+    {
+     "lemma": "雪",
+     "form": "雪",
+     "reading": "ゆき",
+     "entry_ref": "1386500"
+    },
+    {
+     "lemma": "真っ白",
+     "form": "真っ白",
+     "reading": "まっしろ",
+     "entry_ref": "1580620"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0275",
+   "sent_id": "reviewed:tatoeba:20261208:道:TI0275",
+   "focus_kanji": [
+    "道"
+   ],
+   "tatoeba": {
+    "id": "10090362",
+    "username": "small_snow",
+    "added": "2021-06-07 10:45:56"
+   },
+   "eng": "Yesterday I was caught in a shower on my way home.",
+   "text": "昨日わたし、帰り道でにわか雨にやられちゃって。",
+   "translation": "Yesterday I was caught in a shower on my way home.",
+   "ent_seq": "1454080",
+   "surface": "道",
+   "reading": "みち",
+   "target_form": "道",
+   "target_reading": "みち",
+   "tokens": [
+    {
+     "lemma": "昨日",
+     "form": "昨日",
+     "reading": "きのう",
+     "entry_ref": "1579260"
+    },
+    {
+     "lemma": "帰り",
+     "form": "帰り",
+     "reading": "かえり",
+     "entry_ref": "1221250"
+    },
+    {
+     "lemma": "道",
+     "form": "道",
+     "reading": "みち",
+     "entry_ref": "1454080"
+    },
+    {
+     "lemma": "でにわか",
+     "form": "でにわか",
+     "reading": "でにわか",
+     "entry_ref": null
+    },
+    {
+     "lemma": "雨",
+     "form": "雨",
+     "reading": "あめ",
+     "entry_ref": null
+    }
+   ]
+  },
+  {
+   "review_id": "TI0276",
+   "sent_id": "reviewed:tatoeba:20261208:信:TI0276",
+   "focus_kanji": [
+    "信"
+   ],
+   "tatoeba": {
+    "id": "10040522",
+    "username": "small_snow",
+    "added": "2021-05-16 08:57:23"
+   },
+   "eng": "There's no reason to believe it.",
+   "text": "それを信じる道理はない。",
+   "translation": "There's no reason to believe it.",
+   "ent_seq": "1580550",
+   "surface": "信",
+   "reading": "しん",
+   "target_form": "信",
+   "target_reading": "しん",
+   "tokens": [
+    {
+     "lemma": "それを",
+     "form": "それを",
+     "reading": "それを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "信",
+     "form": "信",
+     "reading": "しん",
+     "entry_ref": "1580550"
+    },
+    {
+     "lemma": "じる",
+     "form": "じる",
+     "reading": "じる",
+     "entry_ref": null
+    },
+    {
+     "lemma": "道理",
+     "form": "道理",
+     "reading": "どうり",
+     "entry_ref": "1454260"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0277",
+   "sent_id": "reviewed:tatoeba:20261208:信:TI0277",
+   "focus_kanji": [
+    "信"
+   ],
+   "tatoeba": {
+    "id": "1006913",
+    "username": "mookeee",
+    "added": "2011-07-25 16:27:52"
+   },
+   "eng": "Christians believe in Jesus Christ.",
+   "text": "キリスト教徒はイエス・キリストを信じている。",
+   "translation": "Christians believe in Jesus Christ.",
+   "ent_seq": "1580550",
+   "surface": "信",
+   "reading": "しん",
+   "target_form": "信",
+   "target_reading": "しん",
+   "tokens": [
+    {
+     "lemma": "キリスト教徒",
+     "form": "キリスト教徒",
+     "reading": "キリストきょうと",
+     "entry_ref": "1042540"
+    },
+    {
+     "lemma": "イエス",
+     "form": "イエス",
+     "reading": "イエス",
+     "entry_ref": null
+    },
+    {
+     "lemma": "キリストを",
+     "form": "キリストを",
+     "reading": "キリストを",
+     "entry_ref": null
+    },
+    {
+     "lemma": "信",
+     "form": "信",
+     "reading": "しん",
+     "entry_ref": "1580550"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0278",
+   "sent_id": "reviewed:tatoeba:20261208:策:TI0278",
+   "focus_kanji": [
+    "策"
+   ],
+   "tatoeba": {
+    "id": "1037861",
+    "username": "bunbuku",
+    "added": "2011-08-12 00:48:25"
+   },
+   "eng": "I can't think of any solution to this problem.",
+   "text": "この問題への解決策が全く思いつかない。",
+   "translation": "I can't think of any solution to this problem.",
+   "ent_seq": "1298260",
+   "surface": "策",
+   "reading": "さく",
+   "target_form": "策",
+   "target_reading": "さく",
+   "tokens": [
+    {
+     "lemma": "この",
+     "form": "この",
+     "reading": "この",
+     "entry_ref": null
+    },
+    {
+     "lemma": "問題",
+     "form": "問題",
+     "reading": "もんだい",
+     "entry_ref": "1536010"
+    },
+    {
+     "lemma": "への",
+     "form": "への",
+     "reading": "への",
+     "entry_ref": null
+    },
+    {
+     "lemma": "解決",
+     "form": "解決",
+     "reading": "かいけつ",
+     "entry_ref": "1198960"
+    },
+    {
+     "lemma": "策",
+     "form": "策",
+     "reading": "さく",
+     "entry_ref": "1298260"
+    },
+    {
+     "lemma": "全く",
+     "form": "全く",
+     "reading": "まったく",
+     "entry_ref": "1394800"
+    },
+    {
+     "lemma": "思い",
+     "form": "思い",
+     "reading": "おもい",
+     "entry_ref": "1589320"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0279",
+   "sent_id": "reviewed:tatoeba:20261208:策:TI0279",
+   "focus_kanji": [
+    "策"
+   ],
+   "tatoeba": {
+    "id": "11195156",
+    "username": "bunbuku",
+    "added": "2022-10-21 01:40:31"
+   },
+   "eng": "We differed as to the solution to the problem.",
+   "text": "その問題に対する解決策については、意見が分かれた。",
+   "translation": "We differed as to the solution to the problem.",
+   "ent_seq": "1298260",
+   "surface": "策",
+   "reading": "さく",
+   "target_form": "策",
+   "target_reading": "さく",
+   "tokens": [
+    {
+     "lemma": "その",
+     "form": "その",
+     "reading": "その",
+     "entry_ref": null
+    },
+    {
+     "lemma": "問題",
+     "form": "問題",
+     "reading": "もんだい",
+     "entry_ref": "1536010"
+    },
+    {
+     "lemma": "対する",
+     "form": "対する",
+     "reading": "たいする",
+     "entry_ref": "1610160"
+    },
+    {
+     "lemma": "解決",
+     "form": "解決",
+     "reading": "かいけつ",
+     "entry_ref": "1198960"
+    },
+    {
+     "lemma": "策",
+     "form": "策",
+     "reading": "さく",
+     "entry_ref": "1298260"
+    },
+    {
+     "lemma": "意見",
+     "form": "意見",
+     "reading": "いけん",
+     "entry_ref": "1156530"
+    },
+    {
+     "lemma": "分かれ",
+     "form": "分かれ",
+     "reading": "わかれ",
+     "entry_ref": "1917220"
+    }
+   ]
+  },
+  {
+   "review_id": "TI0012",
+   "sent_id": "reviewed:tatoeba:20261208:大:TI0012",
+   "focus_kanji": [
+    "大"
+   ],
+   "tatoeba": {
+    "id": "10177587",
+    "username": "small_snow",
+    "added": "2021-07-18 07:50:54"
+   },
+   "eng": "The file is too large, it can’t be sent by e-mail.",
+   "text": "ファイルサイズが大きすぎて、メールでは送れないんだ。",
+   "translation": "The file is too large, it can’t be sent by e-mail.",
+   "ent_seq": "2082140",
+   "surface": "大",
+   "reading": "おお",
+   "target_form": "大",
+   "target_reading": "おお",
+   "tokens": [
+    {
+     "lemma": "ファイルサイズが",
+     "form": "ファイルサイズが",
+     "reading": "ファイルサイズが",
+     "entry_ref": null
+    },
+    {
+     "lemma": "大",
+     "form": "大",
+     "reading": "おお",
+     "entry_ref": "2082140"
+    },
+    {
+     "lemma": "メールでは",
+     "form": "メールでは",
+     "reading": "メールでは",
+     "entry_ref": null
+    },
+    {
+     "lemma": "送",
+     "form": "送",
+     "reading": "おく",
+     "entry_ref": null
     }
    ]
   }

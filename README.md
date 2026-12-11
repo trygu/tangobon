@@ -14,6 +14,20 @@ Tangobon combines dictionary entries, bilingual examples, contextual readings an
 | Tangobon | Dictionary words, bilingual sentences, lexical bindings and reading evidence |
 | Consuming application | Curriculum, approved learning targets, exercise selection and user progress |
 
+
+```mermaid
+flowchart TD
+    S["Pinned dictionary and sentence sources"] --> B["Tangobon builder"]
+    E["Reviewed editorial overlays"] --> B
+    B --> T[("Full Tangobon SQLite")]
+    T --> P["Application database derivation"]
+    C["Practice catalog and Git history"] --> P
+    P --> D[("Tangobon app SQLite")]
+    K[("Kanjibon character SQLite")] --> A["Kanji Hanafuda"]
+    D --> A
+    C --> A
+```
+
 Tangobon retains the comprehensive corpus as its source of truth. Reviewed overlays enrich or correct the derived database without modifying upstream snapshots. Importing a sentence does not by itself establish pedagogical suitability.
 
 Two database outputs serve different purposes:
@@ -73,6 +87,115 @@ Context readings use exact sentence/token identity, dictionary restrictions and 
 ## Consumer contract
 
 Current SQLite schema: **`PRAGMA user_version = 1008`**. Check the version before relying on a specific layout. Contract views are the preferred interface; row order is unspecified.
+
+
+### Physical database schema
+
+The diagram shows the underlying tables and their keys, not the consumer views. Solid lines denote identifying foreign-key relationships; the dashed example link is a logical join on `tanaka_entry`, not a declared foreign key. Dictionary entry references and JSON contextual bindings are logical references, not additional foreign keys.
+
+```mermaid
+erDiagram
+    word ||--o{ word_kanji : contains
+    word ||--o{ word_example : links
+    word_example }o..o{ sentence : "joins by tanaka_entry"
+    sentence ||--o{ sentence_token : contains
+    sentence_token ||--o| token_reading_evidence : resolves
+    sentence ||--o{ verified_occurrence : contains
+    verified_occurrence ||--o{ occurrence_reading_part : decomposes
+    word {
+        INTEGER word_id PK
+        TEXT ent_seq
+        TEXT surface
+        TEXT reading
+        TEXT gloss
+        TEXT ke_pri
+        INTEGER freq_band
+        INTEGER common
+    }
+    word_kanji {
+        INTEGER word_id PK, FK
+        TEXT kanji PK
+    }
+    word_example {
+        INTEGER word_id PK, FK
+        TEXT tanaka_entry PK
+    }
+    sentence {
+        TEXT sent_id PK
+        TEXT tanaka_entry
+        TEXT text
+        TEXT translation
+    }
+    sentence_token {
+        TEXT sent_id PK, FK
+        INTEGER pos PK
+        TEXT lemma
+        TEXT form
+        TEXT reading
+        TEXT entry_ref
+    }
+    token_reading_evidence {
+        TEXT sent_id PK, FK
+        INTEGER pos PK, FK
+        INTEGER start_utf16
+        INTEGER length_utf16
+        TEXT status
+        TEXT reading
+        TEXT bindings_json
+        TEXT provenance_sha256
+        TEXT evidence_kind
+    }
+    context_dictionary_reading {
+        TEXT entry_ref PK
+        TEXT spelling PK
+        TEXT reading PK
+        TEXT source_sha256
+        INTEGER search_only
+    }
+    verified_occurrence {
+        TEXT sent_id PK, FK
+        TEXT entry_ref PK
+        TEXT lemma PK
+        TEXT lemma_reading
+        TEXT form PK
+        TEXT reading PK
+        TEXT provenance_sha256
+    }
+    occurrence_reading_part {
+        TEXT sent_id PK, FK
+        TEXT entry_ref PK, FK
+        TEXT lemma PK, FK
+        TEXT form PK, FK
+        TEXT reading PK, FK
+        INTEGER pos PK
+        TEXT written_part
+        TEXT reading_part
+        TEXT kind
+    }
+    jlpt_word {
+        TEXT word PK
+        TEXT reading PK
+        INTEGER level
+        TEXT jmdict_id
+        TEXT openjlpt_id
+    }
+    bonus_phrase {
+        TEXT phrase_id PK
+        TEXT set_name
+        TEXT era
+        TEXT speaker
+        TEXT phrase
+        TEXT reading
+        TEXT show
+        TEXT context
+        TEXT source
+        INTEGER verified
+    }
+```
+
+The `word` table additionally enforces uniqueness of `(ent_seq, surface)`. `jlpt_word.jmdict_id` can be joined to `word.ent_seq` where available; `context_dictionary_reading` supports contextual bindings by entry, spelling and reading. Neither is a declared foreign key. Bonus phrases are standalone records.
+
+### Contract views
 
 | View | Columns |
 | --- | --- |

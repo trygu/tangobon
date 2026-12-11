@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "reviewer": "Aiko (kanjifuda-linguist) — the Tatoeba batches 1-9 reading reviews",
+ "reviewer": "Aiko (kanjifuda-linguist) — the Tatoeba batches 1-10 reading reviews",
  "rubric_version": "editorial-protocol-2026-12-07",
  "reviewed_at": "2026-12-08",
  "verdict_files": [
   "tatoeba-batch1-verdicts-v2-2026-12-08.json",
   "tatoeba-batch2-verdicts-2026-12-08.json",
-  "tatoeba-batch9-verdicts-2026-12-11.json"
+  "tatoeba-batch10-verdicts-2026-12-11.json"
  ],
  "items": [
   {
@@ -9143,6 +9143,678 @@
    "original_en": "I'm proud of my son.",
    "occurrence_reading": "むすこ",
    "target_surface": "息子",
+   "status": "answered"
+  },
+  {
+   "id": "TK0001",
+   "original_ja": "理論的には、私は数学をしている。",
+   "original_en": "Theoretically, I'm doing math.",
+   "occurrence_reading": "りろんてき",
+   "target_surface": "理論的",
+   "status": "answered"
+  },
+  {
+   "id": "TK0002",
+   "original_ja": "人は食事を取らなければ死んでしまう。",
+   "original_en": "If you don't eat, you die.",
+   "occurrence_reading": "し",
+   "target_surface": "死",
+   "status": "answered"
+  },
+  {
+   "id": "TK0003",
+   "original_ja": "私はいつも思っていた、心筋梗塞を患うことは死期を知らせる前兆だと。",
+   "original_en": "I always thought that suffering a heart attack was an omen of death.",
+   "occurrence_reading": "しき",
+   "target_surface": "死期",
+   "status": "answered"
+  },
+  {
+   "id": "TK0005",
+   "original_ja": "この評論を優勝作品に選んだ基準は何ですか。",
+   "original_en": "What criterion did you use when you elected this essay as the winner?",
+   "occurrence_reading": "さくひん",
+   "target_surface": "作品",
+   "status": "answered"
+  },
+  {
+   "id": "TK0006",
+   "original_ja": "警官隊がデモ隊に多数の催涙弾を投げた。",
+   "original_en": "The police threw many tear-gas grenades at the protesters.",
+   "occurrence_reading": "けいかんたい",
+   "target_surface": "警官隊",
+   "status": "answered"
+  },
+  {
+   "id": "TK0009",
+   "original_ja": "もしあればセイフティボックスに貴重品を保管したいのですが。",
+   "original_en": "I'd like to put my valuables in a safe deposit box, if any are available.",
+   "occurrence_reading": "きちょうひん",
+   "target_surface": "貴重品",
+   "status": "answered"
+  },
+  {
+   "id": "TK0010",
+   "original_ja": "中途半端が一番悪いわよ！！",
+   "original_en": "There's nothing worse than doing things by halves!!",
+   "occurrence_reading": "ちゅうとはんぱ",
+   "target_surface": "中途半端",
+   "status": "answered"
+  },
+  {
+   "id": "TK0011",
+   "original_ja": "Ｐが半順序集合であることを証明せよ。",
+   "original_en": "Prove that P is a poset.",
+   "occurrence_reading": "はんじゅんじょしゅうごう",
+   "target_surface": "半順序集合",
+   "status": "answered"
+  },
+  {
+   "id": "TK0012",
+   "original_ja": "私たちの生活には判子が必需品です。",
+   "original_en": "Hanko are essential in our daily life.",
+   "occurrence_reading": "ひつじゅひん",
+   "target_surface": "必需品",
+   "status": "answered"
+  },
+  {
+   "id": "TK0013",
+   "original_ja": "県警察本部長は警察官の綱紀を正そうとした。",
+   "original_en": "The prefectural police chief tried to tighten his police officers' discipline.",
+   "occurrence_reading": "けいさつかん",
+   "target_surface": "警察官",
+   "status": "answered"
+  },
+  {
+   "id": "TK0014",
+   "original_ja": "安全のため、本製品をご利用になる前に必ず取扱証明書をお読みください。",
+   "original_en": "For safety purposes, please make sure to read the instruction manual before using this product.",
+   "occurrence_reading": "ほんせいひん",
+   "target_surface": "本製品",
+   "status": "answered"
+  },
+  {
+   "id": "TK0016",
+   "original_ja": "警官は私の話を信じてくれず、彼と議論してもダメだと思った。",
+   "original_en": "The policeman did not believe my story, and I thought it was no good arguing with him.",
+   "occurrence_reading": "けいかん",
+   "target_surface": "警官",
+   "status": "answered"
+  },
+  {
+   "id": "TK0017",
+   "original_ja": "警察官は、私に車を路肩に寄せるよう指示した。",
+   "original_en": "The patrolman motioned me to pull over.",
+   "occurrence_reading": "けいさつかん",
+   "target_surface": "警察官",
+   "status": "answered"
+  },
+  {
+   "id": "TK0018",
+   "original_ja": "自分勝手にするつもりはない。",
+   "original_en": "I don't intend to be selfish.",
+   "occurrence_reading": "かってに",
+   "target_surface": "勝手に",
+   "status": "answered"
+  },
+  {
+   "id": "TK0019",
+   "original_ja": "他にどんな選択肢があるの？",
+   "original_en": "What other options do I have?",
+   "occurrence_reading": "せんたくし",
+   "target_surface": "選択肢",
+   "status": "answered"
+  },
+  {
+   "id": "TK0020",
+   "original_ja": "お互いを信頼し合うしかない。",
+   "original_en": "All you can do is trust one another.",
+   "occurrence_reading": "しんらい",
+   "target_surface": "信頼",
+   "status": "answered"
+  },
+  {
+   "id": "TK0021",
+   "original_ja": "私の生きているうちに共産主義が効力を持つことは無いだろう。",
+   "original_en": "Communism will never be reached in my lifetime.",
+   "occurrence_reading": "きょうさんしゅぎ",
+   "target_surface": "共産主義",
+   "status": "answered"
+  },
+  {
+   "id": "TK0022",
+   "original_ja": "想像力は私たちの生活のどの側面にも影響を与える。",
+   "original_en": "Imagination affects every aspect of our lives.",
+   "occurrence_reading": "せいかつ",
+   "target_surface": "生活",
+   "status": "answered"
+  },
+  {
+   "id": "TK0023",
+   "original_ja": "とにかく誰かをぶたないと気が済まない。",
+   "original_en": "I really need to hit somebody.",
+   "occurrence_reading": "きがすまない",
+   "target_surface": "気が済まない",
+   "status": "answered"
+  },
+  {
+   "id": "TK0024",
+   "original_ja": "いびきをかくことは認めるよ・・・。",
+   "original_en": "I must admit that I snore.",
+   "occurrence_reading": "みとめる",
+   "target_surface": "認める",
+   "status": "answered"
+  },
+  {
+   "id": "TK0026",
+   "original_ja": "私たちは戦いに勝った。",
+   "original_en": "We won the battle.",
+   "occurrence_reading": "たたかい",
+   "target_surface": "戦い",
+   "status": "answered"
+  },
+  {
+   "id": "TK0028",
+   "original_ja": "私を批判するのは止めて！",
+   "original_en": "Stop criticizing me!",
+   "occurrence_reading": "ひはん",
+   "target_surface": "批判",
+   "status": "answered"
+  },
+  {
+   "id": "TK0029",
+   "original_ja": "私が絶対勝てないってあなた言った？",
+   "original_en": "Did you say that I could never win?",
+   "occurrence_reading": "か",
+   "target_surface": "勝",
+   "status": "answered"
+  },
+  {
+   "id": "TK0030",
+   "original_ja": "やった！2回続けて勝っちゃった！",
+   "original_en": "Yes! I won twice in a row!",
+   "occurrence_reading": "か",
+   "target_surface": "勝",
+   "status": "answered"
+  },
+  {
+   "id": "TK0031",
+   "original_ja": "あの国は果たして本当に黒人の大統領をうけいれる覚悟はあるのだろうか。",
+   "original_en": "I wonder if that country is actually really ready to accept a black president.",
+   "occurrence_reading": "だいとうりょう",
+   "target_surface": "大統領",
+   "status": "answered"
+  },
+  {
+   "id": "TK0032",
+   "original_ja": "この地方で最も出世した軍人の名は知ってるか・・・？",
+   "original_en": "Do you know the name of the most successful military man from this area?",
+   "occurrence_reading": "ぐんじん",
+   "target_surface": "軍人",
+   "status": "answered"
+  },
+  {
+   "id": "TK0033",
+   "original_ja": "最も寿命が長い国の主要な死亡原因に自殺がある。",
+   "original_en": "Suicide is a leading cause of death in the country with the longest life expectancy.",
+   "occurrence_reading": "げんいん",
+   "target_surface": "原因",
+   "status": "answered"
+  },
+  {
+   "id": "TK0034",
+   "original_ja": "強いものが勝つのではない、勝ったものが強いのだ。",
+   "original_en": "It is not the strong who win, but the winner who is strong.",
+   "occurrence_reading": "かつ",
+   "target_surface": "勝つ",
+   "status": "answered"
+  },
+  {
+   "id": "TK0035",
+   "original_ja": "過ちを過ちと認めずに過ちを繰り返すことが最大の過ちである。",
+   "original_en": "Repeating a mistake without recognizing it as one, is the biggest mistake of all.",
+   "occurrence_reading": "みとめ",
+   "target_surface": "認め",
+   "status": "answered"
+  },
+  {
+   "id": "TK0036",
+   "original_ja": "民主主義者というのは、多数派の意思に従う自由な市民だ。",
+   "original_en": "A democrat is a free citizen who yields to the will of the majority.",
+   "occurrence_reading": "みんしゅしゅぎしゃ",
+   "target_surface": "民主主義者",
+   "status": "answered"
+  },
+  {
+   "id": "TK0037",
+   "original_ja": "EUの統合性は徐々に怪しくなってきた。",
+   "original_en": "The EU's unity is gradually becoming shakier.",
+   "occurrence_reading": "とうごうせい",
+   "target_surface": "統合性",
+   "status": "answered"
+  },
+  {
+   "id": "TK0038",
+   "original_ja": "絶対に負けられない戦いという場面をしばしば人は経験する。",
+   "original_en": "People have time upon time faced 'a war that must not be lost'.",
+   "occurrence_reading": "たたかい",
+   "target_surface": "戦い",
+   "status": "answered"
+  },
+  {
+   "id": "TK0039",
+   "original_ja": "会社の資産を評価するのはスコットさんの仕事です。",
+   "original_en": "Scott's job is to evaluate the assets of companies.",
+   "occurrence_reading": "しさん",
+   "target_surface": "資産",
+   "status": "answered"
+  },
+  {
+   "id": "TK0040",
+   "original_ja": "下衆の後思案。",
+   "original_en": "It is easy to be wise after the event.",
+   "occurrence_reading": "しあん",
+   "target_surface": "思案",
+   "status": "answered"
+  },
+  {
+   "id": "TK0041",
+   "original_ja": "案ずるより産むが易し。",
+   "original_en": "Fear often exaggerates danger.",
+   "occurrence_reading": "あんずるよりうむがやすし",
+   "target_surface": "案ずるより産むが易し",
+   "status": "answered"
+  },
+  {
+   "id": "TK0042",
+   "original_ja": "握手に関連して最後に１つアドバイスがあります—笑顔を忘れずに。",
+   "original_en": "I have one final piece of advice related to handshakes: Remember to smile.",
+   "occurrence_reading": "かんれん",
+   "target_surface": "関連",
+   "status": "answered"
+  },
+  {
+   "id": "TK0043",
+   "original_ja": "所有権は、代金を支払うことによって確立した。",
+   "original_en": "Ownership was established by paying for it.",
+   "occurrence_reading": "しょゆうけん",
+   "target_surface": "所有権",
+   "status": "answered"
+  },
+  {
+   "id": "TK0044",
+   "original_ja": "五月病って日本以外にもあるのかな？",
+   "original_en": "Are there May blues outside of Japan?",
+   "occurrence_reading": "ごがつびょう",
+   "target_surface": "五月病",
+   "status": "answered"
+  },
+  {
+   "id": "TK0045",
+   "original_ja": "このナイフは私にはとても便利でした。",
+   "original_en": "This knife was very useful to me.",
+   "occurrence_reading": "べんり",
+   "target_surface": "便利",
+   "status": "answered"
+  },
+  {
+   "id": "TK0046",
+   "original_ja": "鳩は訓練さえすれば、ピカソとモネの絵画の区別ができる。",
+   "original_en": "Pigeons, if trained, can differentiate paintings of Picasso from those of Monet.",
+   "occurrence_reading": "くべつ",
+   "target_surface": "区別",
+   "status": "answered"
+  },
+  {
+   "id": "TK0048",
+   "original_ja": "そして手に入れた新しい子犬をホワイトハウスに連れて行こうね。",
+   "original_en": "And you have earned the new puppy that's coming with us … to the White House.",
+   "occurrence_reading": "つれて",
+   "target_surface": "連れて",
+   "status": "answered"
+  },
+  {
+   "id": "TK0049",
+   "original_ja": "我々はそれほどお金も多くなく、支持もないところから始まった。",
+   "original_en": "We didn't start with much money or many endorsements.",
+   "occurrence_reading": "しじ",
+   "target_surface": "支持",
+   "status": "answered"
+  },
+  {
+   "id": "TK0051",
+   "original_ja": "私はあなたがたに約束する、国民としての我々はそこに到達すると。",
+   "original_en": "I promise you, we as a people will get there.",
+   "occurrence_reading": "こくみん",
+   "target_surface": "国民",
+   "status": "answered"
+  },
+  {
+   "id": "TK0052",
+   "original_ja": "この勝利それ自体だけは我々が探し求めている変革ではないのだ。",
+   "original_en": "This victory alone is not the change we seek.",
+   "occurrence_reading": "しょうり",
+   "target_surface": "勝利",
+   "status": "answered"
+  },
+  {
+   "id": "TK0053",
+   "original_ja": "これらは我々全てが共有している価値観だ。",
+   "original_en": "Those are values that we all share.",
+   "occurrence_reading": "きょうゆう",
+   "target_surface": "共有",
+   "status": "answered"
+  },
+  {
+   "id": "TK0059",
+   "original_ja": "一つ、二つ、三つ、四つ、五つ、六つ、七つ、八つ、九つ、十。",
+   "original_en": "One, two, three, four, five, six, seven, eight, nine, ten.",
+   "occurrence_reading": "ここのつ",
+   "target_surface": "九つ",
+   "status": "answered"
+  },
+  {
+   "id": "TK0060",
+   "original_ja": "十、十一、十二、十三、十四、十五、十六、十七、十八、十九、二十。",
+   "original_en": "Ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+   "occurrence_reading": "なな",
+   "target_surface": "七",
+   "status": "answered"
+  },
+  {
+   "id": "TK0062",
+   "original_ja": "言語を学ぶ際に間違うことを恐れてはいけないのです。",
+   "original_en": "You must not be afraid of making mistakes when learning a language.",
+   "occurrence_reading": "さいに",
+   "target_surface": "際に",
+   "status": "answered"
+  },
+  {
+   "id": "TK0064",
+   "original_ja": "トムと私には共通点がありません。",
+   "original_en": "Tom and I have nothing in common.",
+   "occurrence_reading": "きょうつうてん",
+   "target_surface": "共通点",
+   "status": "answered"
+  },
+  {
+   "id": "TK0065",
+   "original_ja": "夫の勃起不全はお酒を呑むようになったのが原因でしょうか？",
+   "original_en": "Is the source of the erectile dysfunction of my husband the fact that he started drinking?",
+   "occurrence_reading": "げんいん",
+   "target_surface": "原因",
+   "status": "answered"
+  },
+  {
+   "id": "TK0066",
+   "original_ja": "日本には売国奴政党がいます。",
+   "original_en": "There is a political party in Japan that would sell out its own country.",
+   "occurrence_reading": "せいとう",
+   "target_surface": "政党",
+   "status": "answered"
+  },
+  {
+   "id": "TK0067",
+   "original_ja": "酒の飲みすぎがインポの原因のひとつです。",
+   "original_en": "Excessive drinking is one of the causes of impotence.",
+   "occurrence_reading": "げんいん",
+   "target_surface": "原因",
+   "status": "answered"
+  },
+  {
+   "id": "TK0068",
+   "original_ja": "私は田舎で生まれ育ちました。",
+   "original_en": "I was born and raised in the country.",
+   "occurrence_reading": "いなか",
+   "target_surface": "田舎",
+   "status": "answered"
+  },
+  {
+   "id": "TK0069",
+   "original_ja": "大丈夫よ！私は飲んでも運転に差し支えない。",
+   "original_en": "Don't worry! Even if I drink, it doesn't have an effect on my driving.",
+   "occurrence_reading": "さしつかえない",
+   "target_surface": "差し支えない",
+   "status": "answered"
+  },
+  {
+   "id": "TK0071",
+   "original_ja": "私は学祭の片付けの際に学校の鍵を紛失して始末書を書くことになりました。",
+   "original_en": "I lost a school key when I was cleaning up after the school festival and I was then required to write an apology letter.",
+   "occurrence_reading": "さいに",
+   "target_surface": "際に",
+   "status": "answered"
+  },
+  {
+   "id": "TK0073",
+   "original_ja": "世帯とは住居や生計を同じくしている集団です。",
+   "original_en": "A household is a group that shares the same living space and finances.",
+   "occurrence_reading": "しゅうだん",
+   "target_surface": "集団",
+   "status": "answered"
+  },
+  {
+   "id": "TK0074",
+   "original_ja": "批判するだけなら概して簡単だろうが代替案を捻出するのは難しい。",
+   "original_en": "As a general rule, it's simple to criticize, but difficult to produce alternative suggestions.",
+   "occurrence_reading": "だいたいあん",
+   "target_surface": "代替案",
+   "status": "answered"
+  },
+  {
+   "id": "TK0075",
+   "original_ja": "国際語は必要ですか？",
+   "original_en": "Do we need a universal language?",
+   "occurrence_reading": "こくさいご",
+   "target_surface": "国際語",
+   "status": "answered"
+  },
+  {
+   "id": "TK0076",
+   "original_ja": "あなたが昨日会った男性はブラウン氏です。",
+   "original_en": "The man you met yesterday was Mr Brown.",
+   "occurrence_reading": "うじ",
+   "target_surface": "氏",
+   "status": "answered"
+  },
+  {
+   "id": "TK0079",
+   "original_ja": "彼は報告書を改ざんした。",
+   "original_en": "He doctored his report.",
+   "occurrence_reading": "かいざん",
+   "target_surface": "改ざん",
+   "status": "answered"
+  },
+  {
+   "id": "TK0081",
+   "original_ja": "米屋や、八百屋に借金が出来て行った。",
+   "original_en": "I built up some debts at the rice seller and at the greengrocer.",
+   "occurrence_reading": "こめや",
+   "target_surface": "米屋",
+   "status": "answered"
+  },
+  {
+   "id": "TK0082",
+   "original_ja": "１９１８年に全国で米騒動が起こりました。",
+   "original_en": "In 1918, revolts due to the price of rice erupted all around the country.",
+   "occurrence_reading": "こめそうどう",
+   "target_surface": "米騒動",
+   "status": "answered"
+  },
+  {
+   "id": "TK0083",
+   "original_ja": "両軍は対峙して、むなしく日を送るばかりでした。",
+   "original_en": "Both armies were placed one in front of the other and spent their days doing nothing.",
+   "occurrence_reading": "りょうぐん",
+   "target_surface": "両軍",
+   "status": "answered"
+  },
+  {
+   "id": "TK0084",
+   "original_ja": "新しい政府が選挙された。",
+   "original_en": "They have elected a new government.",
+   "occurrence_reading": "せいふ",
+   "target_surface": "政府",
+   "status": "answered"
+  },
+  {
+   "id": "TK0085",
+   "original_ja": "米を煮なさい。",
+   "original_en": "Cook the rice.",
+   "occurrence_reading": "こめ",
+   "target_surface": "米",
+   "status": "answered"
+  },
+  {
+   "id": "TK0086",
+   "original_ja": "君は大統領にもなる事が出来るよね。",
+   "original_en": "You can even be a president!",
+   "occurrence_reading": "だいとうりょう",
+   "target_surface": "大統領",
+   "status": "answered"
+  },
+  {
+   "id": "TK0087",
+   "original_ja": "これは全国学校図書館協議会選定図書です。",
+   "original_en": "This book was selected by the National School Library Association.",
+   "occurrence_reading": "きょうぎかい",
+   "target_surface": "協議会",
+   "status": "answered"
+  },
+  {
+   "id": "TK0088",
+   "original_ja": "ポーク大統領は老齢で、疲れ切っており、さらには健康を害していた。",
+   "original_en": "President Polk was old, tired and in poor health.",
+   "occurrence_reading": "だいとうりょう",
+   "target_surface": "大統領",
+   "status": "answered"
+  },
+  {
+   "id": "TK0089",
+   "original_ja": "全部調査するには時間が足りなかったとのことだ。",
+   "original_en": "They said there was not enough time for a full investigation.",
+   "occurrence_reading": "ちょうさ",
+   "target_surface": "調査",
+   "status": "answered"
+  },
+  {
+   "id": "TK0090",
+   "original_ja": "全体は部分の総和に勝る。",
+   "original_en": "The whole is more than the sum of its parts.",
+   "occurrence_reading": "そうわ",
+   "target_surface": "総和",
+   "status": "answered"
+  },
+  {
+   "id": "TK0091",
+   "original_ja": "我々はその事故の原因と影響について詳しく調査する必要がある。",
+   "original_en": "We need to study the cause and effect of the accident closely.",
+   "occurrence_reading": "ちょうさ",
+   "target_surface": "調査",
+   "status": "answered"
+  },
+  {
+   "id": "TK0092",
+   "original_ja": "緑の党は核に対して大きな声を上げている。",
+   "original_en": "The Green party is protesting loudly against nuclear power.",
+   "occurrence_reading": "みどりのとう",
+   "target_surface": "緑の党",
+   "status": "answered"
+  },
+  {
+   "id": "TK0094",
+   "original_ja": "私は一年に一度、身体検査を受けている。",
+   "original_en": "I get a physical examination once a year.",
+   "occurrence_reading": "しんたいけんさ",
+   "target_surface": "身体検査",
+   "status": "answered"
+  },
+  {
+   "id": "TK0095",
+   "original_ja": "私たち総出で紛失した書類をあちこち探したが、どこにも見つからなかった。",
+   "original_en": "We all searched high and low for the missing documents, but they were never found.",
+   "occurrence_reading": "そうで",
+   "target_surface": "総出",
+   "status": "answered"
+  },
+  {
+   "id": "TK0097",
+   "original_ja": "彼は全国高等学校総合体育大会ボクシング競技大会に参加しました。",
+   "original_en": "He entered the national high school boxing championship competition.",
+   "occurrence_reading": "そうごう",
+   "target_surface": "総合",
+   "status": "answered"
+  },
+  {
+   "id": "TK0098",
+   "original_ja": "鬼たちが総出で獲物を捕まえに出た。",
+   "original_en": "The demons came out all at once to capture their prey.",
+   "occurrence_reading": "そうで",
+   "target_surface": "総出",
+   "status": "answered"
+  },
+  {
+   "id": "TK0099",
+   "original_ja": "トムは委員会が彼の提議を承認することを望んでいた。",
+   "original_en": "Tom was hoping the committee would adopt his proposal.",
+   "occurrence_reading": "いいんかい",
+   "target_surface": "委員会",
+   "status": "answered"
+  },
+  {
+   "id": "TK0100",
+   "original_ja": "俺の改善力は各所で評価されたものだ。",
+   "original_en": "My ability to improve has been admired everywhere.",
+   "occurrence_reading": "かいぜん",
+   "target_surface": "改善",
+   "status": "answered"
+  },
+  {
+   "id": "TK0101",
+   "original_ja": "トムは委員会で多くのアイディアを共有した。",
+   "original_en": "Tom shared a large number of ideas with the committee.",
+   "occurrence_reading": "いいんかい",
+   "target_surface": "委員会",
+   "status": "answered"
+  },
+  {
+   "id": "TK0102",
+   "original_ja": "1989年1月昭和天皇の没後、年号が「平成」と改まりました。",
+   "original_en": "The emperor passed away in January of 1989. Therefore, the name of the era changed from Showa to Heisei.",
+   "occurrence_reading": "あらた",
+   "target_surface": "改",
+   "status": "answered"
+  },
+  {
+   "id": "TK0103",
+   "original_ja": "トムの会社は連邦取引委員会の取調べを受けている。",
+   "original_en": "Tom's company is under investigation by the Federal Trade Commission.",
+   "occurrence_reading": "れんぽうとりひきいいんかい",
+   "target_surface": "連邦取引委員会",
+   "status": "answered"
+  },
+  {
+   "id": "TK0104",
+   "original_ja": "彼は委員に選ばれました。",
+   "original_en": "He was elected to the committee.",
+   "occurrence_reading": "いいん",
+   "target_surface": "委員",
+   "status": "answered"
+  },
+  {
+   "id": "TK0105",
+   "original_ja": "委員会は提案の反対に投票しました。",
+   "original_en": "The committee voted against the proposition.",
+   "occurrence_reading": "いいんかい",
+   "target_surface": "委員会",
+   "status": "answered"
+  },
+  {
+   "id": "TK0106",
+   "original_ja": "彼は学級委員長に立候補することにした。",
+   "original_en": "He decided to run for class president.",
+   "occurrence_reading": "がっきゅういいんちょう",
+   "target_surface": "学級委員長",
    "status": "answered"
   }
  ]

@@ -85,7 +85,7 @@ import sqlite3
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-USER_VERSION = 1008
+USER_VERSION = 1009
 
 # CJK ideographs (main block, Extension A, compatibility block). Surfaces
 # outside these ranges are treated as non-kanji.
@@ -188,6 +188,7 @@ CREATE TABLE sentence_token(
     PRIMARY KEY(sent_id, pos)
 );
 CREATE INDEX idx_token_ref ON sentence_token(entry_ref);
+CREATE INDEX idx_token_lemma ON sentence_token(lemma);
 
 CREATE VIEW sentence_tokens AS
 SELECT st.sent_id AS sent_id,

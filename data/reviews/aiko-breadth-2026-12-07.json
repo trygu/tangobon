@@ -1,0 +1,1959 @@
+{
+ "schema_version": 1,
+ "reviewer": "Aiko (kanjifuda-linguist)",
+ "reviewed_at": "2026-12-07",
+ "source_packets": [
+  "second-word-candidates-2026-12-06-v3.json"
+ ],
+ "verdict_files": [
+  "second-word-review-verdicts-2026-12-06-v2.json",
+  "second-word-review-verdicts-2026-12-06-v3-delta.json"
+ ],
+ "note": "Faithful conversion of the verdict files into the reviewed-content answer format; the word-level approvals were given 6-7 December over the candidate sentences' own text.",
+ "items": [
+  {
+   "id": "BR0003",
+   "original_ja": "床は緑色に塗られていたが、一方壁は黄色だった。",
+   "original_en": "The floor was painted green, while the walls were yellow.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR0004",
+   "original_ja": "しかし、その一方、ラテン語はそのときまでに「死語」となっていた。",
+   "original_en": "But, then again, Latin was already a \"dead language\" by that time.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR0005",
+   "original_ja": "本屋で英語関係の本を見つけると、次々に買ってしまって、読まずにいるので、たまる一方です。",
+   "original_en": "I always buy the English-language books I come across at bookstores. But since I never read them, all they do is pile up.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR0030",
+   "original_ja": "乗客はどちらの側にも４人すわっていた。",
+   "original_en": "Four passengers were seated on each side.",
+   "occurrence_reading": "じょうきゃく",
+   "target_surface": "乗客",
+   "status": "answered"
+  },
+  {
+   "id": "BR0051",
+   "original_ja": "英国では労働祭は五月にある。",
+   "original_en": "In England, Labor Day is in May.",
+   "occurrence_reading": "ごがつ",
+   "target_surface": "五月",
+   "status": "answered"
+  },
+  {
+   "id": "BR0090",
+   "original_ja": "田中さんは父のつり仲間の一人だ。",
+   "original_en": "Mr. Tanaka is one of my father's fishing companions.",
+   "occurrence_reading": "なかま",
+   "target_surface": "仲間",
+   "status": "answered"
+  },
+  {
+   "id": "BR0106",
+   "original_ja": "彼は会社のドル箱だ。",
+   "original_en": "He is a cash cow for his company.",
+   "occurrence_reading": "かいしゃ",
+   "target_surface": "会社",
+   "status": "answered"
+  },
+  {
+   "id": "BR0140",
+   "original_ja": "彼女はこれまでに例のないほどの偉大な科学者だった。",
+   "original_en": "She was as great a scientist as ever lived.",
+   "occurrence_reading": "れい",
+   "target_surface": "例の",
+   "status": "answered"
+  },
+  {
+   "id": "BR0141",
+   "original_ja": "彼は例を示して自分の理論を説明した。",
+   "original_en": "He illustrated his theory with examples.",
+   "occurrence_reading": "れい",
+   "target_surface": "例",
+   "status": "answered"
+  },
+  {
+   "id": "BR0142",
+   "original_ja": "『うぐいす侍』人間愛とユーモア溢れる侍物語。",
+   "original_en": "\"The Nightingale Samurai\" is a samurai tale full of humanity and humour.",
+   "occurrence_reading": "さむらい",
+   "target_surface": "侍",
+   "status": "answered"
+  },
+  {
+   "id": "BR0232",
+   "original_ja": "私の兄は技師になった。",
+   "original_en": "My brother became an engineer.",
+   "occurrence_reading": "あに",
+   "target_surface": "兄",
+   "status": "answered"
+  },
+  {
+   "id": "BR0234",
+   "original_ja": "市は教育施設を拡充した。",
+   "original_en": "The city expanded its educational facilities.",
+   "occurrence_reading": "かくじゅう",
+   "target_surface": "拡充",
+   "status": "answered"
+  },
+  {
+   "id": "BR0237",
+   "original_ja": "われわれの先生は真の意味で紳士です。",
+   "original_en": "Our teacher is a gentleman in the true sense of the word.",
+   "occurrence_reading": "せんせい",
+   "target_surface": "先生",
+   "status": "answered"
+  },
+  {
+   "id": "BR0238",
+   "original_ja": "ぼくはジョーンズ先生に作文を直してもらった。",
+   "original_en": "I had my composition corrected by Mr Jones.",
+   "occurrence_reading": "せんせい",
+   "target_surface": "先生",
+   "status": "answered"
+  },
+  {
+   "id": "BR0264",
+   "original_ja": "仮の議事内容を送付しました。",
+   "original_en": "I sent the tentative agenda.",
+   "occurrence_reading": "ないよう",
+   "target_surface": "内容",
+   "status": "answered"
+  },
+  {
+   "id": "BR0269",
+   "original_ja": "太郎は何冊かの英会話テキストをロンドンに注文した。",
+   "original_en": "Taro ordered some English conversation textbooks from London.",
+   "occurrence_reading": "さつ",
+   "target_surface": "冊",
+   "status": "answered"
+  },
+  {
+   "id": "BR0270",
+   "original_ja": "ポール、8冊までなら借りられるからね。",
+   "original_en": "Paul, we can borrow up to 8 books.",
+   "occurrence_reading": "さつ",
+   "target_surface": "冊",
+   "status": "answered"
+  },
+  {
+   "id": "BR0272",
+   "original_ja": "その城は、１４８５年に全焼して、再建されなかった。",
+   "original_en": "The castle, burnt down in 1485, was not rebuilt.",
+   "occurrence_reading": "さいけん",
+   "target_surface": "再建",
+   "status": "answered"
+  },
+  {
+   "id": "BR0297",
+   "original_ja": "私のナイフの刃は、とても鋭い。",
+   "original_en": "My knife has such a fine edge.",
+   "occurrence_reading": "は",
+   "target_surface": "刃",
+   "status": "answered"
+  },
+  {
+   "id": "BR0368",
+   "original_ja": "愛の動きは不可解。",
+   "original_en": "Love moves in mysterious ways.",
+   "occurrence_reading": "うごき",
+   "target_surface": "動き",
+   "status": "answered"
+  },
+  {
+   "id": "BR0387",
+   "original_ja": "この辺の山々は変化に富んでいる。",
+   "original_en": "The mountains in this part of the country are full of variety.",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0388",
+   "original_ja": "この動詞の変化を言えますか。",
+   "original_en": "Can you conjugate this verb?",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0389",
+   "original_ja": "このような接し方の変化は、他の変化もそうであるが、他の国においても起こっている。",
+   "original_en": "Like other changes, this change in attitude has occurred in other countries, too.",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0405",
+   "original_ja": "６時半までには、夕食の用意ができているだろう。",
+   "original_en": "Dinner will be ready by six-thirty.",
+   "occurrence_reading": "じはん",
+   "target_surface": "時半",
+   "status": "answered"
+  },
+  {
+   "id": "BR0420",
+   "original_ja": "あの博物館に行ってみたい。",
+   "original_en": "I would like to visit that museum.",
+   "occurrence_reading": "はくぶつかん",
+   "target_surface": "博物館",
+   "status": "answered"
+  },
+  {
+   "id": "BR0430",
+   "original_ja": "その法律は即日施行された。",
+   "original_en": "The law came into effect on the day it was proclaimed.",
+   "occurrence_reading": "そくじつ",
+   "target_surface": "即日",
+   "status": "answered"
+  },
+  {
+   "id": "BR0454",
+   "original_ja": "相次ぐ不祥事にも関わらず、警察はオメオメ違反切符を切っている。",
+   "original_en": "Despite their own scandals, the police continue to make arrests as though nothing had happened at all.",
+   "occurrence_reading": "いはん",
+   "target_surface": "違反",
+   "status": "answered"
+  },
+  {
+   "id": "BR0475",
+   "original_ja": "この台の上に花瓶を置いてはいけません。",
+   "original_en": "Please don't place a vase on this stand.",
+   "occurrence_reading": "だい",
+   "target_surface": "台",
+   "status": "answered"
+  },
+  {
+   "id": "BR0476",
+   "original_ja": "２台のオートバイを比較するべきだ。",
+   "original_en": "You should compare the two motorcycles.",
+   "occurrence_reading": "だい",
+   "target_surface": "台",
+   "status": "answered"
+  },
+  {
+   "id": "BR0483",
+   "original_ja": "各会員は会費を払うべし。",
+   "original_en": "Each member has to pay a membership fee.",
+   "occurrence_reading": "かく",
+   "target_surface": "各",
+   "status": "answered"
+  },
+  {
+   "id": "BR0491",
+   "original_ja": "私はいつまでも彼の名を覚えている。",
+   "original_en": "I still bear his name in mind.",
+   "occurrence_reading": "な",
+   "target_surface": "名",
+   "status": "answered"
+  },
+  {
+   "id": "BR0492",
+   "original_ja": "彼女は歌手として名を挙げた。",
+   "original_en": "She made a name for herself as a singer.",
+   "occurrence_reading": "な",
+   "target_surface": "名",
+   "status": "answered"
+  },
+  {
+   "id": "BR0515",
+   "original_ja": "このチーズはピリッとした味がする。",
+   "original_en": "This cheese has a sharp taste.",
+   "occurrence_reading": "あじ",
+   "target_surface": "味",
+   "status": "answered"
+  },
+  {
+   "id": "BR0609",
+   "original_ja": "犬はよく骨を地面に埋める。",
+   "original_en": "Dogs often bury bones.",
+   "occurrence_reading": "うめる",
+   "target_surface": "埋める",
+   "status": "answered"
+  },
+  {
+   "id": "BR0619",
+   "original_ja": "私達の家は食堂を含めて７部屋あります。",
+   "original_en": "Our house has seven rooms including the dining room.",
+   "occurrence_reading": "しょくどう",
+   "target_surface": "食堂",
+   "status": "answered"
+  },
+  {
+   "id": "BR0620",
+   "original_ja": "私は角を曲がって、開店早々の食堂を見つけた。",
+   "original_en": "I turned the corner and caught sight of a newly opened restaurant.",
+   "occurrence_reading": "しょくどう",
+   "target_surface": "食堂",
+   "status": "answered"
+  },
+  {
+   "id": "BR0627",
+   "original_ja": "ファン・ドーゲンの展覧会を十分堪能してきたよ。",
+   "original_en": "I thoroughly enjoyed myself at the Van Dorgen Exhibition.",
+   "occurrence_reading": "たんのう",
+   "target_surface": "堪能",
+   "status": "answered"
+  },
+  {
+   "id": "BR0628",
+   "original_ja": "彼女はフランス語が堪能だ。",
+   "original_en": "She is proficient in French.",
+   "occurrence_reading": "たんのう",
+   "target_surface": "堪能",
+   "status": "answered"
+  },
+  {
+   "id": "BR0662",
+   "original_ja": "その映画は若い兵士の視点で描かれている。",
+   "original_en": "That movie is told from the perspective of a young soldier.",
+   "occurrence_reading": "へいし",
+   "target_surface": "兵士",
+   "status": "answered"
+  },
+  {
+   "id": "BR0664",
+   "original_ja": "彼の声明は疑いの余地がない。",
+   "original_en": "His statement admits of no doubt.",
+   "occurrence_reading": "せいめい",
+   "target_surface": "声明",
+   "status": "answered"
+  },
+  {
+   "id": "BR0665",
+   "original_ja": "テレビの音声を低くしてもいい？",
+   "original_en": "Do you mind if I turn down the TV?",
+   "occurrence_reading": "おんせい",
+   "target_surface": "音声",
+   "status": "answered"
+  },
+  {
+   "id": "BR0669",
+   "original_ja": "この辺の山々は変化に富んでいる。",
+   "original_en": "The mountains in this part of the country are full of variety.",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0670",
+   "original_ja": "この動詞の変化を言えますか。",
+   "original_en": "Can you conjugate this verb?",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0671",
+   "original_ja": "このような接し方の変化は、他の変化もそうであるが、他の国においても起こっている。",
+   "original_en": "Like other changes, this change in attitude has occurred in other countries, too.",
+   "occurrence_reading": "へんか",
+   "target_surface": "変化",
+   "status": "answered"
+  },
+  {
+   "id": "BR0673",
+   "original_ja": "この夏最高の暑さだ。",
+   "original_en": "It is the hottest this summer.",
+   "occurrence_reading": "なつ",
+   "target_surface": "夏",
+   "status": "answered"
+  },
+  {
+   "id": "BR0675",
+   "original_ja": "朝は４脚、昼は２脚、そして夕は３脚で歩くものは何か。",
+   "original_en": "What goes on four legs in the morning, two legs at noon, and three legs in the evening?",
+   "occurrence_reading": "ゆう",
+   "target_surface": "夕",
+   "status": "answered"
+  },
+  {
+   "id": "BR0688",
+   "original_ja": "あなたは理科系の大学に進んだほうがいいよ。",
+   "original_en": "You should go on to study science at university.",
+   "occurrence_reading": "だいがく",
+   "target_surface": "大学",
+   "status": "answered"
+  },
+  {
+   "id": "BR0689",
+   "original_ja": "天皇は国家の象徴である。",
+   "original_en": "The Emperor shall be the symbol of the State.",
+   "occurrence_reading": "てんのう",
+   "target_surface": "天皇",
+   "status": "answered"
+  },
+  {
+   "id": "BR0690",
+   "original_ja": "彼は天を仰いだ。",
+   "original_en": "He looked up at the sky.",
+   "occurrence_reading": "てん",
+   "target_surface": "天",
+   "status": "answered"
+  },
+  {
+   "id": "BR0691",
+   "original_ja": "縁組は天でなされる。",
+   "original_en": "Marriage is made in heaven.",
+   "occurrence_reading": "てん",
+   "target_surface": "天",
+   "status": "answered"
+  },
+  {
+   "id": "BR0694",
+   "original_ja": "妻は夫より長生きするものだ。",
+   "original_en": "Wives usually outlive husbands.",
+   "occurrence_reading": "おっと",
+   "target_surface": "夫",
+   "status": "answered"
+  },
+  {
+   "id": "BR0706",
+   "original_ja": "私は奔放な生き方にあこがれている。",
+   "original_en": "I long for an uninhibited way of life.",
+   "occurrence_reading": "ほんぽう",
+   "target_surface": "奔放な",
+   "status": "answered"
+  },
+  {
+   "id": "BR0713",
+   "original_ja": "このクラスには１５人の男子と２８人の女子がいる。",
+   "original_en": "This class consists of 15 boys and 28 girls.",
+   "occurrence_reading": "じょし",
+   "target_surface": "女子",
+   "status": "answered"
+  },
+  {
+   "id": "BR0771",
+   "original_ja": "このクラスには１５人の男子と２８人の女子がいる。",
+   "original_en": "This class consists of 15 boys and 28 girls.",
+   "occurrence_reading": "じょし",
+   "target_surface": "女子",
+   "status": "answered"
+  },
+  {
+   "id": "BR0772",
+   "original_ja": "彼はきっすいのロンドン子です。",
+   "original_en": "He's a genuine Londoner.",
+   "occurrence_reading": "こ",
+   "target_surface": "子",
+   "status": "answered"
+  },
+  {
+   "id": "BR0773",
+   "original_ja": "鯨は哺乳動物である。言い換えれば子に乳を与える。",
+   "original_en": "A whale is a mammal; in other words it feeds milk to its young.",
+   "occurrence_reading": "こ",
+   "target_surface": "子",
+   "status": "answered"
+  },
+  {
+   "id": "BR0774",
+   "original_ja": "その子は母親に甘えた。",
+   "original_en": "The child played the baby to his mother.",
+   "occurrence_reading": "こ",
+   "target_surface": "子",
+   "status": "answered"
+  },
+  {
+   "id": "BR0788",
+   "original_ja": "学生の半数が休んでいた。",
+   "original_en": "Half the students were absent.",
+   "occurrence_reading": "がくせい",
+   "target_surface": "学生",
+   "status": "answered"
+  },
+  {
+   "id": "BR0796",
+   "original_ja": "守りを固めろ！来るぞ！",
+   "original_en": "Tighten the defences! They're coming!",
+   "occurrence_reading": "まもり",
+   "target_surface": "守り",
+   "status": "answered"
+  },
+  {
+   "id": "BR0803",
+   "original_ja": "長官は彼に全権を委任した。",
+   "original_en": "The governor invested him with full authority.",
+   "occurrence_reading": "ちょうかん",
+   "target_surface": "長官",
+   "status": "answered"
+  },
+  {
+   "id": "BR0809",
+   "original_ja": "その手紙は私宛に来た。",
+   "original_en": "The letter is for me.",
+   "occurrence_reading": "あて",
+   "target_surface": "宛に",
+   "status": "answered"
+  },
+  {
+   "id": "BR0834",
+   "original_ja": "仮の議事内容を送付しました。",
+   "original_en": "I sent the tentative agenda.",
+   "occurrence_reading": "ないよう",
+   "target_surface": "内容",
+   "status": "answered"
+  },
+  {
+   "id": "BR0845",
+   "original_ja": "その光景を見て私は背筋に寒気がした。",
+   "original_en": "The sight made a chill run down my spine.",
+   "occurrence_reading": "さむけ",
+   "target_surface": "寒気",
+   "status": "answered"
+  },
+  {
+   "id": "BR0886",
+   "original_ja": "寸を与えれば尺を望む。",
+   "original_en": "Give him an inch and he will take a yard.",
+   "occurrence_reading": "しゃく",
+   "target_surface": "尺",
+   "status": "answered"
+  },
+  {
+   "id": "BR0889",
+   "original_ja": "雄のくじゃくは尾の羽毛が色彩豊かである。",
+   "original_en": "The male peacock has colorful tail feathers.",
+   "occurrence_reading": "お",
+   "target_surface": "尾",
+   "status": "answered"
+  },
+  {
+   "id": "BR0891",
+   "original_ja": "いつもより尿の回数が多いです。",
+   "original_en": "I urinate more often than usual.",
+   "occurrence_reading": "にょう",
+   "target_surface": "尿",
+   "status": "answered"
+  },
+  {
+   "id": "BR0953",
+   "original_ja": "他人を己を持って計ってはいけない。",
+   "original_en": "You must not judge others by yourself.",
+   "occurrence_reading": "おのれ",
+   "target_surface": "己",
+   "status": "answered"
+  },
+  {
+   "id": "BR0955",
+   "original_ja": "誰かが、例えば、羊とか馬を市場に出ているもので等しい価値があると考えるものと交換することが出来たのである。",
+   "original_en": "Somebody could exchange a sheep or a horse, for example, for anything in the marketplace that they considered to be of equal value.",
+   "occurrence_reading": "いちば",
+   "target_surface": "市場",
+   "status": "answered"
+  },
+  {
+   "id": "BR0963",
+   "original_ja": "あの紳士は医師にちがいない。",
+   "original_en": "That gentleman must be a doctor.",
+   "occurrence_reading": "いし",
+   "target_surface": "医師",
+   "status": "answered"
+  },
+  {
+   "id": "BR0981",
+   "original_ja": "公園のつつじの世話をする庭師が若干名いる。",
+   "original_en": "Several gardeners look after the azaleas in the park.",
+   "occurrence_reading": "じゃっかん",
+   "target_surface": "若干",
+   "status": "answered"
+  },
+  {
+   "id": "BR0993",
+   "original_ja": "彼は幼児虐待で罰せられた。",
+   "original_en": "He was punished for child abuse.",
+   "occurrence_reading": "ようじ",
+   "target_surface": "幼児",
+   "status": "answered"
+  },
+  {
+   "id": "BR0998",
+   "original_ja": "私が床に入るか入らないうちに電話が鳴りだした。",
+   "original_en": "I had hardly gotten into bed when the telephone began to ring.",
+   "occurrence_reading": "とこ",
+   "target_surface": "床",
+   "status": "answered"
+  },
+  {
+   "id": "BR1030",
+   "original_ja": "その城は、１４８５年に全焼して、再建されなかった。",
+   "original_en": "The castle, burnt down in 1485, was not rebuilt.",
+   "occurrence_reading": "さいけん",
+   "target_surface": "再建",
+   "status": "answered"
+  },
+  {
+   "id": "BR1039",
+   "original_ja": "トムは高校生の時、弓道部に入ってたんだよ。",
+   "original_en": "Tom was in the kyudo club when he was in high school.",
+   "occurrence_reading": "きゅうどう",
+   "target_surface": "弓道",
+   "status": "answered"
+  },
+  {
+   "id": "BR1043",
+   "original_ja": "彼は私と弟を取り違えた。",
+   "original_en": "He mistook me for my younger brother.",
+   "occurrence_reading": "おとうと",
+   "target_surface": "弟",
+   "status": "answered"
+  },
+  {
+   "id": "BR1061",
+   "original_ja": "メアリーは私にアメリカの人形をくれた。",
+   "original_en": "Mary gave me an American doll.",
+   "occurrence_reading": "にんぎょう",
+   "target_surface": "人形",
+   "status": "answered"
+  },
+  {
+   "id": "BR1068",
+   "original_ja": "大会で表彰を受けた。",
+   "original_en": "I received an award at the tournament.",
+   "occurrence_reading": "ひょうしょう",
+   "target_surface": "表彰",
+   "status": "answered"
+  },
+  {
+   "id": "BR1074",
+   "original_ja": "間もなく彼らは結婚します。",
+   "original_en": "It won't be long before they get married.",
+   "occurrence_reading": "かれら",
+   "target_surface": "彼ら",
+   "status": "answered"
+  },
+  {
+   "id": "BR1108",
+   "original_ja": "毛深いまゆ毛が彼の顔の特徴だった。",
+   "original_en": "His bushy eyebrows were a distinctive feature of his face.",
+   "occurrence_reading": "とくちょう",
+   "target_surface": "特徴",
+   "status": "answered"
+  },
+  {
+   "id": "BR1112",
+   "original_ja": "その町の中心にすてきな公園がある。",
+   "original_en": "There is a nice park in the center of the town.",
+   "occurrence_reading": "ちゅうしん",
+   "target_surface": "中心",
+   "status": "answered"
+  },
+  {
+   "id": "BR1119",
+   "original_ja": "何事をするにも志が大切。",
+   "original_en": "The will is as good as the deed.",
+   "occurrence_reading": "こころざし",
+   "target_surface": "志",
+   "status": "answered"
+  },
+  {
+   "id": "BR1129",
+   "original_ja": "あの翻訳は原文に忠実だそうだ。",
+   "original_en": "That translation is said to be true to the original.",
+   "occurrence_reading": "ちゅうじつ",
+   "target_surface": "忠実",
+   "status": "answered"
+  },
+  {
+   "id": "BR1141",
+   "original_ja": "事態は急を要するので一刻も待てないと彼は言った。",
+   "original_en": "He said that the matter was urgent, and that there was not a moment to lose.",
+   "occurrence_reading": "きゅう",
+   "target_surface": "急",
+   "status": "answered"
+  },
+  {
+   "id": "BR1142",
+   "original_ja": "屋根にいく階段は狭くて急でくらいです。",
+   "original_en": "The staircase leading to the rooftop is narrow, steep, and dark.",
+   "occurrence_reading": "きゅう",
+   "target_surface": "急",
+   "status": "answered"
+  },
+  {
+   "id": "BR1143",
+   "original_ja": "この川の流れは急だ。",
+   "original_en": "The current of this river is rapid.",
+   "occurrence_reading": "きゅう",
+   "target_surface": "急",
+   "status": "answered"
+  },
+  {
+   "id": "BR1146",
+   "original_ja": "彼女は優しい女性だ。",
+   "original_en": "She is a kind woman.",
+   "occurrence_reading": "じょせい",
+   "target_surface": "女性",
+   "status": "answered"
+  },
+  {
+   "id": "BR1158",
+   "original_ja": "彼女は恭しい態度で挨拶した。",
+   "original_en": "She greeted me in a respectful manner.",
+   "occurrence_reading": "うやうやしい",
+   "target_surface": "恭しい",
+   "status": "answered"
+  },
+  {
+   "id": "BR1193",
+   "original_ja": "愛の動きは不可解。",
+   "original_en": "Love moves in mysterious ways.",
+   "occurrence_reading": "あい",
+   "target_surface": "愛",
+   "status": "answered"
+  },
+  {
+   "id": "BR1224",
+   "original_ja": "懐かしい１２小節のブルース。",
+   "original_en": "Nostalgic twelve-bar blues.",
+   "occurrence_reading": "なつかしい",
+   "target_surface": "懐かしい",
+   "status": "answered"
+  },
+  {
+   "id": "BR1244",
+   "original_ja": "私は市場でリンゴを３個にブドウを二房、デザート用に買った。",
+   "original_en": "I bought three apples and two bunches of grapes for dessert at the market.",
+   "occurrence_reading": "ふさ",
+   "target_surface": "房",
+   "status": "answered"
+  },
+  {
+   "id": "BR1251",
+   "original_ja": "どの大手のデパートも売上が落ちてきた。",
+   "original_en": "Sales have dropped off at every big department store.",
+   "occurrence_reading": "おおて",
+   "target_surface": "大手",
+   "status": "answered"
+  },
+  {
+   "id": "BR1317",
+   "original_ja": "おまえも決して戦う拳を忘れるな。",
+   "original_en": "Never lose your fighting fists.",
+   "occurrence_reading": "こぶし",
+   "target_surface": "拳",
+   "status": "answered"
+  },
+  {
+   "id": "BR1349",
+   "original_ja": "車掌に切符を見せた。",
+   "original_en": "I showed my ticket to the conductor.",
+   "occurrence_reading": "しゃしょう",
+   "target_surface": "車掌",
+   "status": "answered"
+  },
+  {
+   "id": "BR1402",
+   "original_ja": "子供の権利擁護に関して我々は委任されている。",
+   "original_en": "We are entrusted with the protection of children's rights.",
+   "occurrence_reading": "ようご",
+   "target_surface": "擁護",
+   "status": "answered"
+  },
+  {
+   "id": "BR1458",
+   "original_ja": "床は緑色に塗られていたが、一方壁は黄色だった。",
+   "original_en": "The floor was painted green, while the walls were yellow.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR1459",
+   "original_ja": "しかし、その一方、ラテン語はそのときまでに「死語」となっていた。",
+   "original_en": "But, then again, Latin was already a \"dead language\" by that time.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR1460",
+   "original_ja": "本屋で英語関係の本を見つけると、次々に買ってしまって、読まずにいるので、たまる一方です。",
+   "original_en": "I always buy the English-language books I come across at bookstores. But since I never read them, all they do is pile up.",
+   "occurrence_reading": "いっぽう",
+   "target_surface": "一方",
+   "status": "answered"
+  },
+  {
+   "id": "BR1461",
+   "original_ja": "彼は今年の夏、東北地方を旅行した。",
+   "original_en": "He traveled through the Tohoku district this summer.",
+   "occurrence_reading": "ちほう",
+   "target_surface": "地方",
+   "status": "answered"
+  },
+  {
+   "id": "BR1462",
+   "original_ja": "その地方は大規模に開発されるだろう。",
+   "original_en": "It seems the rural area will be developed on a large scale.",
+   "occurrence_reading": "ちほう",
+   "target_surface": "地方",
+   "status": "answered"
+  },
+  {
+   "id": "BR1465",
+   "original_ja": "以前は、人々は歩いて旅をしたものだった。",
+   "original_en": "People used to travel on foot.",
+   "occurrence_reading": "たび",
+   "target_surface": "旅",
+   "status": "answered"
+  },
+  {
+   "id": "BR1506",
+   "original_ja": "今日は昼食をとる時間がない。",
+   "original_en": "I don't have enough time to eat lunch today.",
+   "occurrence_reading": "ちゅうしょく",
+   "target_surface": "昼食",
+   "status": "answered"
+  },
+  {
+   "id": "BR1507",
+   "original_ja": "彼は一時ここに住んでいた。",
+   "original_en": "He lived here for a time.",
+   "occurrence_reading": "いちじ",
+   "target_surface": "一時",
+   "status": "answered"
+  },
+  {
+   "id": "BR1508",
+   "original_ja": "誰かから電話があったら一時に戻るといって下さい。",
+   "original_en": "If anyone should phone, say I will be back at one o'clock.",
+   "occurrence_reading": "いちじ",
+   "target_surface": "一時",
+   "status": "answered"
+  },
+  {
+   "id": "BR1509",
+   "original_ja": "霧のために、交通は一時不通になっている。",
+   "original_en": "Due to the fog, traffic is temporarily suspended.",
+   "occurrence_reading": "いちじ",
+   "target_surface": "一時",
+   "status": "answered"
+  },
+  {
+   "id": "BR1523",
+   "original_ja": "暁に町を出た。",
+   "original_en": "We left the town at dawn.",
+   "occurrence_reading": "あかつき",
+   "target_surface": "暁",
+   "status": "answered"
+  },
+  {
+   "id": "BR1548",
+   "original_ja": "曽孫が生まれた。",
+   "original_en": "A great-grandchild was born.",
+   "occurrence_reading": "そまご",
+   "target_surface": "曽孫",
+   "status": "answered"
+  },
+  {
+   "id": "BR1549",
+   "original_ja": "切符を申し込まれる際は代替日もご指定ください。",
+   "original_en": "When applying for tickets, please give alternative dates.",
+   "occurrence_reading": "だいたい",
+   "target_surface": "代替",
+   "status": "answered"
+  },
+  {
+   "id": "BR1553",
+   "original_ja": "彼は濡れた服を火にあぶってかわかした。",
+   "original_en": "He dried his wet clothes by the fire.",
+   "occurrence_reading": "ふく",
+   "target_surface": "服",
+   "status": "answered"
+  },
+  {
+   "id": "BR1564",
+   "original_ja": "その木には実がたわわになっていた。",
+   "original_en": "The tree was heavy with fruit.",
+   "occurrence_reading": "き",
+   "target_surface": "木",
+   "status": "answered"
+  },
+  {
+   "id": "BR1565",
+   "original_ja": "どちらかといえば木造住宅に住みたい。",
+   "original_en": "I'd rather live in a wooden house.",
+   "occurrence_reading": "もくぞう",
+   "target_surface": "木造",
+   "status": "answered"
+  },
+  {
+   "id": "BR1569",
+   "original_ja": "試行錯誤の末、彼はふと正しい答えを思いついた。",
+   "original_en": "Through trial and error, he found the right answer by chance.",
+   "occurrence_reading": "すえ",
+   "target_surface": "末",
+   "status": "answered"
+  },
+  {
+   "id": "BR1570",
+   "original_ja": "よく考えた末、私は家にいることに決めた。",
+   "original_en": "After some careful thought, I elected to stay at home.",
+   "occurrence_reading": "すえ",
+   "target_surface": "末",
+   "status": "answered"
+  },
+  {
+   "id": "BR1571",
+   "original_ja": "末の娘にはいつもリンゴの３分の１が与えられる。",
+   "original_en": "One-third of an apple is always given to our youngest daughter.",
+   "occurrence_reading": "すえ",
+   "target_surface": "末",
+   "status": "answered"
+  },
+  {
+   "id": "BR1620",
+   "original_ja": "その事故は某映画スターの酔っぱらい運転のせいだった。",
+   "original_en": "The accident was due to the drunken driving of a certain film star.",
+   "occurrence_reading": "ぼう",
+   "target_surface": "某",
+   "status": "answered"
+  },
+  {
+   "id": "BR1629",
+   "original_ja": "少年はらくらくと柵を飛び越えた。",
+   "original_en": "The boy skipped over the fence.",
+   "occurrence_reading": "さく",
+   "target_surface": "柵",
+   "status": "answered"
+  },
+  {
+   "id": "BR1632",
+   "original_ja": "栃木は山に囲まれている。",
+   "original_en": "Tochigi is surrounded by mountains.",
+   "occurrence_reading": "とちぎ",
+   "target_surface": "栃木",
+   "status": "answered"
+  },
+  {
+   "id": "BR1641",
+   "original_ja": "この核時代にあっては、世界中どこの国だって安全ではない。",
+   "original_en": "No country under the sun is safe in this nuclear age.",
+   "occurrence_reading": "かく",
+   "target_surface": "核",
+   "status": "answered"
+  },
+  {
+   "id": "BR1644",
+   "original_ja": "彼らは皆、根は善良な男たちなのだ。",
+   "original_en": "They are all good men at heart.",
+   "occurrence_reading": "ね",
+   "target_surface": "根",
+   "status": "answered"
+  },
+  {
+   "id": "BR1653",
+   "original_ja": "蚕は桑の葉を食べる。",
+   "original_en": "Silkworms eat mulberry leaves.",
+   "occurrence_reading": "くわ",
+   "target_surface": "桑",
+   "status": "answered"
+  },
+  {
+   "id": "BR1672",
+   "original_ja": "子宮癌の検査をしていただきたいのです。",
+   "original_en": "I would like to be examined for uterine cancer.",
+   "occurrence_reading": "けんさ",
+   "target_surface": "検査",
+   "status": "answered"
+  },
+  {
+   "id": "BR1709",
+   "original_ja": "注はページの下欄についている。",
+   "original_en": "The notes are at the bottom of the page.",
+   "occurrence_reading": "らん",
+   "target_surface": "欄",
+   "status": "answered"
+  },
+  {
+   "id": "BR1710",
+   "original_ja": "一番最初に見るのはスポーツ欄だよ。",
+   "original_en": "I always read the sports page first.",
+   "occurrence_reading": "らん",
+   "target_surface": "欄",
+   "status": "answered"
+  },
+  {
+   "id": "BR1731",
+   "original_ja": "その赤ちゃんは歯が生えはじめている。",
+   "original_en": "The baby is cutting his teeth.",
+   "occurrence_reading": "は",
+   "target_surface": "歯",
+   "status": "answered"
+  },
+  {
+   "id": "BR1739",
+   "original_ja": "消防士は任務中に殉職した。",
+   "original_en": "The firefighter died in the line of duty.",
+   "occurrence_reading": "じゅんしょく",
+   "target_surface": "殉職",
+   "status": "answered"
+  },
+  {
+   "id": "BR1743",
+   "original_ja": "病気はまだ初期の段階です。",
+   "original_en": "The disease is still in the primary stage.",
+   "occurrence_reading": "だんかい",
+   "target_surface": "段階",
+   "status": "answered"
+  },
+  {
+   "id": "BR1749",
+   "original_ja": "でもさ、母を連れて行かなくてはいけないんだ。",
+   "original_en": "But, I have to take my mother.",
+   "occurrence_reading": "はは",
+   "target_surface": "母",
+   "status": "answered"
+  },
+  {
+   "id": "BR1757",
+   "original_ja": "飼い猫の毛のつやが悪くなった。",
+   "original_en": "Our cat's fur has lost its luster.",
+   "occurrence_reading": "け",
+   "target_surface": "毛",
+   "status": "answered"
+  },
+  {
+   "id": "BR1762",
+   "original_ja": "国民は歓呼して彼を国王に迎えた。",
+   "original_en": "The people acclaimed him King.",
+   "occurrence_reading": "こくみん",
+   "target_surface": "国民",
+   "status": "answered"
+  },
+  {
+   "id": "BR1763",
+   "original_ja": "人気がでて彼女はうぬぼれた。",
+   "original_en": "The popularity turned her head.",
+   "occurrence_reading": "にんき",
+   "target_surface": "人気",
+   "status": "answered"
+  },
+  {
+   "id": "BR1765",
+   "original_ja": "水を加えてペースト状になるまでかき回しなさい。",
+   "original_en": "Add water and stir to a paste.",
+   "occurrence_reading": "みず",
+   "target_surface": "水",
+   "status": "answered"
+  },
+  {
+   "id": "BR1770",
+   "original_ja": "その画家は、いわば永遠の少年だ。",
+   "original_en": "The artist is eternally a boy.",
+   "occurrence_reading": "えいえん",
+   "target_surface": "永遠の",
+   "status": "answered"
+  },
+  {
+   "id": "BR1788",
+   "original_ja": "それから長い沈黙が続いた。",
+   "original_en": "There followed a long silence.",
+   "occurrence_reading": "ちんもく",
+   "target_surface": "沈黙",
+   "status": "answered"
+  },
+  {
+   "id": "BR1896",
+   "original_ja": "ポットに熱湯をいっぱい入れてください。",
+   "original_en": "Please fill the teapot with boiling water.",
+   "occurrence_reading": "ねっとう",
+   "target_surface": "熱湯",
+   "status": "answered"
+  },
+  {
+   "id": "BR1908",
+   "original_ja": "彼はその浅い溝を飛び越えた。",
+   "original_en": "He leaped over the shallow ditch.",
+   "occurrence_reading": "みぞ",
+   "target_surface": "溝",
+   "status": "answered"
+  },
+  {
+   "id": "BR1909",
+   "original_ja": "両者の溝が狭まった。",
+   "original_en": "The gap between them has narrowed.",
+   "occurrence_reading": "みぞ",
+   "target_surface": "溝",
+   "status": "answered"
+  },
+  {
+   "id": "BR1941",
+   "original_ja": "潮が急速に満ちてくる。",
+   "original_en": "The tide is rising fast.",
+   "occurrence_reading": "しお",
+   "target_surface": "潮",
+   "status": "answered"
+  },
+  {
+   "id": "BR1958",
+   "original_ja": "いすをもっと火の近くに寄せなさい。",
+   "original_en": "Draw your chair closer to the fire.",
+   "occurrence_reading": "ひ",
+   "target_surface": "火",
+   "status": "answered"
+  },
+  {
+   "id": "BR1960",
+   "original_ja": "窓に灯がともっていた。",
+   "original_en": "There was a light burning in the window.",
+   "occurrence_reading": "ひ",
+   "target_surface": "灯",
+   "status": "answered"
+  },
+  {
+   "id": "BR1995",
+   "original_ja": "彼は学生運動熱に浮かされている。",
+   "original_en": "He is being carried away by a student movement.",
+   "occurrence_reading": "ねつ",
+   "target_surface": "熱",
+   "status": "answered"
+  },
+  {
+   "id": "BR1996",
+   "original_ja": "１０２゜Ｆの熱があります。",
+   "original_en": "I have a fever of 102 degrees.",
+   "occurrence_reading": "ねつ",
+   "target_surface": "熱",
+   "status": "answered"
+  },
+  {
+   "id": "BR1997",
+   "original_ja": "熱によって氷は水に変わる。",
+   "original_en": "Heat turns ice into water.",
+   "occurrence_reading": "ねつ",
+   "target_surface": "熱",
+   "status": "answered"
+  },
+  {
+   "id": "BR2006",
+   "original_ja": "彼は現代人類学の父として熱烈な支持を受けている。",
+   "original_en": "He is hailed as the father of modern anthropology.",
+   "occurrence_reading": "ちち",
+   "target_surface": "父",
+   "status": "answered"
+  },
+  {
+   "id": "BR2007",
+   "original_ja": "私の父は大の旅行好きです。",
+   "original_en": "My father is a great traveler.",
+   "occurrence_reading": "ちち",
+   "target_surface": "父",
+   "status": "answered"
+  },
+  {
+   "id": "BR2008",
+   "original_ja": "父の懐におられる一人子の神が、神を解き明かされたのである。",
+   "original_en": "But God the only begotten Son, who is at the Father's side, has made him known.",
+   "occurrence_reading": "ちち",
+   "target_surface": "父",
+   "status": "answered"
+  },
+  {
+   "id": "BR2020",
+   "original_ja": "数千人がこの病気の犠牲になった。",
+   "original_en": "Thousands of people became victims of this disease.",
+   "occurrence_reading": "ぎせい",
+   "target_surface": "犠牲",
+   "status": "answered"
+  },
+  {
+   "id": "BR2024",
+   "original_ja": "数千人がこの病気の犠牲になった。",
+   "original_en": "Thousands of people became victims of this disease.",
+   "occurrence_reading": "ぎせい",
+   "target_surface": "犠牲",
+   "status": "answered"
+  },
+  {
+   "id": "BR2029",
+   "original_ja": "警察は犯罪を防ぐ。",
+   "original_en": "The police prevent crime.",
+   "occurrence_reading": "はんざい",
+   "target_surface": "犯罪",
+   "status": "answered"
+  },
+  {
+   "id": "BR2038",
+   "original_ja": "彼は親から独立した。",
+   "original_en": "He became independent of his parents.",
+   "occurrence_reading": "どくりつ",
+   "target_surface": "独立",
+   "status": "answered"
+  },
+  {
+   "id": "BR2043",
+   "original_ja": "鹿は昔猟の獲物の主たるものだった。",
+   "original_en": "Deer were once the main game.",
+   "occurrence_reading": "りょう",
+   "target_surface": "猟の",
+   "status": "answered"
+  },
+  {
+   "id": "BR2047",
+   "original_ja": "首脳会議は世界平和に貢献した。",
+   "original_en": "The summit contributed to world peace.",
+   "occurrence_reading": "こうけん",
+   "target_surface": "貢献",
+   "status": "answered"
+  },
+  {
+   "id": "BR2057",
+   "original_ja": "彼女は野菜と玄米を常食としている。",
+   "original_en": "She lives on vegetables and brown rice.",
+   "occurrence_reading": "げんまい",
+   "target_surface": "玄米",
+   "status": "answered"
+  },
+  {
+   "id": "BR2077",
+   "original_ja": "彼女は瑠璃の指輪をした。",
+   "original_en": "She was wearing a lapis lazuli ring.",
+   "occurrence_reading": "るり",
+   "target_surface": "瑠璃",
+   "status": "answered"
+  },
+  {
+   "id": "BR2078",
+   "original_ja": "彼女は瑠璃の指輪をした。",
+   "original_en": "She was wearing a lapis lazuli ring.",
+   "occurrence_reading": "るり",
+   "target_surface": "瑠璃",
+   "status": "answered"
+  },
+  {
+   "id": "BR2085",
+   "original_ja": "学生の半数が休んでいた。",
+   "original_en": "Half the students were absent.",
+   "occurrence_reading": "がくせい",
+   "target_surface": "学生",
+   "status": "answered"
+  },
+  {
+   "id": "BR2088",
+   "original_ja": "この工場はＣＤプレーヤーを生産している。",
+   "original_en": "This factory produces CD players.",
+   "occurrence_reading": "せいさん",
+   "target_surface": "生産",
+   "status": "answered"
+  },
+  {
+   "id": "BR2097",
+   "original_ja": "甲の損は乙の得。",
+   "original_en": "One man's gain is another man's loss.",
+   "occurrence_reading": "こう",
+   "target_surface": "甲",
+   "status": "answered"
+  },
+  {
+   "id": "BR2116",
+   "original_ja": "このネクタイにしましょう、一番よさそうだから。",
+   "original_en": "I will take this tie, as it seems to be the best.",
+   "occurrence_reading": "いちばん",
+   "target_surface": "一番",
+   "status": "answered"
+  },
+  {
+   "id": "BR2150",
+   "original_ja": "１９世紀は白人文明の時代だった。",
+   "original_en": "The nineteenth century was the age of the white man's civilization.",
+   "occurrence_reading": "はくじん",
+   "target_surface": "白人",
+   "status": "answered"
+  },
+  {
+   "id": "BR2156",
+   "original_ja": "天皇は国家の象徴である。",
+   "original_en": "The Emperor shall be the symbol of the State.",
+   "occurrence_reading": "てんのう",
+   "target_surface": "天皇",
+   "status": "answered"
+  },
+  {
+   "id": "BR2182",
+   "original_ja": "売れ行きは目標に達しなかった。",
+   "original_en": "Sales fell short of their goal.",
+   "occurrence_reading": "もくひょう",
+   "target_surface": "目標",
+   "status": "answered"
+  },
+  {
+   "id": "BR2183",
+   "original_ja": "売れ行きは目標に達しなかった。",
+   "original_en": "Sales fell short of the target.",
+   "occurrence_reading": "もくひょう",
+   "target_surface": "目標",
+   "status": "answered"
+  },
+  {
+   "id": "BR2196",
+   "original_ja": "パスポートの受け取りで県庁まで行ってきた。",
+   "original_en": "I went down to the prefectural office to pick up my passport.",
+   "occurrence_reading": "けんちょう",
+   "target_surface": "県庁",
+   "status": "answered"
+  },
+  {
+   "id": "BR2204",
+   "original_ja": "彼はレースで１着だった。",
+   "original_en": "He took the first place in the race.",
+   "occurrence_reading": "ちゃく",
+   "target_surface": "着",
+   "status": "answered"
+  },
+  {
+   "id": "BR2205",
+   "original_ja": "私はズボンを２着買った。",
+   "original_en": "I bought two pairs of trousers.",
+   "occurrence_reading": "ちゃく",
+   "target_surface": "着",
+   "status": "answered"
+  },
+  {
+   "id": "BR2206",
+   "original_ja": "私たちは午後９時シカゴ着の予定だった。",
+   "original_en": "We were arriving in Chicago at 9:00 p.m.",
+   "occurrence_reading": "ちゃく",
+   "target_surface": "着",
+   "status": "answered"
+  },
+  {
+   "id": "BR2264",
+   "original_ja": "人間は神ほど万能ではない。",
+   "original_en": "Man is not as almighty as God.",
+   "occurrence_reading": "かみ",
+   "target_surface": "神",
+   "status": "answered"
+  },
+  {
+   "id": "BR2280",
+   "original_ja": "クリスはお気に入りの女の子、ケイトがベスと私的な会話をしているのを見かけました。",
+   "original_en": "Chris saw his favorite girl, Kate, having a private conversation with Beth.",
+   "occurrence_reading": "してき",
+   "target_surface": "私的な",
+   "status": "answered"
+  },
+  {
+   "id": "BR2307",
+   "original_ja": "滑稽な話でみんな笑った。",
+   "original_en": "Everyone laughed at the funny story.",
+   "occurrence_reading": "こっけい",
+   "target_surface": "滑稽",
+   "status": "answered"
+  },
+  {
+   "id": "BR2352",
+   "original_ja": "ぎこちない笑いをした店員が答えた。",
+   "original_en": "The clerk answered with an awkward smile.",
+   "occurrence_reading": "わらい",
+   "target_surface": "笑い",
+   "status": "answered"
+  },
+  {
+   "id": "BR2374",
+   "original_ja": "管から水が吹き出した。",
+   "original_en": "Water shot from the pipe.",
+   "occurrence_reading": "かん",
+   "target_surface": "管",
+   "status": "answered"
+  },
+  {
+   "id": "BR2377",
+   "original_ja": "最後の２節を省略して歌いましょうか。",
+   "original_en": "We'll sing that song, omitting the last two verses.",
+   "occurrence_reading": "せつ",
+   "target_surface": "節",
+   "status": "answered"
+  },
+  {
+   "id": "BR2378",
+   "original_ja": "こちらにお出での節は、どうぞお立ち寄りください。",
+   "original_en": "Please drop in when you come this way.",
+   "occurrence_reading": "せつ",
+   "target_surface": "節",
+   "status": "answered"
+  },
+  {
+   "id": "BR2385",
+   "original_ja": "名簿に私の名前も追加してください。",
+   "original_en": "Please add my name to the list.",
+   "occurrence_reading": "めいぼ",
+   "target_surface": "名簿",
+   "status": "answered"
+  },
+  {
+   "id": "BR2392",
+   "original_ja": "今日の格好はとっても粋ですね。",
+   "original_en": "You're looking snappy today.",
+   "occurrence_reading": "いき",
+   "target_surface": "粋",
+   "status": "answered"
+  },
+  {
+   "id": "BR2403",
+   "original_ja": "彼女は化粧水をつけている。",
+   "original_en": "She is putting on some face lotion.",
+   "occurrence_reading": "けしょうすい",
+   "target_surface": "化粧水",
+   "status": "answered"
+  },
+  {
+   "id": "BR2426",
+   "original_ja": "純粋に音楽を楽しみたい。",
+   "original_en": "I just want to enjoy music for its own sake.",
+   "occurrence_reading": "じゅんすいに",
+   "target_surface": "純粋に",
+   "status": "answered"
+  },
+  {
+   "id": "BR2432",
+   "original_ja": "次の級に進んだ。",
+   "original_en": "I advanced to the next grade.",
+   "occurrence_reading": "きゅう",
+   "target_surface": "級",
+   "status": "answered"
+  },
+  {
+   "id": "BR2446",
+   "original_ja": "私は友達を先生に紹介した。",
+   "original_en": "I introduced my friend to the teacher.",
+   "occurrence_reading": "しょうかい",
+   "target_surface": "紹介",
+   "status": "answered"
+  },
+  {
+   "id": "BR2480",
+   "original_ja": "このブラウスは木綿製です。",
+   "original_en": "This blouse is cotton.",
+   "occurrence_reading": "もめん",
+   "target_surface": "木綿",
+   "status": "answered"
+  },
+  {
+   "id": "BR2488",
+   "original_ja": "勝って兜の緒を締めよ。",
+   "original_en": "You must keep up your guard even after a victory.",
+   "occurrence_reading": "お",
+   "target_surface": "緒",
+   "status": "answered"
+  },
+  {
+   "id": "BR2524",
+   "original_ja": "警察は犯罪を防ぐ。",
+   "original_en": "The police prevent crime.",
+   "occurrence_reading": "はんざい",
+   "target_surface": "犯罪",
+   "status": "answered"
+  },
+  {
+   "id": "BR2545",
+   "original_ja": "水族館に信天翁がいた。",
+   "original_en": "There was an albatross at the aquarium.",
+   "occurrence_reading": "しんてんおう",
+   "target_surface": "信天翁",
+   "status": "answered"
+  },
+  {
+   "id": "BR2571",
+   "original_ja": "肉によって生まれたものは肉です。御霊によって生まれたものは霊です。",
+   "original_en": "Flesh gives birth to flesh, Spirit gives birth to Spirit.",
+   "occurrence_reading": "にく",
+   "target_surface": "肉",
+   "status": "answered"
+  },
+  {
+   "id": "BR2572",
+   "original_ja": "その動物は肉を常食としている。",
+   "original_en": "That animal feeds on flesh.",
+   "occurrence_reading": "にく",
+   "target_surface": "肉",
+   "status": "answered"
+  },
+  {
+   "id": "BR2573",
+   "original_ja": "その魚と肉を冷凍してください。",
+   "original_en": "Please freeze the fish and meat.",
+   "occurrence_reading": "にく",
+   "target_surface": "肉",
+   "status": "answered"
+  },
+  {
+   "id": "BR2612",
+   "original_ja": "私は山脈を見た。",
+   "original_en": "I saw a chain of mountains.",
+   "occurrence_reading": "さんみゃく",
+   "target_surface": "山脈",
+   "status": "answered"
+  },
+  {
+   "id": "BR2624",
+   "original_ja": "腸の具合が悪い。",
+   "original_en": "I have trouble with my bowels.",
+   "occurrence_reading": "ちょう",
+   "target_surface": "腸",
+   "status": "answered"
+  },
+  {
+   "id": "BR2642",
+   "original_ja": "彼は自らを日本のエジソンと称した。",
+   "original_en": "He called himself an Edison of Japan.",
+   "occurrence_reading": "みずから",
+   "target_surface": "自ら",
+   "status": "answered"
+  },
+  {
+   "id": "BR2643",
+   "original_ja": "大統領自ら我々に話しかけた。",
+   "original_en": "The President himself addressed us.",
+   "occurrence_reading": "みずから",
+   "target_surface": "自ら",
+   "status": "answered"
+  },
+  {
+   "id": "BR2674",
+   "original_ja": "その色は彼女の髪の毛とよく合った。",
+   "original_en": "The color went beautifully with her hair.",
+   "occurrence_reading": "いろ",
+   "target_surface": "色",
+   "status": "answered"
+  },
+  {
+   "id": "BR2675",
+   "original_ja": "満足の色が彼の顔に浮かんだ。",
+   "original_en": "A look of contentment appeared on his face.",
+   "occurrence_reading": "いろ",
+   "target_surface": "色",
+   "status": "answered"
+  },
+  {
+   "id": "BR2678",
+   "original_ja": "父が芋を掘りに行った。",
+   "original_en": "My father went digging for potatoes.",
+   "occurrence_reading": "いも",
+   "target_surface": "芋",
+   "status": "answered"
+  },
+  {
+   "id": "BR2682",
+   "original_ja": "シャーペンの芯２・３本もらえるかな。",
+   "original_en": "Could I have two or three mechanical pencil leads?",
+   "occurrence_reading": "しん",
+   "target_surface": "芯",
+   "status": "answered"
+  },
+  {
+   "id": "BR2692",
+   "original_ja": "彼は種からトマトの苗を育てた。",
+   "original_en": "He raised tomato plants from seed.",
+   "occurrence_reading": "なえ",
+   "target_surface": "苗",
+   "status": "answered"
+  },
+  {
+   "id": "BR2702",
+   "original_ja": "彼女は茨城に行った。",
+   "original_en": "She went to Ibaraki.",
+   "occurrence_reading": "いばらき",
+   "target_surface": "茨城",
+   "status": "answered"
+  },
+  {
+   "id": "BR2713",
+   "original_ja": "神聖な儀式がその荘厳な寺院で執り行われた。",
+   "original_en": "A sacred ritual took place in the magnificent temple.",
+   "occurrence_reading": "そうごん",
+   "target_surface": "荘厳な",
+   "status": "answered"
+  },
+  {
+   "id": "BR2730",
+   "original_ja": "こちらには大きなハスの葉があります。",
+   "original_en": "We have very big lotus leaves.",
+   "occurrence_reading": "は",
+   "target_surface": "葉",
+   "status": "answered"
+  },
+  {
+   "id": "BR2733",
+   "original_ja": "父と私の葛藤に、彼は気付いていないようです。",
+   "original_en": "He seems not to be aware of the conflict between my father and me.",
+   "occurrence_reading": "かっとう",
+   "target_surface": "葛藤",
+   "status": "answered"
+  },
+  {
+   "id": "BR2747",
+   "original_ja": "彼は藍色の服を着ていた。",
+   "original_en": "He was wearing indigo-blue clothes.",
+   "occurrence_reading": "あいいろ",
+   "target_surface": "藍色",
+   "status": "answered"
+  },
+  {
+   "id": "BR2748",
+   "original_ja": "父と私の葛藤に、彼は気付いていないようです。",
+   "original_en": "He seems not to be aware of the conflict between my father and me.",
+   "occurrence_reading": "かっとう",
+   "target_surface": "葛藤",
+   "status": "answered"
+  },
+  {
+   "id": "BR2765",
+   "original_ja": "金融引き締め政策が実施されている。",
+   "original_en": "A monetary tightening policy is being implemented.",
+   "occurrence_reading": "きんゆう",
+   "target_surface": "金融",
+   "status": "answered"
+  },
+  {
+   "id": "BR2800",
+   "original_ja": "今、何回の裏ですか。",
+   "original_en": "This is the bottom of what inning?",
+   "occurrence_reading": "うら",
+   "target_surface": "裏",
+   "status": "answered"
+  },
+  {
+   "id": "BR2801",
+   "original_ja": "靴の裏にガムがこびりついちゃった。",
+   "original_en": "There's gum stuck to the bottom of my shoe.",
+   "occurrence_reading": "うら",
+   "target_surface": "裏",
+   "status": "answered"
+  },
+  {
+   "id": "BR2814",
+   "original_ja": "そのピアノは美しい、濃い褐色の木で作られていました。",
+   "original_en": "The piano was made of beautiful, dark brown wood.",
+   "occurrence_reading": "かっしょく",
+   "target_surface": "褐色",
+   "status": "answered"
+  },
+  {
+   "id": "BR2835",
+   "original_ja": "次の角で右に曲がりなさい。",
+   "original_en": "Turn right at the next corner.",
+   "occurrence_reading": "かど",
+   "target_surface": "角",
+   "status": "answered"
+  },
+  {
+   "id": "BR2836",
+   "original_ja": "私は角にある劇場に行くところです。",
+   "original_en": "I am going to the theater on the corner.",
+   "occurrence_reading": "かど",
+   "target_surface": "角",
+   "status": "answered"
+  },
+  {
+   "id": "BR2873",
+   "original_ja": "私はこの歌を歌詞無しで歌える。",
+   "original_en": "I can sing this song without the text.",
+   "occurrence_reading": "かし",
+   "target_surface": "歌詞",
+   "status": "answered"
+  },
+  {
+   "id": "BR2879",
+   "original_ja": "この詩は誰が書いたのですか。",
+   "original_en": "By whom was this poem written?",
+   "occurrence_reading": "し",
+   "target_surface": "詩",
+   "status": "answered"
+  },
+  {
+   "id": "BR2883",
+   "original_ja": "彼は不愉快な話を２時間もした。",
+   "original_en": "He dwelt on an unpleasant subject for two hours.",
+   "occurrence_reading": "はなし",
+   "target_surface": "話",
+   "status": "answered"
+  },
+  {
+   "id": "BR2884",
+   "original_ja": "人の話に水を差さないでくれ。",
+   "original_en": "Don't throw a wet blanket over our conversation.",
+   "occurrence_reading": "はなし",
+   "target_surface": "話",
+   "status": "answered"
+  },
+  {
+   "id": "BR2885",
+   "original_ja": "私はアンソニー卿のすばらしい話に夢中になっていました。",
+   "original_en": "I was lost in Sir Anthony's wonderful story.",
+   "occurrence_reading": "はなし",
+   "target_surface": "話",
+   "status": "answered"
+  },
+  {
+   "id": "BR2895",
+   "original_ja": "彼はタイム誌を予約購読している。",
+   "original_en": "He subscribed to Time magazine.",
+   "occurrence_reading": "し",
+   "target_surface": "誌",
+   "status": "answered"
+  },
+  {
+   "id": "BR2916",
+   "original_ja": "「誰か車の中にいるのですか」「トムがいます」",
+   "original_en": "“Is anyone in the car?” “Tom is.”",
+   "occurrence_reading": "だれか",
+   "target_surface": "誰か",
+   "status": "answered"
+  },
+  {
+   "id": "BR2974",
+   "original_ja": "首脳会議は世界平和に貢献した。",
+   "original_en": "The summit contributed to world peace.",
+   "occurrence_reading": "こうけん",
+   "target_surface": "貢献",
+   "status": "answered"
+  },
+  {
+   "id": "BR2990",
+   "original_ja": "彼は革製品の売買をしている。",
+   "original_en": "He buys and sells leather goods.",
+   "occurrence_reading": "ばいばい",
+   "target_surface": "売買",
+   "status": "answered"
+  },
+  {
+   "id": "BR3036",
+   "original_ja": "虫に刺された跡を引っかかないようにした方がいいよ。",
+   "original_en": "You should try not to scratch insect bites.",
+   "occurrence_reading": "あと",
+   "target_surface": "跡",
+   "status": "answered"
+  },
+  {
+   "id": "BR3037",
+   "original_ja": "その女性の顔には悲しみの跡があった。",
+   "original_en": "The woman's face was marked with grief.",
+   "occurrence_reading": "あと",
+   "target_surface": "跡",
+   "status": "answered"
+  },
+  {
+   "id": "BR3038",
+   "original_ja": "ここは城の跡です。",
+   "original_en": "This is the site of a castle.",
+   "occurrence_reading": "あと",
+   "target_surface": "跡",
+   "status": "answered"
+  },
+  {
+   "id": "BR3060",
+   "original_ja": "我が軍はその王国を襲った。",
+   "original_en": "Our army attacked the kingdom.",
+   "occurrence_reading": "ぐん",
+   "target_surface": "軍",
+   "status": "answered"
+  },
+  {
+   "id": "BR3080",
+   "original_ja": "我々は家族の輪の中で育った。",
+   "original_en": "We grew up within our family circle.",
+   "occurrence_reading": "わ",
+   "target_surface": "輪",
+   "status": "answered"
+  },
+  {
+   "id": "BR3091",
+   "original_ja": "農家の子になりたいかね。",
+   "original_en": "Would you like to be a farmer’s child?",
+   "occurrence_reading": "のうか",
+   "target_surface": "農家",
+   "status": "answered"
+  },
+  {
+   "id": "BR3155",
+   "original_ja": "相次ぐ不祥事にも関わらず、警察はオメオメ違反切符を切っている。",
+   "original_en": "Despite their own scandals, the police continue to make arrests as though nothing had happened at all.",
+   "occurrence_reading": "いはん",
+   "target_surface": "違反",
+   "status": "answered"
+  },
+  {
+   "id": "BR3159",
+   "original_ja": "その画家は、いわば永遠の少年だ。",
+   "original_en": "The artist is eternally a boy.",
+   "occurrence_reading": "えいえん",
+   "target_surface": "永遠の",
+   "status": "answered"
+  },
+  {
+   "id": "BR3179",
+   "original_ja": "風邪ひくなよ～！お風呂入れよ～！頭洗えよ～！歯みがけよ～！宿題やれ～！また来週～！",
+   "original_en": "Don’t catch a cold! Take a bath! Wash your hair! Brush your teeth! Do your homework! See you next week!",
+   "occurrence_reading": "かぜ",
+   "target_surface": "風邪",
+   "status": "answered"
+  },
+  {
+   "id": "BR3232",
+   "original_ja": "鉄は最も有用な金属です。",
+   "original_en": "Iron is the most useful metal.",
+   "occurrence_reading": "てつ",
+   "target_surface": "鉄",
+   "status": "answered"
+  },
+  {
+   "id": "BR3239",
+   "original_ja": "金より銀の指輪の方が好きです。",
+   "original_en": "I prefer silver rings to gold ones.",
+   "occurrence_reading": "ぎん",
+   "target_surface": "銀",
+   "status": "answered"
+  },
+  {
+   "id": "BR3291",
+   "original_ja": "どんなに財産があっても、貪欲な人間は満足できない。世界中の財宝を集めても幸福にはなれない。",
+   "original_en": "No amount of wealth can satisfy a covetous man. All the treasure in the world won't make him happy.",
+   "occurrence_reading": "にんげん",
+   "target_surface": "人間",
+   "status": "answered"
+  },
+  {
+   "id": "BR3293",
+   "original_ja": "この三つの機関とは国際通貨基金、国際復興開発銀行、関税・貿易一般協定である。",
+   "original_en": "The three organizations are the International Monetary Fund, the International Bank for Reconstruction and Development, and the General Agreement on Tariffs and Trade.",
+   "occurrence_reading": "きかん",
+   "target_surface": "機関",
+   "status": "answered"
+  },
+  {
+   "id": "BR3328",
+   "original_ja": "陶器は火で焼かれた。",
+   "original_en": "The pottery was baked by fire.",
+   "occurrence_reading": "とうき",
+   "target_surface": "陶器",
+   "status": "answered"
+  },
+  {
+   "id": "BR3336",
+   "original_ja": "地震で地面が隆起した。",
+   "original_en": "The ground heaved up from the earthquake.",
+   "occurrence_reading": "りゅうき",
+   "target_surface": "隆起",
+   "status": "answered"
+  },
+  {
+   "id": "BR3339",
+   "original_ja": "病気はまだ初期の段階です。",
+   "original_en": "The disease is still in the primary stage.",
+   "occurrence_reading": "だんかい",
+   "target_surface": "段階",
+   "status": "answered"
+  },
+  {
+   "id": "BR3363",
+   "original_ja": "スマホで撮った動画を簡単に編集してみた。",
+   "original_en": "I tried doing a quick edit of the video I shot on my phone.",
+   "occurrence_reading": "へんしゅう",
+   "target_surface": "編集",
+   "status": "answered"
+  },
+  {
+   "id": "BR3386",
+   "original_ja": "地震がその地域を襲った。",
+   "original_en": "The earthquake shook the area.",
+   "occurrence_reading": "じしん",
+   "target_surface": "地震",
+   "status": "answered"
+  },
+  {
+   "id": "BR3388",
+   "original_ja": "これで彼の霊も浮かばれるだろう。",
+   "original_en": "With this his spirit will be consoled.",
+   "occurrence_reading": "れい",
+   "target_surface": "霊",
+   "status": "answered"
+  },
+  {
+   "id": "BR3406",
+   "original_ja": "韓国料理は一般的に辛い。",
+   "original_en": "Korean food is generally very spicy.",
+   "occurrence_reading": "かんこく",
+   "target_surface": "韓国",
+   "status": "answered"
+  },
+  {
+   "id": "BR3409",
+   "original_ja": "ここから海の音が聞こえる。",
+   "original_en": "We can hear the ocean from here.",
+   "occurrence_reading": "おと",
+   "target_surface": "音",
+   "status": "answered"
+  },
+  {
+   "id": "BR3410",
+   "original_ja": "彼女はピアノで高い音を出した。",
+   "original_en": "She struck high notes on the piano.",
+   "occurrence_reading": "おと",
+   "target_surface": "音",
+   "status": "answered"
+  },
+  {
+   "id": "BR3439",
+   "original_ja": "露骨に嫌な顔をして、彼を睨みつけた。",
+   "original_en": "I glared at him with a blatant look of disapproval on my face.",
+   "occurrence_reading": "かお",
+   "target_surface": "顔",
+   "status": "answered"
+  },
+  {
+   "id": "BR3440",
+   "original_ja": "ヘレンはみんなにほめられて顔を赤くした。",
+   "original_en": "Helen blushed at their praise.",
+   "occurrence_reading": "かお",
+   "target_surface": "顔",
+   "status": "answered"
+  },
+  {
+   "id": "BR3455",
+   "original_ja": "彼女は初めての飛行にたいへん神経質になっていた。",
+   "original_en": "She was quite nervous about her first flight.",
+   "occurrence_reading": "ひこう",
+   "target_surface": "飛行",
+   "status": "answered"
+  },
+  {
+   "id": "BR3463",
+   "original_ja": "この飲料に含まれている成分には有害なものがある。とりわけ妊娠中の人に。",
+   "original_en": "Some of the ingredients in this beverage are harmful, especially if you are pregnant.",
+   "occurrence_reading": "いんりょう",
+   "target_surface": "飲料",
+   "status": "answered"
+  },
+  {
+   "id": "BR3538",
+   "original_ja": "絵の中の少女は黄金ではなくて花のかんむりをかぶっています。",
+   "original_en": "The girl in the picture is wearing a crown not of gold but of flowers.",
+   "occurrence_reading": "おうごん",
+   "target_surface": "黄金",
+   "status": "answered"
+  },
+  {
+   "id": "BR3542",
+   "original_ja": "それから長い沈黙が続いた。",
+   "original_en": "There followed a long silence.",
+   "occurrence_reading": "ちんもく",
+   "target_surface": "沈黙",
+   "status": "answered"
+  }
+ ]
+}

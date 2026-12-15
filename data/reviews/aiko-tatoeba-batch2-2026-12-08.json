@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "reviewer": "Aiko (kanjifuda-linguist) — the Tatoeba batch 2 reading review",
+ "rubric_version": "editorial-protocol-2026-12-07",
+ "reviewed_at": "2026-12-08",
+ "verdict_file": "docs/kanjifuda/reports/development/tatoeba-batch2-verdicts-2026-12-08.json",
+ "items": [
+  {
+   "id": "TC0058",
+   "original_ja": "二酸化炭素は炭酸ガスとも言います。",
+   "original_en": "Carbon dioxide is also called carbonic gas.",
+   "occurrence_reading": "たんそ",
+   "target_surface": "炭素",
+   "status": "answered"
+  },
+  {
+   "id": "TC0071",
+   "original_ja": "手紙は僕宛だよ。",
+   "original_en": "The letter is for me.",
+   "occurrence_reading": "あて",
+   "target_surface": "宛",
+   "status": "answered"
+  },
+  {
+   "id": "TC0073",
+   "original_ja": "幸運か厄災か？",
+   "original_en": "Good luck or disaster?",
+   "occurrence_reading": "やくさい",
+   "target_surface": "厄災",
+   "status": "answered"
+  },
+  {
+   "id": "TC0076",
+   "original_ja": "見て、円盤だよ！",
+   "original_en": "Look! A flying saucer!",
+   "occurrence_reading": "ばん",
+   "target_surface": "盤",
+   "status": "answered"
+  },
+  {
+   "id": "TC0077",
+   "original_ja": "健康は宝です。",
+   "original_en": "Health is an asset.",
+   "occurrence_reading": "たから",
+   "target_surface": "宝",
+   "status": "answered"
+  },
+  {
+   "id": "TC0078",
+   "original_ja": "今日、僕の学校に銃乱射予告があったんだよ。",
+   "original_en": "There was a school shooter threat at my school today.",
+   "occurrence_reading": "しゃ",
+   "target_surface": "射",
+   "status": "answered"
+  },
+  {
+   "id": "TC0079",
+   "original_ja": "気分が冴えないな。",
+   "original_en": "I'm not feeling very well.",
+   "occurrence_reading": "さえ",
+   "target_surface": "冴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0081",
+   "original_ja": "その真珠は本物？それとも偽物？",
+   "original_en": "Are the pearls real or fake?",
+   "occurrence_reading": "しんじゅ",
+   "target_surface": "真珠",
+   "status": "answered"
+  },
+  {
+   "id": "TC0082",
+   "original_ja": "まだ気分が冴えないの？",
+   "original_en": "Are you still not feeling well?",
+   "occurrence_reading": "さえ",
+   "target_surface": "冴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0083",
+   "original_ja": "草は刈らないといけないよ。",
+   "original_en": "The grass needs cutting.",
+   "occurrence_reading": "かり",
+   "target_surface": "刈",
+   "status": "answered"
+  },
+  {
+   "id": "TC0084",
+   "original_ja": "こんな貴重な本、どうやって手に入れたんですか？",
+   "original_en": "How did you come by these rare books?",
+   "occurrence_reading": "きちょう",
+   "target_surface": "貴重",
+   "status": "answered"
+  },
+  {
+   "id": "TC0086",
+   "original_ja": "泰然自若であれ。",
+   "original_en": "Whatever happens, keep calm.",
+   "occurrence_reading": "たいぜんじじゃく",
+   "target_surface": "泰然自若",
+   "status": "answered"
+  },
+  {
+   "id": "TC0088",
+   "original_ja": "彼は努力を惜しまない立派な人だ。",
+   "original_en": "He is a fine man who spares no effort.",
+   "occurrence_reading": "りっぱ",
+   "target_surface": "立派",
+   "status": "answered"
+  },
+  {
+   "id": "TC0089",
+   "original_ja": "展望台から遠くの街が霞んで見える。",
+   "original_en": "From the observation platform, you can just barely make out the town in the distance.",
+   "occurrence_reading": "かすみ",
+   "target_surface": "霞",
+   "status": "answered"
+  },
+  {
+   "id": "TC0091",
+   "original_ja": "犬に餌をあげないでください。",
+   "original_en": "Don't feed the dog.",
+   "occurrence_reading": "えさ",
+   "target_surface": "餌",
+   "status": "answered"
+  },
+  {
+   "id": "TC0092",
+   "original_ja": "僕は、偽善者なんかじゃない。",
+   "original_en": "I'm not a hypocrite.",
+   "occurrence_reading": "ぎぜんしゃ",
+   "target_surface": "偽善者",
+   "status": "answered"
+  },
+  {
+   "id": "TC0093",
+   "original_ja": "大袈裟だな。",
+   "original_en": "You're overreacting.",
+   "occurrence_reading": "けさ",
+   "target_surface": "袈裟",
+   "status": "answered"
+  },
+  {
+   "id": "TC0094",
+   "original_ja": "大袈裟じゃない？",
+   "original_en": "Don't you think you're overreacting?",
+   "occurrence_reading": "けさ",
+   "target_surface": "袈裟",
+   "status": "answered"
+  },
+  {
+   "id": "TC0096",
+   "original_ja": "赤と白の旗が風に揺れていた。",
+   "original_en": "The red and white flag fluttered in the wind.",
+   "occurrence_reading": "ゆり",
+   "target_surface": "揺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0098",
+   "original_ja": "文法は多少違うかもしれないけど、ちゃんと自己表現できてると思う。",
+   "original_en": "My grammar isn't the best, but I can express myself well enough.",
+   "occurrence_reading": "じこひょうげん",
+   "target_surface": "自己表現",
+   "status": "answered"
+  },
+  {
+   "id": "TC0099",
+   "original_ja": "基本から始めなさい。",
+   "original_en": "Start with the basics.",
+   "occurrence_reading": "きほん",
+   "target_surface": "基本",
+   "status": "answered"
+  },
+  {
+   "id": "TC0100",
+   "original_ja": "まずは基本から。",
+   "original_en": "Start with the basics.",
+   "occurrence_reading": "きほん",
+   "target_surface": "基本",
+   "status": "answered"
+  },
+  {
+   "id": "TC0101",
+   "original_ja": "軍隊に入りたいんです。",
+   "original_en": "I want to join the army.",
+   "occurrence_reading": "たい",
+   "target_surface": "隊",
+   "status": "answered"
+  },
+  {
+   "id": "TC0106",
+   "original_ja": "二酸化炭素は人に害を及ぼすこともあります。",
+   "original_en": "Carbon dioxide sometimes harms people.",
+   "occurrence_reading": "たんそ",
+   "target_surface": "炭素",
+   "status": "answered"
+  },
+  {
+   "id": "TC0107",
+   "original_ja": "恩に着るよ。",
+   "original_en": "I owe you one.",
+   "occurrence_reading": "おん",
+   "target_surface": "恩",
+   "status": "answered"
+  },
+  {
+   "id": "TC0108",
+   "original_ja": "曇ってきたぞ。もうすぐ雨が降るかもしれないな。",
+   "original_en": "It's getting cloudy. It may rain soon.",
+   "occurrence_reading": "くもり",
+   "target_surface": "曇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0110",
+   "original_ja": "小説に没頭してたよ。",
+   "original_en": "I was absorbed in reading a novel.",
+   "occurrence_reading": "ぼっとう",
+   "target_surface": "没頭",
+   "status": "answered"
+  },
+  {
+   "id": "TC0112",
+   "original_ja": "腫瘍は良性でした。",
+   "original_en": "The tumor was benign.",
+   "occurrence_reading": "しゅよう",
+   "target_surface": "腫瘍",
+   "status": "answered"
+  },
+  {
+   "id": "TC0113",
+   "original_ja": "腫瘍は悪性です。",
+   "original_en": "The tumor is malignant.",
+   "occurrence_reading": "しゅよう",
+   "target_surface": "腫瘍",
+   "status": "answered"
+  },
+  {
+   "id": "TC0116",
+   "original_ja": "彼氏に二股かけられてるような気がする。",
+   "original_en": "I think my boyfriend is two-timing me.",
+   "occurrence_reading": "また",
+   "target_surface": "股",
+   "status": "answered"
+  },
+  {
+   "id": "TC0118",
+   "original_ja": "あの雑誌を購読することにしたんだ。",
+   "original_en": "I decided to subscribe to the magazine.",
+   "occurrence_reading": "こうどく",
+   "target_surface": "購読",
+   "status": "answered"
+  },
+  {
+   "id": "TC0119",
+   "original_ja": "今、その問題を討議中ですよ。",
+   "original_en": "The problem is being discussed now.",
+   "occurrence_reading": "とうぎ",
+   "target_surface": "討議",
+   "status": "answered"
+  },
+  {
+   "id": "TC0120",
+   "original_ja": "この栗毛馬、速いなぁ。",
+   "original_en": "The chestnut horse is fast.",
+   "occurrence_reading": "くりげ",
+   "target_surface": "栗毛",
+   "status": "answered"
+  },
+  {
+   "id": "TC0121",
+   "original_ja": "この謎を解明した人はいるの？",
+   "original_en": "Has anybody solved this mystery?",
+   "occurrence_reading": "なぞ",
+   "target_surface": "謎",
+   "status": "answered"
+  },
+  {
+   "id": "TC0122",
+   "original_ja": "きのうはずっと曇っていました。",
+   "original_en": "It was cloudy all day yesterday.",
+   "occurrence_reading": "くもり",
+   "target_surface": "曇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0123",
+   "original_ja": "ここのラーメン屋は食券制です。",
+   "original_en": "This ramen restaurant uses a ticket system.",
+   "occurrence_reading": "しょっけん",
+   "target_surface": "食券",
+   "status": "answered"
+  },
+  {
+   "id": "TC0126",
+   "original_ja": "見て！飛行機が離陸するよ。",
+   "original_en": "Look! There's a plane taking off.",
+   "occurrence_reading": "りりく",
+   "target_surface": "離陸",
+   "status": "answered"
+  },
+  {
+   "id": "TC0127",
+   "original_ja": "それらは、世界中の温帯、熱帯の海洋で見られます。",
+   "original_en": "They can be found around the world in temperate and tropical oceans.",
+   "occurrence_reading": "かいよう",
+   "target_surface": "海洋",
+   "status": "answered"
+  },
+  {
+   "id": "TC0130",
+   "original_ja": "詐欺みたいなもんだよな。",
+   "original_en": "It sounds like a scam.",
+   "occurrence_reading": "さぎ",
+   "target_surface": "詐欺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0131",
+   "original_ja": "愛媛県の県庁所在地は松山市です。",
+   "original_en": "Ehime Prefecture's capital is Matsuyama City.",
+   "occurrence_reading": "えひめけん",
+   "target_surface": "愛媛県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0132",
+   "original_ja": "岐阜県の県庁所在地は岐阜市です。",
+   "original_en": "Gifu Prefecture's capital is Gifu City.",
+   "occurrence_reading": "ぎふけん",
+   "target_surface": "岐阜県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0133",
+   "original_ja": "宮城県の県庁所在地は仙台市です。",
+   "original_en": "Miyagi Prefecture's capital is Sendai City.",
+   "occurrence_reading": "せんだい",
+   "target_surface": "仙台",
+   "status": "answered"
+  },
+  {
+   "id": "TC0134",
+   "original_ja": "沖縄県の県庁所在地は那覇市です。",
+   "original_en": "Okinawa Prefecture's capital is Naha City.",
+   "occurrence_reading": "なは",
+   "target_surface": "那覇",
+   "status": "answered"
+  },
+  {
+   "id": "TC0136",
+   "original_ja": "滋賀県の県庁所在地は大津市です。",
+   "original_en": "Shiga Prefecture's capital is Otsu City.",
+   "occurrence_reading": "しがけん",
+   "target_surface": "滋賀県",
+   "status": "answered"
+  },
+  {
+   "id": "TC0137",
+   "original_ja": "島根県の県庁所在地は松江市です。",
+   "original_en": "Shimane Prefecture's capital is Matsue City.",
+   "occurrence_reading": "え",
+   "target_surface": "江",
+   "status": "answered"
+  },
+  {
+   "id": "TC0140",
+   "original_ja": "誰もが二の足を踏むような厳しい仕事だが、果敢に取り組んでいた。",
+   "original_en": "It was a tough job that would make anyone think twice, but he met it with resolve.",
+   "occurrence_reading": "かかん",
+   "target_surface": "果敢",
+   "status": "answered"
+  },
+  {
+   "id": "TC0142",
+   "original_ja": "ただの愚痴なんで真剣に受けとめる必要はないですよ。",
+   "original_en": "They're just grumbles. There's no need to take it seriously.",
+   "occurrence_reading": "ぐち",
+   "target_surface": "愚痴",
+   "status": "answered"
+  },
+  {
+   "id": "TC0143",
+   "original_ja": "なんか詐欺っぽいね。",
+   "original_en": "It sounds like a scam.",
+   "occurrence_reading": "さぎ",
+   "target_surface": "詐欺",
+   "status": "answered"
+  },
+  {
+   "id": "TC0145",
+   "original_ja": "どうにか隙を見つけて逃げなければまずい。",
+   "original_en": "If we don't somehow find an opening and escape, it will be bad.",
+   "occurrence_reading": "すき",
+   "target_surface": "隙",
+   "status": "answered"
+  },
+  {
+   "id": "TC0146",
+   "original_ja": "死者を愚弄するな。",
+   "original_en": "Don't mock the dead.",
+   "occurrence_reading": "ぐろう",
+   "target_surface": "愚弄",
+   "status": "answered"
+  },
+  {
+   "id": "TC0147",
+   "original_ja": "生意気な小僧がよ。",
+   "original_en": "Cheeky little boy!",
+   "occurrence_reading": "こぞう",
+   "target_surface": "小僧",
+   "status": "answered"
+  },
+  {
+   "id": "TC0148",
+   "original_ja": "彼は渡英しようと心に決めている。",
+   "original_en": "He is determined to go to England.",
+   "occurrence_reading": "とえい",
+   "target_surface": "渡英",
+   "status": "answered"
+  },
+  {
+   "id": "TC0149",
+   "original_ja": "海は凪だった。",
+   "original_en": "The sea was calm.",
+   "occurrence_reading": "なぎ",
+   "target_surface": "凪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0150",
+   "original_ja": "海は凪いでいた。",
+   "original_en": "The sea was calm.",
+   "occurrence_reading": "なぎ",
+   "target_surface": "凪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0151",
+   "original_ja": "この子は私の姪です。",
+   "original_en": "This is my niece.",
+   "occurrence_reading": "めい",
+   "target_surface": "姪",
+   "status": "answered"
+  },
+  {
+   "id": "TC0152",
+   "original_ja": "安全柵はあるか？",
+   "original_en": "Are there safety fences?",
+   "occurrence_reading": "さく",
+   "target_surface": "柵",
+   "status": "answered"
+  },
+  {
+   "id": "TC0153",
+   "original_ja": "海賊は降伏するしかなかった。",
+   "original_en": "The pirates had no choice but to surrender.",
+   "occurrence_reading": "こうふく",
+   "target_surface": "降伏",
+   "status": "answered"
+  }
+ ]
+}

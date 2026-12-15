@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 data/tatoeba-probe-*/
+
+# raw downloaded corpus files are local checksum-pinned build inputs, never committed
+data/tatoeba-snapshot-*/*.csv
+data/tatoeba-snapshot-*/*.tar.bz2
